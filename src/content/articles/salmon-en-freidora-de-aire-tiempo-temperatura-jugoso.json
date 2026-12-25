@@ -1,0 +1,171 @@
+{
+  "id": 117,
+  "slug": "salmon-en-freidora-de-aire-tiempo-temperatura-jugoso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiempos-temperaturas-recetas",
+  "title": "Salmón en Freidora de Aire: Tiempo Exacto para Dejarlo Jugoso",
+  "metaDescription": "Salmón en Freidora de Aire: Tiempo Exacto para Dejarlo Jugoso. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia y.",
+  "primaryKeyword": "salmon en freidora de aire tiempo",
+  "secondaryKeywords": [
+    "salmon en freidora de aire tiempo",
+    "salmon en freidora de aire tiempo paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Láminas Papel Perforado Redondo 18 cm"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"salmon en freidora de aire tiempo\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Láminas Papel Perforado Redondo 18 cm"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "3,8L a 6,5L (cesta ≥ 19 x 19 cm para 2 lomos)",
+    "basketDimensionsCm": "19 x 19 cm a 24 x 24 cm útiles",
+    "portionsOrFit": "2 lomos de 150–180 g en 4,7L; hasta 4 lomos en 6L–6,5L",
+    "powerAndTemp": "185 °C – 195 °C | 7 a 10 minutos (fresco sin dar la vuelta)",
+    "keyAlert": "No te pases de 10 minutos en lomos de 2,5 cm o aparecerá albúmina blanca y sequedad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1223,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tiempo exacto para cocinar lomos de salmón fresco de unos 2,5 cm de grosor en freidora de aire y dejarlos jugosos es de 8 a 9 minutos a 190 °C (o 7 minutos si lo prefieres poco hecho en el centro), colocándolos con la piel hacia abajo y sin necesidad de darles la vuelta. Si el salmón está congelado, cocina de 12 a 14 minutos a 185 °C.",
+  "verdictBullets": [
+    "Regla del grosor: 8 min a 190 °C para lomos de 2–2,5 cm; 10 min si superan los 3,5 cm de espesor.",
+    "Piel hacia abajo: protege la carne del calor inferior, queda crujiente si la secas bien y evita que el lomo se deshaga al sacarlo.",
+    "Sin dar la vuelta: voltear el salmón a mitad de ciclo suele romper las lascas; el aire envolvente de la cesta cocina por arriba y los lados.",
+    "Capacidad real: 2 lomos individuales (150–170 g) entran holgados en 3,8L–4,7L; 4 lomos caben en cestas cuadradas de 6L–6,5L."
+  ],
+  "comparisonTable": {
+    "caption": "Tabla de tiempos y temperaturas para salmón en freidora de aire según corte y grosor",
+    "headers": [
+      "Corte y estado del salmón",
+      "Grosor / peso",
+      "Temperatura y tiempo",
+      "Capacidad por tanda (5,5L)"
+    ],
+    "rows": [
+      [
+        "Lomo fresco (punto jugoso)",
+        "2–2,5 cm (150–180 g)",
+        "190 °C | 8 minutos (sin voltear)",
+        "3 a 4 lomos con 1 cm entre sí"
+      ],
+      [
+        "Lomo fresco grueso (cola alta)",
+        "3–3,5 cm (200–220 g)",
+        "185 °C | 10–11 minutos",
+        "2 a 3 lomos sin tocarse"
+      ],
+      [
+        "Suprema o rodaja fina",
+        "1,5 cm (130 g)",
+        "190 °C | 6–7 minutos",
+        "3 unidades en una capa"
+      ],
+      [
+        "Lomo congelado (sin descongelar)",
+        "2,5 cm (150 g)",
+        "185 °C | 12–14 min (condimentar al min 5)",
+        "3 lomos separados"
+      ],
+      [
+        "Salmón en dados para poké",
+        "Cubos de 2 x 2 cm",
+        "195 °C | 5–6 minutos (agitar al min 3)",
+        "400 g en una sola capa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Láminas Papel Perforado Redondo 18 cm",
+      "badge": "Protección sin perder flujo",
+      "bestFor": "Evitar que la piel del salmón se pegue a la rejilla dejando pasar el aire caliente",
+      "capacityOrFormat": "Pack de 100 láminas precortadas de 18 cm (aptas para cestas de 3,8L a 5,5L)",
+      "powerOrTemp": "Resiste hasta 220 °C – 230 °C en ciclos cortos sin quemarse",
+      "coatingOrMaterial": "Papel vegetal / pergamino con recubrimiento de silicona alimentaria sin blanqueadores",
+      "priceRange": "7 € – 11 € / $8 – $12 USD",
+      "keySpecs": [
+        "Perforaciones distribuidas que mantienen la convección inferior",
+        "Diámetro de 18 cm compatible con cestas cuadradas de 19–22 cm",
+        "Superficie antiadherente para que la piel no se desgarre al servir",
+        "Reduce los olores persistentes y facilita la limpieza de la rejilla"
+      ],
+      "pros": [
+        "Impide que el pescado se pegue a los agujeros de la rejilla metálica",
+        "Al ser perforado, no crea efecto vapor debajo de la piel como el papel liso",
+        "Colocar peso encima (los propios lomos) evita que el papel vuele hacia la resistencia"
+      ],
+      "cons": [
+        "No retiene salsas líquidas como teriyaki o miel y mostaza (gotean al fondo)",
+        "Nunca debes meter la lámina sola durante el precalentamiento porque volará"
+      ],
+      "analysis": "Cocinar pescado en la freidora de aire tiene dos pequeños enemigos cotidianos: la piel que se queda adherida a la rejilla antiadherente y el olor que cuesta eliminar si gotea grasa en exceso. Las Láminas Papel Perforado Redondo 18 cm resuelven el primer problema sin arruinar la circulación del aire. Al contar con decenas de orificios troquelados, el flujo caliente sigue subiendo desde el fondo y ayuda a que la piel del salmón quede tersa en lugar de cocida en su propio jugo. Eso sí, recuerda dos reglas de seguridad: colócalas siempre después de precalentar y asegúrate de que el peso de los lomos cubra el centro del papel para que el ventilador superior no lo levante hacia la resistencia.",
+      "queryES": "Láminas Papel Perforado Redondo 18 cm freidora aire",
+      "queryUS": "Perforated Air Fryer Parchment Paper Liners 7 inch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el salmón queda perfecto en airfryer (y cuándo se pasa)",
+      "level": 2,
+      "paragraphs": [
+        "El salmón es uno de los alimentos que mejor responde a la freidora de aire gracias a su alto contenido en grasa saludable intramuscular. Mientras que un pescado blanco magro requiere vigilancia extrema para no secarse, el salmón tolera ráfagas de aire a 190 °C que doran el exterior en apenas 8 minutos manteniendo las lascas internas melosas y brillantes.",
+        "El error más común es aplicar tiempos de horno convencional (15 o 20 minutos). En una cámara pequeña de freidora de aire, pasar de 11 o 12 minutos en un lomo fresco de 2,5 cm provoca que las proteínas expulsen esa sustancia blanca llamada albúmina y la carne quede compacta y astillosa."
+      ],
+      "bullets": [
+        "Temperatura interna ideal: entre 52 °C y 56 °C si te gusta jugoso y ligeramente rosado en el centro.",
+        "Punto más hecho: 60 °C – 62 °C (añade 1 minuto extra), sin superar los 65 °C."
+      ]
+    },
+    {
+      "heading": "Cómo preparar el lomo paso a paso antes de meterlo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sazonar, seca bien el lomo de salmón con papel de cocina absorbente, prestando especial atención al lado de la piel. La humedad superficial frena el dorado y hace que la piel quede gomosa. Unta o pulveriza media cucharadita de aceite de oliva sobre la carne y añade sal, pimienta negra, ajo en polvo o eneldo.",
+        "Precalienta la freidora 3 minutos a 190 °C. Coloca el salmón con la piel hacia abajo sobre la rejilla o sobre una lámina perforada, dejando al menos 1 cm entre piezas para que el aire envuelva los laterales."
+      ],
+      "callout": {
+        "label": "Consejo de Capacidad",
+        "text": "Si compras una pieza entera de cola o lomo largo de 500–600 g, córtala en 3 o 4 porciones iguales antes de cocinar: las piezas cortas se hacen más parejas y aprovechan mejor las esquinas de la cesta."
+      }
+    },
+    {
+      "heading": "Salmón congelado o con glaseado dulce: ajustes clave",
+      "level": 2,
+      "paragraphs": [
+        "Si olvidaste sacar el salmón del congelador, puedes cocinarlo directamente. Enjuaga brevemente bajo el grifo frío la capa superficial de hielo (escarcha de glaseado), sécalo con papel y cocínalo a 185 °C durante 5 minutos primero. Pasado ese tiempo, abre la cesta, pincela con aceite y especias —que ahora sí se adherirán a la superficie templada— y termina otros 7 a 9 minutos.",
+        "Si preparas salmón con salsa teriyaki, miel y mostaza o glaseado de soja y azúcar moreno, recuerda que los azúcares caramelizan muy rápido a 190 °C. Baja la temperatura a 180 °C o aplica el glaseado solo en los últimos 3 minutos de cocción para evitar que la superficie se queme antes de que el centro esté hecho."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hay que dar la vuelta al salmón en la freidora de aire?",
+      "answer": "No hace falta dar la vuelta a los lomos de salmón. Colocarlos con la piel hacia abajo protege la carne delicada, facilita despegarlos al servir y permite que el aire caliente dore la parte superior y los laterales de forma uniforme en 8–9 minutos."
+    },
+    {
+      "question": "¿Cuánto salmón cabe en una freidora de aire de 4 a 5 litros?",
+      "answer": "En una freidora de 3,8 a 4,7 litros caben cómodamente 2 lomos individuales de 150 a 180 gramos sin tocarse. En modelos de 5,5 a 6,5 litros con cesta cuadrada amplia entran 3 o 4 lomos por tanda."
+    },
+    {
+      "question": "¿Cómo quitar el olor a salmón de la freidora de aire después de cocinar?",
+      "answer": "Lava la cubeta y la rejilla con agua caliente y jabón en cuanto se templen. Si persiste el olor, coloca medio limón exprimido con agua en un cuenco apto dentro de la cesta y calienta 3 minutos a 180 °C para neutralizar los restos en la cámara."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-tiempos-temperaturas-freidora-de-aire-completa",
+    "como-convertir-recetas-de-horno-a-freidora-de-aire",
+    "hay-que-precalentar-la-freidora-de-aire-cuando-si-y-no",
+    "como-cocinar-alimentos-congelados-en-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

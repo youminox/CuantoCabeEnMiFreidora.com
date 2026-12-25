@@ -1,0 +1,213 @@
+{
+  "id": 52,
+  "slug": "batch-cooking-semanal-en-freidora-de-aire-orden-platos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "freidoras-doble-cesta-hornos",
+  "title": "Batch Cooking en Freidora de Aire: Orden de Platos para 5 Días",
+  "metaDescription": "Batch Cooking en Freidora de Aire: Orden de Platos para 5 Días. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia.",
+  "primaryKeyword": "batch cooking en freidora de aire",
+  "secondaryKeywords": [
+    "batch cooking en freidora de aire",
+    "batch cooking en freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Ninja Foodi MAX Dual Zone 9.5L"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"batch cooking en freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Ninja Foodi MAX Dual Zone 9.5L",
+    "Moldes Silicona Rectangulares Ninja Dual"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "6 L a 9,5 L (ideal doble cesta)",
+    "basketDimensionsCm": "23 × 23 cm o 2 cajones de 21 × 16 cm",
+    "portionsOrFit": "10 a 12 raciones semanales en 90 minutos",
+    "powerAndTemp": "160 °C – 200 °C en tandas escalonadas",
+    "keyAlert": "Sigue siempre el orden: alimentos limpios/secos primero, salsas y pescados al final"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1373,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer batch cooking en freidora de aire para 5 días en menos de 90 minutos, sigue un orden estricto sin lavar la cesta entre tandas: empieza por alimentos secos y suaves (frutos secos, garbanzos especiados, huevos), sigue con verduras asadas y tubérculos (boniato, brócoli, pimientos), pasa a proteínas blancas (pechuga de pollo, pavo) y deja para el final carnes marinadas y pescados como el salmón.",
+  "verdictBullets": [
+    "Ahorro de tiempo: aprovecha el calor residual pasando de temperaturas bajas (160 °C) a altas (200 °C).",
+    "Sin lavar entre medias: cocinar de limpio a graso evita transferir sabor a pescado a las verduras.",
+    "Capacidad óptima: en una cesta de 6 L o doble cesta de 9,5 L preparas 10 raciones en 5–6 tandas.",
+    "Conservación: deja enfriar por completo sobre rejilla antes de cerrar los tápers para no generar vapor."
+  ],
+  "comparisonTable": {
+    "caption": "Orden exacto de tandas para 5 días de batch cooking en freidora de aire (aprox. 85 minutos)",
+    "headers": [
+      "Orden",
+      "Alimento / Preparación",
+      "Temperatura y tiempo",
+      "Capacidad por tanda (cesta 6 L / dual)",
+      "Conservación en nevera"
+    ],
+    "rows": [
+      [
+        "1. Secos",
+        "Garbanzos crujientes o boniato en dados",
+        "180 °C · 15–18 min",
+        "500 g escurridos / 700 g boniato",
+        "4–5 días en bote hermético / táper"
+      ],
+      [
+        "2. Huevos",
+        "Huevos cocidos sin agua (en cáscara)",
+        "130 °C · 14 min",
+        "6 a 8 huevos sin tocarse",
+        "5 días con cáscara en nevera"
+      ],
+      [
+        "3. Verduras",
+        "Brócoli, calabacín, pimientos y cebolla",
+        "190 °C · 12–14 min",
+        "600–700 g troceados",
+        "4 días en táper de cristal"
+      ],
+      [
+        "4. Ave limpia",
+        "Pechugas o contramuslos de pollo al limón",
+        "195 °C · 14–18 min",
+        "4 pechugas o 5 contramuslos",
+        "4 días (o congelar 2 raciones)"
+      ],
+      [
+        "5. Carne/Salsa",
+        "Albóndigas, lomo adobado o tofu marinado",
+        "190 °C · 12–15 min",
+        "500–600 g en molde de silicona",
+        "4 días en nevera"
+      ],
+      [
+        "6. Pescado",
+        "Lomos de salmón o merluza con hierbas",
+        "185 °C · 10–12 min",
+        "4 lomos de 150 g",
+        "2–3 días (consumir lunes-miércoles)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ninja Foodi MAX Dual Zone 9.5L",
+      "badge": "Ideal para batch cooking rápido",
+      "bestFor": "Quienes preparan el menú de lunes a viernes en menos de una hora",
+      "capacityOrFormat": "9,5 litros totales (2 cajones de 4,75 L cada uno)",
+      "powerOrTemp": "2470 W · 40 °C a 240 °C",
+      "coatingOrMaterial": "Revestimiento cerámico antiadherente",
+      "priceRange": "189 € – 229 € / $179 – $219 USD",
+      "keySpecs": [
+        "Permite cocinar verduras en un cajón y pollo en el otro simultáneamente",
+        "Reduce a la mitad el número de tandas del domingo",
+        "Función SYNC y MATCH para gestionar tiempos distintos",
+        "Cajones aptos para lavavajillas al terminar toda la sesión"
+      ],
+      "pros": [
+        "Recorta el tiempo total de batch cooking de 90 minutos a unos 45–50 minutos",
+        "Cero mezcla de jugos entre carnes y verduras",
+        "Gran potencia que mantiene el ritmo sin pausas de recalentamiento"
+      ],
+      "cons": [
+        "Ocupa más espacio en la cocina que un modelo de cesta única",
+        "No admite moldes redondos de más de 16 cm de diámetro"
+      ],
+      "analysis": "Hacer batch cooking semanal en una freidora pequeña de 3,5 litros puede volverse pesado por la cantidad de tandas necesarias. Con la Ninja Foodi MAX Dual Zone de 9,5 litros duplicas el rendimiento: mientras el cajón izquierdo asa 700 gramos de boniato y pimientos a 190 °C, el cajón derecho cocina cuatro pechugas de pollo jugosas a 195 °C. Al terminar las cinco tandas principales en apenas 50 minutos, metes ambos cajones al lavavajillas y tienes diez raciones listas para combinar durante toda la semana.",
+      "queryES": "Ninja Foodi MAX Dual Zone 9.5L AF400EU",
+      "queryUS": "Ninja Foodi DualZone XL 10QT DZ401"
+    },
+    {
+      "name": "Moldes Silicona Rectangulares Ninja Dual",
+      "badge": "Accesorio clave sin fregar",
+      "bestFor": "Evitar limpiar la cesta entre tandas con adobos o salsas",
+      "capacityOrFormat": "Pack de 2 moldes rectangulares de 19,5 × 12,7 × 7 cm",
+      "powerOrTemp": "Silicona alimentaria libre de BPA resistente hasta 230 °C",
+      "coatingOrMaterial": "Silicona gruesa antiadherente con canales de drenaje",
+      "priceRange": "12 € – 18 € / $12 – $16 USD",
+      "keySpecs": [
+        "Diseño rectangular exacto para cajones de doble cesta de 7,6 a 9,5 L",
+        "Asas laterales para extraer la comida caliente sin quemarse",
+        "Canales en el fondo que separan la grasa del alimento",
+        "Reutilizables y aptos para lavavajillas"
+      ],
+      "pros": [
+        "Permiten pasar de pollo adobado a salmón sin lavar la cesta metálica",
+        "Retienen jugos valiosos para acompañar el táper de arroz o quinoa",
+        "Protegen el antiadherente original de la freidora"
+      ],
+      "cons": [
+        "Bloquean ligeramente el aire inferior; añade 2 minutos si buscas mucho crujiente",
+        "Verifica las medidas exactas si tu freidora es de cesta única cuadrada"
+      ],
+      "analysis": "En una sesión de batch cooking, tener un par de moldes de silicona rectangulares (o cuadrados de 20 cm si usas una freidora de 6 L) ahorra el mayor fastidio: tener que esperar a que se enfríe la cesta para fregarla antes de meter el pescado o las albóndigas. Al colocar el salmón o el pollo marinado dentro del molde de silicona, todos los jugos y especias quedan contenidos allí; basta retirar el molde con sus asas, servir en el táper y dejar la cubeta principal prácticamente limpia.",
+      "queryES": "moldes silicona Ninja Foodi Dual Zone 9.5L",
+      "queryUS": "silicone liners Ninja Dual Zone air fryer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La regla de oro del orden: de limpio a graso y de seco a húmedo",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para completar la comida de cinco días en una sola sesión no está en cocinar más rápido, sino en evitar paradas para limpiar la cubeta. Si empiezas por unos muslos de pollo con salsa barbacoa y luego quieres asar brócoli, tendrás que fregar la rejilla caliente o las verduras sabrán a pollo quemado.",
+        "Organizando las tandas desde los ingredientes más secos y neutros hasta los más aromáticos y grasos, la propia freidora ya está precalentada para la siguiente tanda y solo necesitas pasar un papel de cocina absorbente entre el paso 4 y el paso 5."
+      ],
+      "bullets": [
+        "Paso 1 y 2 (secos y cáscara): garbanzos especiados, patatas/boniato y huevos cocidos dejan la cesta impoluta.",
+        "Paso 3 (verduras): solo llevan una pulverización ligera de aceite y sal.",
+        "Paso 4 y 5 (carnes): sueltan algo de grasa, pero mantienen la cubeta lista para el pescado final."
+      ]
+    },
+    {
+      "heading": "Cómo recalentar los tápers en la freidora sin resecar la comida",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja enorme frente al microondas es que la freidora de aire devuelve la textura crujiente a las patatas, los garbanzos o las empanadas cocinadas días atrás. Sin embargo, si recalientas una pechuga de pollo a 200 °C durante 8 minutos, quedará seca como el cartón.",
+        "Para recalentar comida de batch cooking correctamente, usa temperaturas moderadas entre 150 °C y 165 °C durante 4 a 6 minutos. En el caso de carnes magras, pulveriza unas gotas de agua o añade una cucharada de su propio jugo antes de calentar; así mantienes la humedad interior mientras el exterior recupera temperatura."
+      ],
+      "callout": {
+        "label": "Truco de conservación",
+        "text": "Nunca cierres el táper con la comida recién salida de la freidora. Déjala enfriar 20 minutos sobre una rejilla o plato abierto para que no condense agua y ablande el dorado."
+      }
+    },
+    {
+      "heading": "Qué platos NO conviene incluir en el batch cooking de freidora",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la freidora resuelve el 80 % de un menú semanal saludable, hay preparaciones que pierden calidad tras 48 horas en nevera. Las patatas fritas en bastones finos, por ejemplo, se reblandecen al enfriarse aunque luego mejoren un poco al recalentarlas; para batch cooking funcionan mucho mejor los dados de boniato, las patatas gajo gruesas o las verduras asadas.",
+        "Tampoco merece la pena cocinar rebozados delicados (como croquetas o calamares) con cinco días de antelación. Resérvalos para prepararlos frescos en 10 minutos entre semana mientras los acompañas con las verduras y guarniciones que ya dejaste listas el domingo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos días aguanta el pollo cocinado en freidora de aire en la nevera?",
+      "answer": "Bien refrigerado a 4 °C en un recipiente hermético de cristal, el pollo o pavo asado aguanta perfectamente entre 3 y 4 días. Si preparas comida para 5 días, deja las raciones del jueves y viernes en el congelador y pásalas a la nevera la noche anterior."
+    },
+    {
+      "question": "¿Cómo se hacen huevos cocidos en freidora de aire para toda la semana?",
+      "answer": "Coloca los huevos enteros con cáscara directamente sobre la rejilla sin agua, a 130 °C durante 13–14 minutos para yema cuajada (o 10 minutos para yema cremosa). Al terminar, pásalos inmediatamente a un bol con agua y hielo durante 5 minutos para pelarlos fácil."
+    },
+    {
+      "question": "¿Se puede usar papel vegetal perforado en todas las tandas del batch cooking?",
+      "answer": "Sí, pero evita ponerlo solo durante el precalentamiento sin comida encima porque el ventilador podría levantarlo hacia la resistencia. Úsalo especialmente en las últimas tandas de carnes adobadas y pescado para no tener que fregar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-freidoras-de-aire-doble-cesta",
+    "cosori-dual-blaze-twinfry-10l-analisis",
+    "ninja-foodi-max-dual-zone-9-5l-af400eu-analisis",
+    "ninja-double-stack-xl-9-5l-sl400eu-analisis",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-para-4-6-personas-familia"
+  ]
+}

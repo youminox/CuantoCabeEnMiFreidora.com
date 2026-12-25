@@ -1,0 +1,187 @@
+{
+  "id": 47,
+  "slug": "cuanto-consume-una-freidora-de-aire-kwh-euros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consumo-salud-materiales",
+  "title": "¿Cuánto Consume una Freidora de Aire en kWh y Dinero al Mes?",
+  "metaDescription": "¿Cuánto Consume una Freidora de Aire en kWh y Dinero al Mes?. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia y.",
+  "primaryKeyword": "cuanto consume una freidora de aire",
+  "secondaryKeywords": [
+    "cuanto consume una freidora de aire",
+    "cuanto consume una freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Cosori TurboBlaze 6L"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"cuanto consume una freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Cosori TurboBlaze 6L"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "Modelos de 3,5 L a 9,5 L",
+    "basketDimensionsCm": "Potencia nominal de 1400 W a 2400 W",
+    "portionsOrFit": "Ciclo medio de 20 min = 0,35 a 0,48 kWh",
+    "powerAndTemp": "Termostato cíclico (60–75 % de uso real)",
+    "keyAlert": "La potencia máxima en W no se mantiene todo el tiempo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1503,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una freidora de aire doméstica de 1500 W a 1750 W consume entre 0,35 y 0,48 kWh por cada cocción de 20 minutos, lo que equivale a unos 0,05 € a 0,09 € por uso (con la luz a 0,15 €/kWh). Usándola todos los días durante un mes, el gasto eléctrico mensual ronda entre 1,80 € y 3,00 € en total.",
+  "verdictBullets": [
+    "Consumo real medio: una freidora de 1700 W no gasta 1,7 kWh por hora seguida porque el termostato corta la resistencia al alcanzar la temperatura.",
+    "Coste por receta de 20 min a 190 °C: aprox. 0,40 kWh (entre 0,06 € y 0,08 € en España, o 0,05–0,07 USD en EE. UU.).",
+    "Gasto mensual con 1 uso diario de 20 min: entre 11 y 14 kWh al mes (menos de 2,50 € en factura).",
+    "El tamaño importa: una cesta de 6 L consume casi lo mismo que una de 4 L si solo cocinas una tanda en lugar de dos."
+  ],
+  "comparisonTable": {
+    "caption": "Consumo eléctrico real en kWh y coste estimado por uso y al mes (referencia 0,16 €/kWh)",
+    "headers": [
+      "Capacidad y potencia",
+      "Tiempo de uso",
+      "Consumo real (kWh)",
+      "Coste por uso / Mes (1 uso al día)"
+    ],
+    "rows": [
+      [
+        "Compacta 3,5 L (1400 W)",
+        "15 min",
+        "0,24 kWh",
+        "0,04 € / 1,15 € al mes"
+      ],
+      [
+        "Estándar 5,5–6 L (1700 W)",
+        "20 min",
+        "0,40 kWh",
+        "0,06 € / 1,92 € al mes"
+      ],
+      [
+        "Estándar 6 L (1700 W) receta larga",
+        "35 min",
+        "0,68 kWh",
+        "0,11 € / 3,26 € al mes"
+      ],
+      [
+        "Doble cesta 9,5 L (2400 W)",
+        "25 min",
+        "0,72 kWh",
+        "0,12 € / 3,45 € al mes"
+      ],
+      [
+        "Horno eléctrico convencional (2500 W)",
+        "45 min (incl. precal.)",
+        "1,35 kWh",
+        "0,22 € / 6,48 € al mes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cosori TurboBlaze 6L",
+      "badge": "Alta eficiencia energética",
+      "bestFor": "Quienes cocinan a diario para 2 a 4 personas y buscan reducir tiempos de cocción",
+      "capacityOrFormat": "6 litros (cesta de 23,5 x 23,5 cm)",
+      "powerOrTemp": "1725 W con motor DC variable (30 °C a 230 °C)",
+      "coatingOrMaterial": "Antiadherente cerámico sin PFOA",
+      "priceRange": "135 € - 165 €",
+      "keySpecs": [
+        "Motor DC de 5 velocidades que reduce el tiempo de cocinado hasta un 20 %",
+        "Precalentamiento rápido en apenas 3 minutos",
+        "Cesta amplia para evitar hacer dos tandas consecutivas",
+        "Consumo en espera (standby) inferior a 1 W"
+      ],
+      "pros": [
+        "Al cocinar más rápido que un motor AC tradicional, gasta menos kWh por receta",
+        "En su base de 23,5 cm caben 4 filetes de salmón o 750 g de patatas de una sola vez",
+        "Ajuste fino de temperatura desde 30 °C para fermentar o deshidratar"
+      ],
+      "cons": [
+        "Su pico de 1725 W exige no compartir regleta con microondas o cafetera a la vez",
+        "No tiene doble cubeta independiente para dos temperaturas simultáneas"
+      ],
+      "analysis": "Cuando se mide el consumo eléctrico real de una freidora de aire, el dato clave no es solo la potencia en vatios de la etiqueta, sino cuántos minutos necesita para terminar un plato sin hacer dos tandas. La Cosori TurboBlaze 6L combina 1725 W con un motor de corriente continua (DC) que ajusta las revoluciones del ventilador según el programa. Esto le permite dorar 700 g de patatas frescas en unos 18 a 20 minutos sin apilarlas en exceso, consumiendo alrededor de 0,41 kWh en todo el ciclo. Si comparamos ese rendimiento con una freidora pequeña de 3,5 L (1400 W) que obliga a hacer dos tandas de 18 minutos para la misma cantidad de comida (0,58 kWh en total), el modelo de 6 litros termina ahorrando electricidad cada semana.",
+      "queryES": "Cosori TurboBlaze 6L freidora de aire",
+      "queryUS": "Cosori TurboBlaze 6 Quart air fryer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo calcular los kWh reales que gasta tu freidora de aire",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente multiplica directamente los vatios de la caja (por ejemplo, 1700 W = 1,7 kW) por las horas de uso y asume que ese es su consumo. Sin embargo, una freidora de aire funciona mediante un termostato cíclico: durante los primeros 3 o 4 minutos la resistencia trabaja al 100 % para calentar la cámara, pero en cuanto alcanza los 190 °C o 200 °C se apaga de forma intermitente y solo funciona el ventilador (unos 30-50 W).",
+        "En mediciones reales con enchufe vatímetro, el factor de uso efectivo de la resistencia suele situarse entre el 65 % y el 75 % del tiempo total en cocciones a 180–200 °C. Por tanto, la fórmula práctica es: Potencia (kW) x Horas de uso x 0,70. Para una freidora de 1,7 kW usada 20 minutos (0,33 horas), el cálculo queda en 1,7 x 0,33 x 0,70 = 0,39 kWh."
+      ],
+      "bullets": [
+        "Precalentamiento (3 min a 200 °C): aprox. 0,08 kWh (consume casi al 100 %).",
+        "Tanda de patatas o pollo (20 min a 190 °C): aprox. 0,38–0,42 kWh.",
+        "Modo deshidratar (4 horas a 55 °C): aprox. 0,65–0,85 kWh en total gracias al bajo ciclo térmico."
+      ]
+    },
+    {
+      "heading": "Cuánto cuesta en euros o dólares al mes según tu tarifa",
+      "level": 2,
+      "paragraphs": [
+        "Para traducir esos kWh a dinero en la factura de la luz, basta con multiplicar por el precio medio de tu tarifa eléctrica. Tomando como referencia un coste medio de 0,16 €/kWh (impuestos incluidos en una tarifa estándar en España) o unos 0,16 USD/kWh en Estados Unidos, cocinar una cena completa de 20 minutos cuesta unos 6 céntimos.",
+        "Si utilizas la freidora de aire una vez al día durante los 30 días del mes, el consumo acumulado ronda los 12 kWh mensuales, es decir, unos 1,92 € al mes. Incluso en hogares de cuatro personas que la encienden dos veces al día (desayuno o merienda y cena), el impacto mensual en el recibo rara vez supera los 4 €."
+      ],
+      "callout": {
+        "label": "Dato de Factura",
+        "text": "En horas valle o tarifas nocturnas (0,08–0,10 €/kWh), cada tanda de 20 minutos en una freidora de 6 litros baja a apenas 0,03 € - 0,04 €, menos de lo que cuesta calentar aceite en sartén durante 12 minutos."
+      }
+    },
+    {
+      "heading": "Por qué una freidora más grande no siempre gasta más luz",
+      "level": 2,
+      "paragraphs": [
+        "Existe la creencia de que comprar una freidora de 3,5 litros con 1400 W ahorra electricidad frente a una de 6 litros con 1750 W. En la práctica, si cocinas para dos o tres personas, en una cesta estrecha de 18 cm de diámetro no caben más de 400 g de patatas en una capa aireada; si metes más, se cuecen al vapor y tienes que alargar el tiempo a 30 minutos o hacer dos tandas.",
+        "Al hacer dos tandas de 18 minutos en el modelo pequeño (36 minutos en total), terminas consumiendo más kWh que haciendo una sola tanda de 20 minutos en una cesta cuadrada de 23 o 24 cm. Lo mismo ocurre con los modelos de doble cesta de 9,5 litros: si solo cocinas una ración pequeña, puedes activar únicamente una cubeta (la mitad de la potencia total) para no desperdiciar energía."
+      ]
+    },
+    {
+      "heading": "5 trucos prácticos para reducir el consumo eléctrico de tu air fryer",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el gasto mensual ya es muy bajo, optimizar la técnica de cocinado recorta entre un 15 % y un 25 % el tiempo encendido de la resistencia y mejora el punto crujiente de los alimentos.",
+        "Evitar el precalentamiento innecesario en recetas largas (como guisos, verduras asadas o pechugas gruesas) ahorra de inmediato 3 minutos de máxima potencia. Asimismo, limpiar la resistencia y secar bien los alimentos evita que el aparato pierda energía evaporando agua superficial en lugar de dorar."
+      ],
+      "bullets": [
+        "No precalientes si vas a cocinar más de 15 minutos, salvo para filetes finos o repostería.",
+        "Seca las patatas o verduras con paño antes de meterlas: menos agua = menos minutos de resistencia.",
+        "No abras la cesta cada 3 minutos; cada apertura pierde 25–35 °C que el termostato debe recuperar.",
+        "Evita apilar comida: una sola capa se hace en 15–18 min frente a 28 min en montón.",
+        "Desenchufa o apaga la regleta si tu modelo deja la pantalla LED iluminada todo el día."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Consume mucha luz la freidora de aire si se usa todos los días?",
+      "answer": "No. Con un uso diario de 20 minutos a 190 °C, una freidora estándar de 5 a 6 litros consume alrededor de 12 kWh al mes. Con un precio medio de la electricidad de 0,16 €/kWh, eso representa menos de 2 € al mes en tu factura, muy por debajo de un horno eléctrico o una placa vitrocerámica."
+    },
+    {
+      "question": "¿Gasta electricidad la freidora de aire cuando está enchufada y apagada?",
+      "answer": "El consumo en modo espera (standby) de las freidoras digitales modernas oscila entre 0,4 W y 1,2 W para mantener el reloj o el botón táctil encendido. Eso supone menos de 0,9 kWh al mes (unos 0,14 €). Las freidoras analógicas de ruleta mecánica consumen exactamente 0 W cuando el temporizador está en cero."
+    },
+    {
+      "question": "¿Puedo conectar la freidora de aire en el mismo enchufe que otro electrodoméstico?",
+      "answer": "Conviene evitar compartir regleta o enchufe doble con otros aparatos de alto consumo (microondas, tostadora, hervidor o cafetera) mientras están funcionando a la vez. Una freidora de 1700–2400 W consume entre 7,5 A y 10,5 A; sumada a otro aparato similar puede hacer saltar el magnetotérmico de 16 A de la cocina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-freidoras-de-aire-sin-teflon-pfas-cristal-ceramica",
+    "ninja-crispi-freidora-aire-cristal-analisis",
+    "freidoras-de-aire-de-cristal-vidrio-borosilicato",
+    "freidora-de-aire-vs-horno-electrico-consumo-luz",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

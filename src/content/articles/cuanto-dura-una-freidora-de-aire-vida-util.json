@@ -1,0 +1,166 @@
+{
+  "id": 200,
+  "slug": "cuanto-dura-una-freidora-de-aire-vida-util",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-mantenimiento-fallos",
+  "title": "Cuánto Dura una Freidora de Aire y Cómo Alargar su Vida Útil",
+  "metaDescription": "Cuánto Dura una Freidora de Aire y Cómo Alargar su Vida Útil. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia y.",
+  "primaryKeyword": "cuanto dura una freidora de aire",
+  "secondaryKeywords": [
+    "cuanto dura una freidora de aire",
+    "cuanto dura una freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Moulinex Easy Fry Max 5L EZ2458"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"cuanto dura una freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Moulinex Easy Fry Max 5L EZ2458"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "Modelos domésticos de 3.5 L a 10 L",
+    "basketDimensionsCm": "Cestas con recubrimiento PTFE o cerámica",
+    "portionsOrFit": "Vida media de 3 a 6 años (1.000 a 2.500 ciclos)",
+    "powerAndTemp": "1.400 W – 2.400 W con protección térmica",
+    "keyAlert": "El antiadherente suele desgastarse antes que el motor si se usa estropajo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1081,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una freidora de aire doméstica dura de media entre 3 y 6 años (entre 1.000 y 2.000 ciclos de cocción), dependiendo de la frecuencia de uso y del cuidado del recubrimiento antiadherente. Los modelos de gama media-alta con buena disipación térmica y cubetas reemplazables pueden superar los 7 años sin perder potencia.",
+  "verdictBullets": [
+    "Gama económica (<60 €): suele durar 2 a 3 años antes de que falle el temporizador o se levante el teflón.",
+    "Gama media-alta (Cosori, Ninja, Philips, Moulinex): vida útil habitual de 4 a 6+ años con repuestos disponibles.",
+    "El primer elemento en envejecer es el antiadherente de la cesta (a los 18–36 meses si se frota en caliente).",
+    "Dejar 15 cm libres atrás y enfriar 15 minutos antes de mojar la cesta duplica la durabilidad real."
+  ],
+  "comparisonTable": {
+    "caption": "Vida útil estimada por componente y señales de desgaste",
+    "headers": [
+      "Componente",
+      "Duración habitual",
+      "Causa de desgaste prematuro",
+      "¿Tiene arreglo sencillo?"
+    ],
+    "rows": [
+      [
+        "Recubrimiento antiadherente",
+        "2 a 4 años",
+        "Estropajos duros, choque térmico, falta de tacos",
+        "Sí (cubeta nueva 25–45 €)"
+      ],
+      [
+        "Tacos de goma / silicona",
+        "1 a 2 años",
+        "Lavavajillas frecuente con pastillas alcalinas",
+        "Sí (kit repuesto 6–10 €)"
+      ],
+      [
+        "Resistencia y termostato",
+        "4 a 7 años",
+        "Humedad interna o ventilación bloqueada",
+        "Solo en garantía o servicio técnico"
+      ],
+      [
+        "Motor y ventilador",
+        "3 a 6 años (DC más)",
+        "Grasa acumulada en aspas y sobrecalentamiento",
+        "Suele compensar renovar equipo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Moulinex Easy Fry Max 5L EZ2458",
+      "badge": "Durabilidad y reparabilidad",
+      "bestFor": "Quienes buscan una freidora sencilla y robusta con compromiso de repuestos a largo plazo",
+      "capacityOrFormat": "5 litros (cesta de 22 x 22 x 10 cm para 3–4 raciones)",
+      "powerOrTemp": "1.500 W y rango de 80 °C a 200 °C",
+      "coatingOrMaterial": "Cubeta antiadherente libre de PFOA apta para lavavajillas",
+      "priceRange": "79 € – 109 € / $85 – $115",
+      "keySpecs": [
+        "Compromiso de reparabilidad de 15 años del grupo SEB (Moulinex/Tefal)",
+        "10 programas automáticos intuitivos sin complicaciones",
+        "Diseño compacto con buena disipación trasera",
+        "Consumo optimizado frente a hornos tradicionales"
+      ],
+      "pros": [
+        "Acceso garantizado a cestas, rejillas y piezas de repuesto durante años",
+        "Electrónica sencilla menos propensa a fallos de pantalla",
+        "Muy equilibrada en precio y resistencia de materiales"
+      ],
+      "cons": [
+        "No incluye ventana ni conectividad Wi-Fi",
+        "Tope de 200 °C frente a los 230 °C de otros modelos"
+      ],
+      "analysis": "Si te preocupa cuánto dura una freidora de aire porque no quieres tirar el aparato entero si se estropea una pieza a los cuatro años, la Moulinex Easy Fry Max 5L (EZ2458) ofrece una ventaja diferencial: el respaldo de reparabilidad a 15 años del grupo SEB. Su cubeta de 5 litros acomoda con soltura 500 gramos de patatas o cuatro muslos de pollo sin apilar, y su panel digital directo prescinde de florituras electrónicas innecesarias. Es un equipo pensado para durar muchos ciclos diarios con un mantenimiento mínimo.",
+      "queryES": "Moulinex Easy Fry Max 5L EZ2458",
+      "queryUS": "Moulinex Easy Fry 5L air fryer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "De qué depende realmente que una freidora dure 2 años o más de 6",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera parezcan electrodomésticos sencillos, una freidora de aire somete a sus componentes a ciclos térmicos muy agresivos: pasa de 20 °C a 200 °C en apenas tres minutos y vuelve a enfriarse, una o dos veces al día. En un hogar que la usa cinco veces por semana, eso suma más de 250 choques térmicos al año.",
+        "La diferencia entre un modelo económico de 45 euros y una marca consolidada está en la calidad del termistor NTC, los condensadores de la placa de potencia y el grosor del antiadherente. Cuando se ahorra en disipación térmica, el calor del techo acaba fatigando las soldaduras de la pantalla LED mucho antes de que falle la resistencia."
+      ],
+      "bullets": [
+        "Uso diario (1–2 veces/día): vida media de 3 a 4 años en gama básica, 5 a 7 años en gama media-alta.",
+        "Uso ocasional (2–3 veces/semana): puede superar fácilmente los 6 a 8 años.",
+        "Disponibilidad de repuestos: poder comprar una cesta nueva al tercer año alarga la vida otros 3 años más."
+      ]
+    },
+    {
+      "heading": "Los 4 hábitos que acortan a la mitad la vida de tu freidora",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las averías tempranas tienen origen en el uso cotidiano, no en defectos de fábrica. El hábito número uno que destruye las cubetas es meter la cesta ardiendo bajo el chorro de agua fría del fregadero. Ese contraste brusco de 180 °C a 15 °C contrae el metal de golpe, creando microfisuras en el recubrimiento antiadherente.",
+        "El segundo error es usar sprays de aceite comerciales con lecitina de soja o propelentes aerosol: dejan una película gomosa que se carboniza y resulta imposible de quitar sin frotar fuerte. Por último, pegar la trasera a la pared o usar el truco viral de hervir agua con jabón dentro daña la electrónica de forma irreversible."
+      ],
+      "callout": {
+        "label": "Usa Pulverizador Rellenable",
+        "text": "Sustituye los sprays comerciales en aerosol por un pulverizador recargable de vidrio con aceite de oliva virgen extra. Protegerás el antiadherente de tu cesta durante años."
+      }
+    },
+    {
+      "heading": "Cuándo conviene reparar o cambiar piezas vs. comprar una nueva",
+      "level": 2,
+      "paragraphs": [
+        "Si el motor y la pantalla funcionan bien pero el fondo de la cubeta está rayado o se pega todo, no tires la freidora: comprar una cesta o rejilla de repuesto original cuesta entre 25 y 45 euros y deja el equipo como recién estrenado. Lo mismo aplica para los tacos de silicona de la rejilla, que valen menos de 10 euros.",
+        "En cambio, si el fallo está en la resistencia quemada, el motor hace un chirrido metálico grave o aparecen códigos de error E1/E2 fuera de garantía, reparar la placa o la turbina en taller suele superar el 60 % del precio de una freidora moderna, por lo que compensa renovar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo usar la freidora de aire todos los días?",
+      "answer": "No es malo en absoluto; están diseñadas para uso diario. Lo único importante es respetar los 15 cm de ventilación trasera y dejar que el equipo enfríe completamente entre lavados para no fatigar ni la cubeta ni la electrónica."
+    },
+    {
+      "question": "¿Cuánto dura el recubrimiento antiadherente de la cesta?",
+      "answer": "Con esponja suave, utensilios de silicona y sin choques térmicos, un buen antiadherente dura entre 3 y 5 años intacto. Si se usan estropajos abrasivos o se apila la rejilla sin tacos de goma, puede empezar a pelarse en menos de un año."
+    },
+    {
+      "question": "¿Cómo sé que ha llegado el momento de cambiar mi freidora de aire?",
+      "answer": "Las señales claras son: recubrimiento levantado con metal oxidado expuesto que ya no tiene repuesto, olor persistente a cable o plástico quemado, saltos del diferencial eléctrico al encenderla, o fallos repetidos de temperatura que dejan la comida cruda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-freidoras-de-aire-faciles-de-limpiar",
+    "mejores-productos-limpieza-desengrasantes-airfryer",
+    "cestas-rejillas-repuesto-cosori-ninja-cecotec",
+    "como-limpiar-resistencia-superior-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

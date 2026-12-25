@@ -1,0 +1,209 @@
+{
+  "id": 209,
+  "slug": "que-cosas-nunca-meter-en-freidora-de-aire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consumo-salud-materiales",
+  "title": "12 Cosas que Nunca Debes Meter en tu Freidora de Aire",
+  "metaDescription": "12 Cosas que Nunca Debes Meter en tu Freidora de Aire. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia y.",
+  "primaryKeyword": "que no se puede meter en freidora de aire",
+  "secondaryKeywords": [
+    "que no se puede meter en freidora de aire",
+    "que no se puede meter en freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Papel Pergamino Cazoleta Cuadrado 20 cm"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"que no se puede meter en freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Papel Pergamino Cazoleta Cuadrado 20 cm"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "Aplica a todas las capacidades (3 L a 12 L)",
+    "basketDimensionsCm": "Distancia mínima a resistencia: 3-4 cm",
+    "portionsOrFit": "No llenar por encima de la marca MAX",
+    "powerAndTemp": "Evitar alimentos ligeros volátiles a 180-200 °C",
+    "keyAlert": "Papel vacío, rebozados líquidos, quesos sin empanar y palomitas dañan el equipo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1345,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca debes meter en la freidora de aire rebozados líquidos tipo tempura, queso blando sin empanar, alimentos muy ligeros sin peso encima (espinacas frescas sueltas, lonchas de jamón finas o papel pergamino vacío), arroz o pasta crudos, palomitas de maíz en grano, recipientes de plástico o vidrio común, ni demasiada cantidad de comida apilada por encima de la línea MAX.",
+  "verdictBullets": [
+    "El ventilador superior succiona todo lo que pesa poco (papel vegetal vacío, espinacas o lonchas finas de embutido) y lo pega a la resistencia a 200 °C.",
+    "Los rebozados líquidos gotean por la rejilla y se carbonizan en el fondo creando humo espeso sin formar costra crujiente.",
+    "Las palomitas de maíz necesitan más de 210-220 °C sostenidos y granos sueltos pueden colarse en el ventilador o atascar la resistencia.",
+    "Usa cazoletas de papel pergamino con borde alto (20 cm) para salsas o quesos, siempre sujetas por el peso de la comida."
+  ],
+  "comparisonTable": {
+    "caption": "12 alimentos y objetos prohibidos o problemáticos en la freidora de aire y su alternativa segura",
+    "headers": [
+      "Qué evitar meter",
+      "Qué ocurre dentro de la cesta",
+      "Alternativa segura en Airfryer"
+    ],
+    "rows": [
+      [
+        "Rebozado líquido (tempura/cerveza)",
+        "Gotea bajo la rejilla y hace humo",
+        "Rebozado seco (harina + huevo + panko)"
+      ],
+      [
+        "Queso fresco o mozzarella sin empanar",
+        "Se funde al instante y pega al fondo",
+        "Empanarlo doble y congelar 30 min antes"
+      ],
+      [
+        "Hojas ligeras sueltas (espinacas/kale)",
+        "Vuelan hacia la resistencia y arden",
+        "Mezclar con aceite y poner peso o rejilla"
+      ],
+      [
+        "Papel pergamino vacío al precalentar",
+        "Se eleva, toca la resistencia y quema",
+        "Colocarlo solo cuando lleve comida encima"
+      ],
+      [
+        "Palomitas de maíz en grano",
+        "No estallan bien y bloquean el ventilador",
+        "Hacerlas en olla tapada o microondas"
+      ],
+      [
+        "Arroz o pasta crudos",
+        "Necesitan ebullición; quedan duros",
+        "Cocer antes y solo gratinar en molde Pyrex"
+      ],
+      [
+        "Líquidos o sopas sueltas",
+        "Salpican el ventilador al hervir",
+        "Usar molde Pyrex cerrado o cazo"
+      ],
+      [
+        "Tápers de plástico o vidrio normal",
+        "Se derriten o estallan por choque térmico",
+        "Usar vidrio borosilicato o cerámica de horno"
+      ],
+      [
+        "Brócoli o coliflor sin aceite/humedad",
+        "Se resecan y quedan gomosos y quemados",
+        "Rociar 1 cdita de aceite y 2 cdas de agua"
+      ],
+      [
+        "Cortes muy grasos sin control (panceta)",
+        "Humo blanco denso si gotea a 200 °C",
+        "Poner 2 cdas de agua o pan bajo la rejilla"
+      ],
+      [
+        "Tostadas con queso muy alto",
+        "El pan ligero vuela o toca la resistencia",
+        "Sujetar con palillos o rejilla metálica"
+      ],
+      [
+        "Cesta llena por encima de MAX",
+        "Centro crudo y bordes quemados",
+        "Cocinar en 2 tandas en capa única"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Papel Pergamino Cazoleta Cuadrado 20 cm",
+      "badge": "Evita salpicaduras",
+      "bestFor": "Cocinar alimentos con salsa, queso fundido o jugos sin manchar la cesta ni provocar humo",
+      "capacityOrFormat": "20 x 20 cm base x 4,5 cm borde alto (pack de 100 unidades)",
+      "powerOrTemp": "Resiste hasta 220 °C sin quemarse si lleva comida encima",
+      "coatingOrMaterial": "Papel vegetal natural sin blanquear, recubierto con silicona alimentaria",
+      "priceRange": "7 € - 11 € / 8 $ - 12 $",
+      "keySpecs": [
+        "Formato tipo cazoleta con pared de 4,5 cm que retiene salsas y aceites",
+        "Apto para freidoras cuadradas de 5 L a 6,5 L (Cosori, Philips, Cecotec, Ninja)",
+        "Libre de cloro y PFAS",
+        "Desechable y biodegradable tras el uso"
+      ],
+      "pros": [
+        "Permite cocinar queso brie, lasaña o alitas con salsa barbacoa sin que goteen al fondo",
+        "Ahorra el 90 % del fregado tras cenas rápidas",
+        "No requiere cortar ni doblar esquinas"
+      ],
+      "cons": [
+        "Nunca debe introducirse vacío durante el precalentamiento",
+        "Al no estar perforado, la base de patatas o empanados queda algo menos crujiente"
+      ],
+      "analysis": "Estas cazoletas cuadradas de papel pergamino de 20 cm resuelven varios de los errores de la lista anterior: retienen la grasa de carnes jugosas para que no humee en el fondo y evitan que el queso fundido se incruste en la rejilla. Eso sí, recuerda la regla de oro de seguridad: colócala dentro de la cesta únicamente en el momento de meter la comida encima, nunca durante los minutos de precalentamiento en vacío.",
+      "queryES": "papel freidora aire cazoleta cuadrada 20 cm",
+      "queryUS": "air fryer parchment paper liners square 8 inch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El peligro de los alimentos y papeles ligeros cerca de la resistencia",
+      "level": 2,
+      "paragraphs": [
+        "Una freidora de aire mueve un chorro de aire potente desde arriba hacia abajo y vuelve a succionarlo hacia el centro superior donde está la resistencia eléctrica incandescente. Todo aquello que pese pocos gramos y tenga mucha superficie actúa como una vela.",
+        "Es el motivo por el que meter papel vegetal vacío mientras precalientas la máquina es la causa número uno de humo y sustos en cocina: en cuestión de 10 segundos el papel sale disparado hacia arriba, se pega al espiral metálico a más de 300 °C y prende fuego. Lo mismo sucede con hojas de espinaca, chips de kale sin peso, lonchas finas de jamón serrano o rebanadas de pan de molde sin nada encima."
+      ],
+      "bullets": [
+        "Pon siempre la comida repartida en las cuatro esquinas del papel para anclarlo.",
+        "Si asas lonchas de bacon o jamón, coloca encima una rejilla metálica pequeña para sujetarlas.",
+        "Nunca dejes un trozo de papel sobresaliendo por encima del borde de la cesta."
+      ],
+      "callout": {
+        "label": "Alerta de Seguridad",
+        "text": "Si ves humo negro o chispas dentro de tu freidora, apágala y desenchúfala de inmediato. Nunca eches agua dentro de una freidora conectada."
+      }
+    },
+    {
+      "heading": "Alimentos que arruinan el resultado o generan humo blanco",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los objetos peligrosos, hay ingredientes que simplemente no funcionan en este electrodoméstico. Los rebozados húmedos (como la masa Orly de calamares o la tempura líquida) necesitan aceite hirviendo para sellarse al instante. En la freidora de aire, la masa líquida se desliza por los agujeros de la rejilla antes de cuajar, dejando el pescado desnudo arriba y un charco carbonizado abajo.",
+        "También dan problemas los cortes muy grasos (costillas de cerdo ibérico, panceta o hamburguesas con 30 % de grasa) cocinados a 200 °C sin control: la grasa cae sobre el fondo caliente y genera un humo blanco denso que activa los detectores de la cocina. La solución es añadir dos cucharadas de agua debajo de la rejilla (en el fondo de la cubeta exterior) para enfriar las gotas según caen."
+      ],
+      "bullets": [
+        "Sustituye los rebozados líquidos por pan rallado grueso (panko) o harina + huevo + pan.",
+        "Para quesos blandos, congélalos 30 minutos tras empanarlos antes de freírlos a 195 °C."
+      ]
+    },
+    {
+      "heading": "Por qué nunca debes llenar la cesta por encima de la marca MAX",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cestas llevan grabada una línea 'MAX' cerca del borde superior. No es un límite estético: si la comida supera esa altura, queda a menos de 2 centímetros de la resistencia superior y bloquea el retorno del aire al ventilador.",
+        "Cuando sobrecargas una cesta de 5,5 L con 1,5 kg de patatas de golpe, el aire no puede atravesar la montaña central. Las patatas superiores se queman por contacto térmico mientras las del centro se cuecen al vapor y quedan blandas. En freidoras de aire, dividir una carga grande en dos tandas de 12 minutos siempre es más rápido y crujiente que intentar forzar una tanda de 30 minutos."
+      ],
+      "bullets": [
+        "Respeta al menos 3-4 cm libres entre el alimento más alto y la resistencia.",
+        "Si el alimento es voluminoso (como un pollo entero), controla el peso máximo de tu cesta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no se pueden hacer palomitas de maíz en la freidora de aire?",
+      "answer": "La mayoría de freidoras de aire llegan a 200 °C y los granos de maíz necesitan entre 210 °C y 230 °C constantes para estallar bien. Además, los granos y las palomitas recién abiertas son tan ligeras que el ventilador las aspira hacia la resistencia, pudiendo quemarlas o atascar el motor."
+    },
+    {
+      "question": "¿Se puede meter un pollo entero o un asado muy grande?",
+      "answer": "Sí, pero solo si tu freidora tiene al menos 6 litros y deja 3 centímetros libres hasta la resistencia superior. Si la pechuga roza el techo metálico, la piel se carbonizará en 10 minutos mientras el interior sigue crudo."
+    },
+    {
+      "question": "¿Qué hago si necesito calentar salsa o caldo en la freidora?",
+      "answer": "Nunca viertas líquidos directamente en la cesta perforada. Utiliza siempre un recipiente apto para horno (vidrio borosilicato o cerámica) cubierto parcialmente con papel de aluminio bien sujeto para que el ventilador no salpique la salsa hacia arriba."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-freidoras-de-aire-sin-teflon-pfas-cristal-ceramica",
+    "ninja-crispi-freidora-aire-cristal-analisis",
+    "freidoras-de-aire-de-cristal-vidrio-borosilicato",
+    "cuanto-consume-una-freidora-de-aire-kwh-euros",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

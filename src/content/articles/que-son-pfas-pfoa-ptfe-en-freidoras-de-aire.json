@@ -1,0 +1,204 @@
+{
+  "id": 204,
+  "slug": "que-son-pfas-pfoa-ptfe-en-freidoras-de-aire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consumo-salud-materiales",
+  "title": "Qué Son los PFAS, PFOA y PTFE en Freidoras de Aire (Guía Clara)",
+  "metaDescription": "Qué Son los PFAS, PFOA y PTFE en Freidoras de Aire (Guía Clara). Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia.",
+  "primaryKeyword": "pfas pfoa ptfe freidoras de aire",
+  "secondaryKeywords": [
+    "pfas pfoa ptfe freidoras de aire",
+    "pfas pfoa ptfe freidoras de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Ninja CRISPi FN101 Cristal"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"pfas pfoa ptfe freidoras de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Ninja CRISPi FN101 Cristal",
+    "Cosori Turbo Tower Pro Cerámica"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "Modelos sin PTFE: desde 3,8 L (cristal) hasta 10,8 L",
+    "basketDimensionsCm": "Recipientes de vidrio 20 x 20 cm o cerámica doble",
+    "portionsOrFit": "2 a 6 raciones según formato de cubeta",
+    "powerAndTemp": "1700 W a 2600 W · límite seguro PTFE: 250 °C",
+    "keyAlert": "Sin PFOA no equivale a sin PFAS: el PTFE sigue siendo un fluoropolímero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1452,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los PFAS son una familia de miles de sustancias químicas fluoradas; el PTFE (conocido comercialmente como Teflón) es el recubrimiento antiadherente más común de las freidoras de aire, y el PFOA era un compuesto usado para fabricarlo, prohibido en Europa desde 2020. Aunque una cesta de PTFE intacta es estable hasta 250 °C (las airfryers operan a 200-220 °C), si quieres evitar cualquier fluoropolímero debes elegir cubetas de vidrio borosilicato, acero inoxidable 304 o cerámica auténtica.",
+  "verdictBullets": [
+    "Sin PFOA no significa libre de PFAS: casi todas las cestas negras antiadherentes estándar siguen llevando PTFE (un PFAS).",
+    "El PTFE doméstico es estable en la freidora de aire porque el termostato limita la cámara a 200-220 °C, por debajo del umbral de degradación (260 °C).",
+    "Si la cesta se raya hasta verse el metal o se desprende el recubrimiento, conviene sustituir la pieza o pasar a vidrio borosilicato.",
+    "Alternativas 100 % libres de PFAS: vidrio borosilicato (Ninja CRISPi), cerámica mineral (Cosori Turbo Tower Pro) y acero inoxidable 304."
+  ],
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre materiales de cestas en freidoras de aire",
+    "headers": [
+      "Material de la cesta",
+      "¿Contiene PFAS / PTFE?",
+      "Temperatura límite segura",
+      "Facilidad de limpieza"
+    ],
+    "rows": [
+      [
+        "PTFE tradicional (sin PFOA)",
+        "Sí (es un fluoropolímero PFAS)",
+        "250 °C - 260 °C",
+        "Muy alta mientras esté intacto"
+      ],
+      [
+        "Recubrimiento cerámico (sol-gel)",
+        "No (base sílice mineral)",
+        "300 °C - 350 °C",
+        "Alta (pierde antiadherencia en 2-3 años)"
+      ],
+      [
+        "Vidrio borosilicato templado",
+        "No (0 % recubrimientos)",
+        "400 °C+",
+        "Muy alta (apto lavavajillas y estropajo)"
+      ],
+      [
+        "Acero inoxidable 304",
+        "No (metal desnudo)",
+        "500 °C+",
+        "Media (requiere remojo o papel vegetal)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ninja CRISPi FN101 Cristal",
+      "badge": "100 % libre de PFAS",
+      "bestFor": "Quienes buscan eliminar por completo plásticos y recubrimientos antiadherentes en contacto con la comida",
+      "capacityOrFormat": "2 recipientes TempWare de vidrio borosilicato (1,4 L y 3,8 L)",
+      "powerOrTemp": "1700 W · hasta 220 °C aprox.",
+      "coatingOrMaterial": "Vidrio borosilicato resistente al choque térmico + rejilla cerámica",
+      "priceRange": "159 € - 189 € / 159 $ - 179 $",
+      "keySpecs": [
+        "Cabezal térmico portátil PowerPod acoplable sobre dos tamaños de bol",
+        "Recipientes de cristal transparentes aptos para nevera, microondas y lavavajillas",
+        "Control visual de 360 grados durante todo el cocinado",
+        "Tapas herméticas incluidas para guardar sobras en el mismo bol"
+      ],
+      "pros": [
+        "Cero recubrimientos químicos sintéticos en contacto directo con los alimentos",
+        "No absorbe olores ni se raya aunque uses pinzas metálicas",
+        "Ahorra espacio al apilar los boles de cristal dentro del armario"
+      ],
+      "cons": [
+        "El recipiente grande pesa bastante lleno y requiere agarrarlo con ambas manos",
+        "La capacidad máxima (3,8 L) es justa para familias de más de 3 personas"
+      ],
+      "analysis": "La Ninja CRISPi FN101 resuelve de raíz la preocupación por los PFAS sustituyendo la cubeta metálica pintada por recipientes de vidrio borosilicato grueso. El cabezal térmico superior se apoya directamente sobre el bol de 1,4 L (ideal para 1 ración o guarnición) o sobre el bol de 3,8 L (donde caben unas 3 raciones de alitas o 450 g de papas sin amontonar). Al ser cristal inerte, nunca se descascarilla con el paso de los años y soporta lavavajillas intensivos sin degradarse.",
+      "queryES": "Ninja CRISPi FN101 freidora aire cristal",
+      "queryUS": "Ninja CRISPi Portable Glass Air Fryer FN101"
+    },
+    {
+      "name": "Cosori Turbo Tower Pro Cerámica",
+      "badge": "Cerámica sin teflón",
+      "bestFor": "Familias que necesitan gran capacidad vertical con recubrimiento cerámico libre de PTFE",
+      "capacityOrFormat": "10,8 L totales en doble torre vertical (4,3 L + 6,5 L)",
+      "powerOrTemp": "2630 W · 30 °C a 230 °C",
+      "coatingOrMaterial": "Revestimiento cerámico mineral libre de PFAS, PFOA y PTFE",
+      "priceRange": "249 € - 289 € / 259 $ - 299 $",
+      "keySpecs": [
+        "Doble cesta apilada en vertical para ahorrar espacio de encimera",
+        "Doble resistencia superior e inferior en la cámara principal",
+        "Motor DC silencioso de alta velocidad con control por app VeSync",
+        "Soporta hasta 230 °C reales para asados y grill"
+      ],
+      "pros": [
+        "Revestimiento cerámico resistente a altas temperaturas sin emitir vapores fluorados",
+        "Enorme capacidad para 5-6 personas ocupando el ancho de una freidora normal",
+        "Incluye rejilla metálica para cocinar en tres niveles simultáneos"
+      ],
+      "cons": [
+        "Precio elevado propio de gama alta",
+        "Como toda cerámica, conviene evitar cambios bruscos de temperatura bajo el grifo"
+      ],
+      "analysis": "Para quienes cocinan para toda la familia y descartan el PTFE tradicional, la Cosori Turbo Tower Pro emplea un esmalte cerámico mineral en sus dos cestas apiladas (4,3 L arriba y 6,5 L abajo). Esta formulación no contiene fluoropolímeros, por lo que permite trabajar hasta 230 °C con total tranquilidad. Su diseño vertical aprovecha la altura de la cocina para ofrecer 10,8 litros reales en apenas 30 cm de ancho, manteniendo el flujo rápido característico de la marca.",
+      "queryES": "Cosori Turbo Tower Pro Cerámica",
+      "queryUS": "Cosori Turbo Tower Pro Ceramic Air Fryer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia exacta entre PFAS, PFOA y PTFE",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual confundir estas tres siglas porque aparecen juntas en las etiquetas de los electrodomésticos. PFAS (sustancias perfluoroalquiladas y polifluoroalquiladas) es el nombre paraguas que agrupa a más de 4.700 compuestos químicos sintéticos muy resistentes al agua, la grasa y el calor, apodados 'químicos eternos' por su lentitud para degradarse en el medio ambiente.",
+        "Dentro de esa gran familia está el PTFE (politetrafluoroetileno), el polímero sólido que recubre el interior de la mayoría de cestas y rejillas antiadherentes negras. Por último, el PFOA (ácido perfluorooctanoico) era un agente químico auxiliar que se utilizaba durante la fabricación del PTFE, no el recubrimiento en sí. El PFOA se prohibió en la Unión Europea y Estados Unidos hace años debido a su toxicidad."
+      ],
+      "bullets": [
+        "PFAS: categoría general que engloba a todos los compuestos fluorados.",
+        "PTFE: el plástico antiadherente sólido (Teflón) que toca tus alimentos.",
+        "PFOA: antiguo aditivo de fabricación ya retirado; hoy casi todas las marcas ponen 'Libre de PFOA'."
+      ],
+      "callout": {
+        "label": "Ojo con la Etiqueta",
+        "text": "Que una caja diga '100 % libre de PFOA' NO significa que sea libre de PTFE ni de PFAS. Solo garantiza que no se usó ese aditivo específico al fabricar el antiadherente."
+      }
+    },
+    {
+      "heading": "Cuándo es seguro el PTFE en una freidora de aire y cuándo preocuparse",
+      "level": 2,
+      "paragraphs": [
+        "El PTFE es un material químicamente inerte a temperaturas domésticas normales. Los estudios toxicológicos muestran que empieza a degradarse y liberar humos fluorados (polimerización térmica) a partir de los 260 °C, y de forma significativa por encima de los 300 °C. En una sartén vacía sobre fuego de gas o inducción es fácil superar los 280 °C en dos minutos, pero una freidora de aire está regulada por un termostato electrónico.",
+        "La inmensa mayoría de freidoras de aire operan entre 180 °C y 205 °C (algunas llegan a 220-230 °C), manteniendo un margen de seguridad respecto al umbral crítico. El riesgo práctico aparece cuando el recubrimiento se raya con utensilios metálicos o se levanta por el uso de estropajos abrasivos: aunque ingerir pequeñas escamas de PTFE no se absorbe en el organismo, la superficie pierde eficacia y acumula grasa carbonizada."
+      ],
+      "bullets": [
+        "Usa siempre pinzas de silicona o madera y nunca cortes alimentos dentro de la cesta.",
+        "No precalientes una cesta de PTFE vacía más de 3-4 minutos seguidos a máxima potencia.",
+        "Si ves el aluminio gris asomando bajo el antiadherente negro, compra una cesta de repuesto."
+      ]
+    },
+    {
+      "heading": "Alternativas reales libres de teflón: cristal, cerámica y acero",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres evitar cualquier fluoropolímero por precaución o por durabilidad a largo plazo, tienes tres caminos reales en el mercado. El más limpio es el vidrio borosilicato templado (presente en modelos como la Ninja CRISPi o freidoras halógenas de bol), que no lleva ningún barniz ni pintura y resiste más de 400 °C.",
+        "La segunda opción son las cestas con recubrimiento cerámico (sol-gel a base de sílice), libres de PTFE y PFAS, aunque requieren un poco más de aceite en alimentos magros y suelen perder antiadherencia tras 2 o 3 años de uso intenso. La tercera alternativa son los hornos freidores con bandejas de acero inoxidable 304, prácticamente eternos, donde un trozo de papel pergamino perforado evita que el pescado se pegue."
+      ],
+      "bullets": [
+        "Vidrio borosilicato: 0 % químicos, limpieza fácil, peso algo mayor.",
+        "Cerámica mineral: tacto suave, sin PFAS, sensible a choques térmicos en frío.",
+        "Acero inoxidable 304: irrompible y seguro, pero menos antiadherente con rebozados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las freidoras de aire tienen teflón (PTFE)?",
+      "answer": "No todas, aunque sí alrededor del 80 % de los modelos con cesta negra tradicional. Actualmente existen alternativas con cubeta de vidrio borosilicato (como Ninja CRISPi), cestas con revestimiento cerámico libre de PFAS (Cosori Turbo Tower Pro o GreenPan) y hornos de aire con bandejas de acero inoxidable."
+    },
+    {
+      "question": "¿Es peligroso cocinar con papel pergamino en una cesta con PTFE?",
+      "answer": "Usar papel vegetal o pergamino sin blanquear (libre de cloro) es seguro y además protege el recubrimiento antiadherente de arañazos y salpicaduras ácidas. Solo asegúrate de perforarlo o usar versiones con agujeros y ponerle peso encima para que no salga volando hacia la resistencia."
+    },
+    {
+      "question": "¿Qué temperatura máxima alcanza una freidora de aire?",
+      "answer": "La mayoría de modelos domésticos oscilan entre 200 °C y 205 °C, mientras que algunas freidoras de gama alta alcanzan 220 °C o 230 °C en modo grill. Todas ellas trabajan por debajo del punto de descomposición térmica del PTFE (260 °C)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-freidoras-de-aire-sin-teflon-pfas-cristal-ceramica",
+    "ninja-crispi-freidora-aire-cristal-analisis",
+    "freidoras-de-aire-de-cristal-vidrio-borosilicato",
+    "cuanto-consume-una-freidora-de-aire-kwh-euros",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

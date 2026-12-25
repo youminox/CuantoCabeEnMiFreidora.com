@@ -1,0 +1,181 @@
+{
+  "id": 162,
+  "slug": "empanadas-empanadillas-en-freidora-de-aire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiempos-temperaturas-recetas",
+  "title": "Empanadas y Empanadillas en Freidora de Aire (Dorado Perfecto)",
+  "metaDescription": "Empanadas y Empanadillas en Freidora de Aire (Dorado Perfecto). Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia.",
+  "primaryKeyword": "empanadas en freidora de aire",
+  "secondaryKeywords": [
+    "empanadas en freidora de aire",
+    "empanadas en freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Brocha Silicona Resistente 240°C"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"empanadas en freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Brocha Silicona Resistente 240°C"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "4,5L a 6,5L recomendados",
+    "basketDimensionsCm": "21 x 21 cm a 24 x 24 cm",
+    "portionsOrFit": "4 a 6 empanadillas sin apilar por tanda",
+    "powerAndTemp": "180°C a 195°C (8 a 14 min)",
+    "keyAlert": "No las superpongas ni uses papel sin perforar debajo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1339,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr empanadas y empanadillas doradas y crujientes en freidora de aire, pincela ligeramente la masa con huevo batido o aceite, colócalas en una sola capa con 1 cm de separación y cocina a 185°C durante 10 a 12 minutos (12 a 15 minutos si están congeladas), dándoles la vuelta a mitad de ciclo.",
+  "verdictBullets": [
+    "Temperatura base: 185°C para masa fresca de trigo u hojaldre; 190°C para empanadas argentinas o criollas selladas.",
+    "Capacidad real sin apilar: 4 unidades medianas (12 cm) en cesta de 4L (20 x 20 cm) y hasta 7 en cesta XXL de 6,5L (24 x 24 cm).",
+    "Regla del pincelado: una capa fina de huevo batido con 1 cucharadita de aceite logra color uniforme sin reblandecer la base.",
+    "Giro obligatorio: voltea a los 6 minutos para que el fondo no quede pálido ni húmedo."
+  ],
+  "comparisonTable": {
+    "caption": "Tiempos, temperaturas y capacidad por tipo de empanada en freidora de aire",
+    "headers": [
+      "Tipo de empanada o masa",
+      "Temperatura y tiempo",
+      "Capacidad cesta 5,5L (22x22 cm)",
+      "Acabado y ajuste clave"
+    ],
+    "rows": [
+      [
+        "Empanadilla española clásica (oblea fresca, 12 cm)",
+        "185°C · 10-11 min",
+        "5 a 6 unidades sin tocarse",
+        "Pincelar con huevo batido; voltear al minuto 5"
+      ],
+      [
+        "Empanada argentina criolla (masa casera o tapadera)",
+        "190°C · 12-14 min",
+        "4 a 5 unidades",
+        "Precalentar 3 min; repulgue hacia arriba o lateral"
+      ],
+      [
+        "Empanada de hojaldre rellena",
+        "180°C · 11-13 min",
+        "4 unidades con 1,5 cm de margen",
+        "Pinchar suavemente la superficie para liberar vapor"
+      ],
+      [
+        "Empanadillas congeladas industriales",
+        "185°C · 13-15 min",
+        "5 a 6 unidades",
+        "No descongelar; pulverizar aceite ligero al minuto 0"
+      ],
+      [
+        "Empanada de maíz (estilo colombiano/venezolano)",
+        "195°C · 14-16 min",
+        "4 a 5 unidades",
+        "Untar bien con aceite por ambas caras para evitar grietas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brocha Silicona Resistente 240°C",
+      "badge": "Accesorio clave de dorado",
+      "bestFor": "Quienes buscan brillo de horno y dorado parejo en masas finas sin exceso de grasa",
+      "capacityOrFormat": "21 cm de largo · cabezal flexible de 4 cm con cerdas densas",
+      "powerOrTemp": "Resiste hasta 240°C de forma continua sin deformarse",
+      "coatingOrMaterial": "Silicona alimentaria libre de BPA con núcleo rígido de acero",
+      "priceRange": "7€ – 12€ / $8 – $14",
+      "keySpecs": [
+        "Cerdas de silicona que no sueltan pelos sobre el huevo batido",
+        "Apta para lavavajillas y resistente al calor de la cesta precalentada",
+        "Dosifica aceite o yema con precisión milimétrica",
+        "Mango antideslizante de una sola pieza higiénica"
+      ],
+      "pros": [
+        "Evita charcos de aceite en el fondo de la cesta",
+        "Permite barnizar los pliegues y el repulgue sin romper la oblea",
+        "Se limpia en segundos sin retener olores de atún o carne"
+      ],
+      "cons": [
+        "Retiene menos líquido que una brocha tradicional de cerda natural",
+        "Requiere pasar dos veces si buscas una capa gruesa de huevo"
+      ],
+      "analysis": "Al cocinar empanadas en freidora de aire, el error más común es pulverizar aceite en exceso o dejar zonas secas que salen blanquecinas y quebradizas. Una brocha de silicona resistente a 240°C resuelve justo ese punto técnico: permite distribuir una película microscópica de yema batida o aceite de oliva exactamente sobre los bordes y el centro de cada empanadilla sin encharcar la rejilla inferior. Al no tener unión hueca entre mango y cabezal, no acumula restos de huevo crudo ni humedad. En cestas de 22 x 22 cm donde caben cinco empanadillas juntas, poder pintar los laterales ya dentro de la cubeta caliente ahorra tiempo y evita que la masa se pegue al moverla.",
+      "queryES": "brocha silicona cocina resistente 240 grados",
+      "queryUS": "silicone basting brush heat resistant 450F"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las empanadillas quedan pálidas por debajo y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "La resistencia y el ventilador de la freidora de aire están situados en la parte superior de la cámara. Cuando colocas empanadillas sobre la rejilla, el aire caliente a 185°C impacta primero sobre la cara superior, dorándola en apenas cinco minutos, mientras que la base queda apoyada sobre el metal perforado con menor circulación directa.",
+        "Si utilizas papel vegetal o papel pergamino sin perforaciones debajo de las empanadas, bloqueas por completo el retorno del aire caliente desde el fondo de la cubeta. El resultado es una parte superior tostada y una base húmeda o blanda. Colocarlas directamente sobre la rejilla antiadherente engrasada con una gota de aceite y darles la vuelta a mitad de cocción garantiza un crujido uniforme por ambas caras."
+      ],
+      "bullets": [
+        "Precalienta 3 minutos a 185°C para sellar la base desde el primer segundo.",
+        "Deja al menos 1 cm libre entre empanadillas para que el vórtice de aire rodee los pliegues.",
+        "Evita rellenos demasiado caldosos o enfríalos antes de cerrar la oblea para que no ablanden la masa."
+      ],
+      "callout": {
+        "label": "Consejo de Capacidad",
+        "text": "En una freidora estándar de 5 litros (cesta de unos 21 x 21 cm) caben 5 empanadillas medianas de 12 cm dispuestas en círculo sin montarse. Si llenas la cesta por encima de esa cifra, necesitarás 4 minutos extra y los bordes donde se tocan quedarán crudos."
+      }
+    },
+    {
+      "heading": "Paso a paso para empanadillas de masa fresca, hojaldre y congeladas",
+      "level": 2,
+      "paragraphs": [
+        "Para obleas frescas rellenas de atún, carne o verduras, sella bien los bordes con un tenedor humedecido en agua fría. Pincela la cara superior con huevo batido mezclado con unas gotas de aceite usando la brocha de silicona. Colócalas sobre la rejilla precalentada a 185°C y cocina durante 6 minutos.",
+        "Al sonar el aviso de mitad de tiempo, abre la cesta, gira cada empanadilla con unas pinzas de silicona y barniza ligeramente la cara que acaba de quedar arriba. Cocina otros 4 a 5 minutos a 185°C hasta que los bordes alcancen un tono dorado ámbar. Si partes de empanadas congeladas comerciales, súbelas directamente del congelador a 185°C durante 13 a 15 minutos, rociando una bruma fina de aceite antes de empezar."
+      ],
+      "bullets": [
+        "Masa de hojaldre: baja a 180°C para que las láminas suban por dentro antes de quemarse por fuera.",
+        "Empanadas de maíz precocido: sube a 195°C durante 14-16 minutos con un buen pincelado de aceite.",
+        "Reposo de 2 minutos fuera de la cesta sobre rejilla para que el relleno asiente y la corteza termine de endurecer."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes que rompen o resecan la masa en la cesta",
+      "level": 2,
+      "paragraphs": [
+        "Cerrar la empanada con el relleno caliente genera vapor interno inmediato dentro de la freidora de aire, lo que abre el sellado y provoca fugas de queso o salsa sobre la resistencia. Deja templar el guiso al menos 20 minutos antes de armar las piezas.",
+        "Otro fallo habitual es cocinar a 200°C desde el minuto cero pensando que así ahorrarás tiempo. A esa temperatura, el huevo batido se tuesta en 4 minutos mientras el interior de la masa en el repulgue sigue crudo. Mantener el rango entre 180°C y 190°C equilibra la cocción del pliegue grueso con el dorado exterior."
+      ],
+      "callout": {
+        "label": "Alerta de Limpieza",
+        "text": "Si usas queso en el relleno y una empanadilla se agrieta, coloca una bandeja de silicona fina solo si tiene bordes bajos, o limpia la cubeta en templado tras la tanda para evitar que el queso quemado genere humo en la siguiente hornada."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden apilar empanadillas en la freidora de aire si tengo mucha cantidad?",
+      "answer": "No es recomendable apilarlas ni montarlas una encima de otra. La masa húmeda se pega entre sí en los puntos de contacto y bloquea el flujo de aire, dejando zonas crudas y gomosas. Es mejor hacer dos tandas de 10 minutos o usar una rejilla de doble altura si tu cesta supera los 11 cm de fondo útil."
+    },
+    {
+      "question": "¿Es mejor pintar las empanadas con huevo o con aceite en la freidora?",
+      "answer": "Para obleas de trigo y hojaldre, el huevo batido aporta el color brillante clásico de horno, mientras que añadir un 20% de aceite o pincelar aceite sobre el repulgue evita que los bordes se resequen. En empanadas de maíz latinoamericanas funciona mejor el aceite solo para lograr una corteza crujiente."
+    },
+    {
+      "question": "¿Cuántas empanadas caben en una freidora de aire de 4 litros frente a una de 8 litros?",
+      "answer": "En una cesta cuadrada de 4 litros (aproximadamente 19 x 19 cm) caben 3 o 4 empanadillas estándar de 12 cm sin tocarse. En una freidora de 8 litros (cesta cercana a 25 x 25 cm o formato doble) puedes acomodar entre 7 y 9 unidades en una sola capa."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-tiempos-temperaturas-freidora-de-aire-completa",
+    "como-convertir-recetas-de-horno-a-freidora-de-aire",
+    "hay-que-precalentar-la-freidora-de-aire-cuando-si-y-no",
+    "como-cocinar-alimentos-congelados-en-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

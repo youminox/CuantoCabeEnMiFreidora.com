@@ -1,0 +1,172 @@
+{
+  "id": 82,
+  "slug": "como-adaptar-tiempos-segun-litros-y-potencia-freidora",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiempos-temperaturas-recetas",
+  "title": "Cómo Ajustar Tiempos si tu Freidora es de 1200W, 1700W o 2400W",
+  "metaDescription": "Cómo Ajustar Tiempos si tu Freidora es de 1200W, 1700W o 2400W. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia.",
+  "primaryKeyword": "adaptar tiempos segun potencia freidora de aire",
+  "secondaryKeywords": [
+    "adaptar tiempos segun potencia freidora de aire",
+    "adaptar tiempos segun potencia freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Cosori TurboBlaze 6L"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"adaptar tiempos segun potencia freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Cosori TurboBlaze 6L"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "2L a 10L (comparativa de cestas)",
+    "basketDimensionsCm": "16 x 16 cm (mini) a 24 x 24 cm (XL)",
+    "portionsOrFit": "Ajuste ±15 % a ±25 % según W y L",
+    "powerAndTemp": "1200W – 2400W · 80°C – 230°C",
+    "keyAlert": "La potencia real se mide en W por litro de cámara, no en vatios totales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1306,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las recetas estándar están calibradas para cestas de 5 a 6 litros y 1700W. Si tu freidora de aire es de 1200W a 1400W (2 a 3,5 L), reduce la temperatura 10°C si la cesta es muy baja y añade entre 2 y 4 minutos por tanda. Si usas un equipo de 2000W a 2400W con doble cesta de 9-10 L, la potencia se reparte entre dos cámaras y el tiempo se mantiene similar o baja un 10 % cuando cocinas en un solo cajón.",
+  "verdictBullets": [
+    "Freidoras mini (1200W-1400W, 2-3,5 L): resistencia muy cerca de la comida; vigila el dorado y suma 15-20 % de tiempo si llenas la cesta.",
+    "Estándar (1700W-1800W, 5-6,5 L): referencia base de casi todas las recetas; 200°C reales en 3 minutos.",
+    "Doble cesta (2400W-2750W, 8-10 L): cada cajón de 4-5 L recibe unos 1200W-1375W efectivos cuando ambos funcionan a la vez.",
+    "Motor DC vs AC: modelos como la Cosori TurboBlaze 6L aceleran el flujo de aire y recortan entre 2 y 3 minutos frente a motores convencionales."
+  ],
+  "comparisonTable": {
+    "caption": "Factor de corrección de tiempo y temperatura según potencia y litros de tu freidora",
+    "headers": [
+      "Categoría de freidora",
+      "Potencia y capacidad habitual",
+      "Relación W / Litro",
+      "Ajuste frente a receta estándar (1700W / 5,5L)"
+    ],
+    "rows": [
+      [
+        "Compacta / Mini",
+        "1200W - 1400W (2 - 3,5 L)",
+        "~400 W/L",
+        "+2 a 4 min en piezas gruesas; -10°C en rebozados finos"
+      ],
+      [
+        "Estándar / Familiar",
+        "1700W - 1800W (5 - 6,5 L)",
+        "~290 W/L",
+        "Tiempo y temperatura exactos de la receta base"
+      ],
+      [
+        "Alta potencia / Motor DC",
+        "1725W - 2000W (6 - 7 L)",
+        "~290 W/L + alto flujo",
+        "-10 % a -15 % de tiempo (revisar 3 min antes)"
+      ],
+      [
+        "Doble cesta (ambas activas)",
+        "2400W - 2750W (8 - 10 L totales)",
+        "~275 W/L",
+        "Igual que receta base o +1 a 2 min si van muy cargadas"
+      ],
+      [
+        "Horno Air Fryer con puerta",
+        "1700W - 2000W (10 - 15 L)",
+        "~150 W/L",
+        "+15 % a +25 % de tiempo y rotar bandejas a mitad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cosori TurboBlaze 6L",
+      "badge": "Referencia Motor DC",
+      "bestFor": "Quienes buscan tiempos cortos y cocción uniforme sin precalentar",
+      "capacityOrFormat": "6 litros útiles (cesta cuadrada 23,5 x 23,5 x 11,5 cm)",
+      "powerOrTemp": "1725W con motor DC de 5 velocidades · 30°C a 230°C",
+      "coatingOrMaterial": "Antiadherente libre de PFOA y BPA",
+      "priceRange": "129 € - 159 € / $119 - $149",
+      "keySpecs": [
+        "Motor DC sin escobillas hasta 3600 rpm",
+        "Rango térmico de 30°C a 230°C",
+        "Cesta apta para 1,1 kg de patatas en una capa amplia",
+        "9 funciones con control automático del flujo de aire"
+      ],
+      "pros": [
+        "Calienta más rápido que un motor AC tradicional de 1700W",
+        "Permite fermentar a 30°C y dorar intenso a 230°C",
+        "Muy silenciosa en modos bajos de ventilación"
+      ],
+      "cons": [
+        "Requiere restar 2-3 minutos en recetas pensadas para freidoras antiguas",
+        "No tiene doble resistencia inferior"
+      ],
+      "analysis": "La Cosori TurboBlaze 6L ejemplifica por qué los vatios por sí solos no cuentan toda la historia. Con 1725W —prácticamente la misma cifra nominal que docenas de modelos de 5,5 o 6 litros— logra recortar tiempos entre un 15 % y un 20 % gracias a su motor de corriente continua (DC) y al techo térmico de 230°C. En su cesta cuadrada de 23,5 x 23,5 cm caben cuatro pechugas de pollo medianas o 700 gramos de papas en bastón sin apilar en exceso. Al adaptar recetas pensadas para cestas convencionales de 1700W, conviene revisar la comida dos o tres minutos antes de lo indicado para evitar que el borde se tueste demasiado rápido.",
+      "queryES": "Cosori TurboBlaze 6L freidora de aire",
+      "queryUS": "Cosori TurboBlaze 6 Qt Air Fryer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los vatios totales engañan: la regla de los vatios por litro",
+      "level": 2,
+      "paragraphs": [
+        "Ver 2400W en la caja de una freidora de aire hace pensar que cocinará el doble de rápido que una de 1200W, pero la física térmica funciona por volumen de aire que debe calentarse. Una freidora de 2400W suele tener entre 9 y 10 litros repartidos en dos cestas independientes: eso equivale a unos 240 a 275 vatios por litro. Una freidora compacta de 1350W y 3 litros ofrece 450 vatios por litro, una densidad energética mucho mayor en un espacio diminuto.",
+        "Cuando comparas modelos, divide siempre la potencia nominal entre los litros totales. Si el resultado supera los 320 W/L, la resistencia trabaja muy cerca del alimento y tuesta rápido por fuera; si baja de 220 W/L —caso típico de los hornos freidora de 11 a 15 litros con puerta abatible—, el aire tarda más en recuperar temperatura tras abrir y necesita más minutos para lograr el mismo crujiente."
+      ],
+      "bullets": [
+        "Densidad alta (>350 W/L): dorado agresivo, riesgo de quemar marinados con azúcar o miel.",
+        "Densidad media (260-320 W/L): equilibrio ideal para el 90 % de las recetas publicadas.",
+        "Densidad baja (<220 W/L): ideal para asar piezas grandes sin secarlas, pero exige sumar minutos en fritura de aire."
+      ]
+    },
+    {
+      "heading": "Cómo adaptar una receta paso a paso a tu modelo concreto",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de blogs, libros y tablas de cocción toman como referencia una cesta única de 5,5 litros y 1700W. Para trasladar cualquier receta a tu equipo sin echar a perder la tanda, aplica dos ajustes sencillos: primero corrige por volumen y potencia, y segundo corrige por la geometría de la cesta (cuadrada frente a redonda o rectangular estrecha).",
+        "En una cesta redonda pequeña de 1200W, los ingredientes suelen quedar más amontonados en altura. Eso bloquea el paso del aire caliente hacia la base y exige agitar cada 4 minutos y sumar 3 minutos al tiempo total, aunque bajes 10°C la temperatura para no quemar la capa superior. En una doble cesta de 2400W usada con un solo cajón activo, el equipo suele concentrar entre 1400W y 1600W en esa única cámara, comportándose casi igual que una freidora individual estándar."
+      ],
+      "callout": {
+        "label": "Regla práctica de seguridad",
+        "text": "Cuando pruebes una receta nueva en una freidora de distinta potencia, programa siempre un 20 % menos de tiempo en el temporizador inicial y comprueba el punto interno antes de añadir los minutos restantes."
+      }
+    },
+    {
+      "heading": "El factor olvidado: velocidad del ventilador y doble resistencia",
+      "level": 2,
+      "paragraphs": [
+        "Dos freidoras de 1700W y 6 litros pueden comportarse de forma distinta si una incorpora motor DC de alta velocidad o resistencia inferior adicional. Los sistemas con doble resistencia (superior e inferior) calientan la base de la canasta directamente, lo que elimina la necesidad de dar la vuelta a filetes finos o empanados planos y reduce el tiempo total en torno a un 10 %.",
+        "Por el contrario, los hornos air fryer con bandejas de rejilla distribuyen el aire de manera más suave por toda la cavidad. En estos aparatos, colocar las patatas en la bandeja superior acelera el dorado frente a la bandeja central, por lo que conviene intercambiar alturas a mitad de cocción si cocinas dos niveles a la vez."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si mi freidora es de 1200W tengo que subir la temperatura al máximo?",
+      "answer": "No es recomendable subir de golpe a 200°C si la receta marca 180°C. En cestas pequeñas de 1200W la resistencia está muy pegada a la comida y subir la temperatura quema el exterior antes de cocer el centro. Mantén la temperatura indicada y añade entre 2 y 4 minutos extra."
+    },
+    {
+      "question": "¿Una freidora de 2400W gasta el doble de luz que una de 1200W?",
+      "answer": "Solo si usas ambas cestas a máxima potencia durante el mismo tiempo. En la práctica, el termostato corta la resistencia cuando alcanza la temperatura fijada y los tiempos en equipos potentes suelen ser más cortos, por lo que el consumo final por ración resulta muy parecido."
+    },
+    {
+      "question": "¿Cómo sé cuántos litros reales útiles tiene mi cesta?",
+      "answer": "Mide el ancho y el largo útil de la base interior en centímetros. Para no apilar alimentos, importa más la superficie en cm² que los litros de altura: una cesta de 23 x 23 cm ofrece 529 cm² útiles, mucho más aprovechable que una cesta alta y estrecha del mismo volumen."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-tiempos-temperaturas-freidora-de-aire-completa",
+    "como-convertir-recetas-de-horno-a-freidora-de-aire",
+    "hay-que-precalentar-la-freidora-de-aire-cuando-si-y-no",
+    "como-cocinar-alimentos-congelados-en-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

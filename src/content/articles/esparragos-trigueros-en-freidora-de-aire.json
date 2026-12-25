@@ -1,0 +1,177 @@
+{
+  "id": 139,
+  "slug": "esparragos-trigueros-en-freidora-de-aire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiempos-temperaturas-recetas",
+  "title": "Espárragos Trigueros en Freidora de Aire en 7 Minutos",
+  "metaDescription": "Espárragos Trigueros en Freidora de Aire en 7 Minutos. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia y.",
+  "primaryKeyword": "esparragos trigueros freidora de aire",
+  "secondaryKeywords": [
+    "esparragos trigueros freidora de aire",
+    "esparragos trigueros freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Pulverizador Aceite Cristal 2 en 1"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"esparragos trigueros freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Pulverizador Aceite Cristal 2 en 1"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "4.5L – 6.5L (cesta de 22x22 a 24x24 cm)",
+    "basketDimensionsCm": "23 x 23 cm (en diagonal caben tallos de hasta 27 cm)",
+    "portionsOrFit": "1 a 2 manojos (250–350 g) en una sola capa",
+    "powerAndTemp": "190 °C – 200 °C (6 a 9 min según grosor)",
+    "keyAlert": "Doblar el tallo por la base para que rompa por su punto natural antes de cocinar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los espárragos trigueros en freidora de aire se cocinan a 195 °C durante 6 a 8 minutos (los finos) o 9 a 10 minutos (los gruesos), tras retirar la base leñosa y pulverizarlos con una cucharadita de aceite de oliva y sal. Colócalos en una sola capa sin amontonar y agita la cesta en el minuto 4 para lograr puntas crujientes y tallos tiernos.",
+  "verdictBullets": [
+    "Tiempo estándar exacto: 7 minutos a 195 °C para un manojo de calibre medio (8–10 mm de grosor).",
+    "Capacidad real sin apilar: en una cesta de 6 L (23 x 23 cm) cabe 1 manojo completo de 250–300 g.",
+    "Truco de longitud: colócalos en diagonal si miden más de 22 cm para no cortar las yemas.",
+    "Un pulverizador de aceite en cristal dosifica la película mínima para que no queden secos ni grasientos."
+  ],
+  "comparisonTable": {
+    "caption": "Tiempos y capacidad para espárragos trigueros según calibre",
+    "headers": [
+      "Grosor del espárrago",
+      "Temperatura",
+      "Tiempo total",
+      "Capacidad en cesta 6 L (23x23 cm)"
+    ],
+    "rows": [
+      [
+        "Finos (5 – 7 mm)",
+        "190 °C",
+        "5 – 6 min",
+        "250 g (1 manojo)"
+      ],
+      [
+        "Medianos estándar (8 – 11 mm)",
+        "195 °C",
+        "7 – 8 min",
+        "250 – 300 g (1 manojo)"
+      ],
+      [
+        "Gruesos (12 – 16 mm)",
+        "195 °C",
+        "9 – 11 min",
+        "300 – 350 g"
+      ],
+      [
+        "Con jamón serrano o bacon envuelto",
+        "190 °C",
+        "8 – 9 min",
+        "6 a 8 haces pequeños"
+      ],
+      [
+        "Trigueros congelados",
+        "200 °C",
+        "10 – 12 min",
+        "250 g bien extendidos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pulverizador Aceite Cristal 2 en 1",
+      "badge": "Dosificación precisa sin aerosol",
+      "bestFor": "Cubrir espárragos y verduras alargadas con 2–3 ml de aceite",
+      "capacityOrFormat": "Botella de vidrio de 470 ml con boquilla spray y vertedor",
+      "powerOrTemp": "Boquilla de abanico fino sin propelentes químicos",
+      "coatingOrMaterial": "Cristal grueso libre de BPA con tapa de polipropileno",
+      "priceRange": "10 € – 15 € / $11 – $16",
+      "keySpecs": [
+        "Doble función: pulverizador en niebla fina y aceitera clásica",
+        "No daña el antiadherente como los sprays industriales con lecitina",
+        "Fácil de rellenar con aceite de oliva virgen extra",
+        "Boquilla amplia que reduce obstrucciones"
+      ],
+      "pros": [
+        "Reparte el aceite de forma homogénea desde la base hasta las yemas",
+        "Reduce el consumo calórico frente a verter aceite con cuchara",
+        "Protege la vida útil de la cubeta antiadherente"
+      ],
+      "cons": [
+        "El vidrio pesa más que el plástico si se cae",
+        "Conviene pulsar con decisión para lograr niebla fina y no un chorro"
+      ],
+      "analysis": "En verduras delgadas como los espárragos trigueros, echar aceite con cuchara hace que la mitad resbale por la rejilla mientras algunas puntas quedan secas y se queman. Un pulverizador recargable de cristal 2 en 1 soluciona el reparto en dos segundos: tres pulsaciones cubren todo el manojo con una microcapa uniforme que protege las yemas delicadas y fija la sal o el ajo en polvo sin ensuciar boles extra.",
+      "queryES": "Pulverizador Aceite Cristal 2 en 1 Freidora de Aire",
+      "queryUS": "2 in 1 Glass Oil Sprayer Dispenser Air Fryer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo preparar los espárragos antes de meterlos en la cesta",
+      "level": 2,
+      "paragraphs": [
+        "El error más común con los espárragos trigueros no está en el tiempo de cocción, sino en dejar la parte inferior fibrosa. En lugar de cortar todos los tallos a la misma altura con cuchillo, sujeta cada espárrago por los extremos y dóblalo suavemente: se partirá de forma natural justo donde termina la zona leñosa y empieza la parte tierna.",
+        "Después, lávalos bajo el grifo y sécalos muy bien con papel de cocina o un paño limpio. Si entran húmedos, los primeros tres minutos se irán en evaporar agua y las puntas perderán ese toque ligeramente tostado y crujiente tan agradable."
+      ],
+      "bullets": [
+        "Retira unos 3 a 4 cm de la base dura doblando cada tallo.",
+        "Seca por completo antes de pulverizar el aceite.",
+        "Si son muy gruesos, pélalos ligeramente en el tercio inferior."
+      ],
+      "callout": {
+        "label": "Consejo de Capacidad",
+        "text": "Una cesta de 23 x 23 cm tiene una diagonal de unos 31 cm. Coloca los espárragos en diagonal si miden más de 22 cm para que quepan enteros sin doblar las yemas."
+      }
+    },
+    {
+      "heading": "Paso a paso para espárragos trigueros en 7 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Extiende los espárragos en una sola capa sobre la rejilla procurando que no queden montados unos encima de otros. Pulveriza con aceite de oliva virgen extra, añade sal en escamas o sal fina, pimienta negra recién molida y, si te gusta, una pizca de ajo granulado.",
+        "Programa 195 °C durante 7 minutos si tienen calibre estándar (8–11 mm). En el minuto 4, abre la cubeta y agita o gira los tallos con pinzas para que se doren por todas las caras. Si usas una freidora muy potente (1800 W o más) y los espárragos son muy finos, empieza a vigilar en el minuto 5."
+      ],
+      "bullets": [
+        "Minuto 0: disponer en una capa, pulverizar aceite y salar.",
+        "Minuto 4: agitar o girar para asado uniforme.",
+        "Minuto 7: retirar y terminar con ralladura de limón o parmesano."
+      ]
+    },
+    {
+      "heading": "Variaciones rápidas: con jamón, huevo o queso parmesano",
+      "level": 2,
+      "paragraphs": [
+        "Para un entrante rápido, agrupa 3 o 4 espárragos finos, envuélvelos por el centro con una loncha fina de jamón serrano o bacon y cocínalos a 190 °C durante 8 minutos: la grasa del jamón se funde y dora sin añadir aceite extra.",
+        "También puedes añadir 2 cucharadas de queso parmesano rallado en el último minuto de cocción para que forme una costra crujiente, o servirlos recién hechos con un huevo a la plancha o huevo poché encima."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hay que precalentar la freidora de aire para hacer espárragos trigueros?",
+      "answer": "Si buscas que queden al dente en exactamente 7 minutos, un precalentado breve de 2 minutos a 195 °C ayuda. Si arrancas en frío, programa 8 minutos totales y el resultado será prácticamente idéntico."
+    },
+    {
+      "question": "¿Por qué se me queman las puntas de los espárragos y el tallo queda duro?",
+      "answer": "Suele pasar cuando las yemas quedan demasiado cerca de la resistencia o cuando no se retira suficiente base leñosa. Comprueba que las puntas no toquen las esquinas superiores del flujo de aire y recuerda romper el tallo por su punto natural."
+    },
+    {
+      "question": "¿Se pueden hacer espárragos trigueros congelados directamente?",
+      "answer": "Sí, sin descongelar. Cocínalos a 200 °C durante 10 a 12 minutos: los primeros 3 minutos en seco para evaporar la escarcha y después pulveriza un poco de aceite y sal antes de terminar el tostado."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-tiempos-temperaturas-freidora-de-aire-completa",
+    "como-convertir-recetas-de-horno-a-freidora-de-aire",
+    "hay-que-precalentar-la-freidora-de-aire-cuando-si-y-no",
+    "como-cocinar-alimentos-congelados-en-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

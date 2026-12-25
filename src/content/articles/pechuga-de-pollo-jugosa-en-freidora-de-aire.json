@@ -1,0 +1,166 @@
+{
+  "id": 99,
+  "slug": "pechuga-de-pollo-jugosa-en-freidora-de-aire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiempos-temperaturas-recetas",
+  "title": "Pechuga de Pollo Jugosa en Freidora de Aire sin Que Quede Seca",
+  "metaDescription": "Pechuga de Pollo Jugosa en Freidora de Aire sin Que Quede Seca. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia.",
+  "primaryKeyword": "pechuga de pollo jugosa freidora de aire",
+  "secondaryKeywords": [
+    "pechuga de pollo jugosa freidora de aire",
+    "pechuga de pollo jugosa freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Termómetro ThermoPro TP19H"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"pechuga de pollo jugosa freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Termómetro ThermoPro TP19H"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "4.5 L a 6.5 L recomendados",
+    "basketDimensionsCm": "21 x 21 cm útiles sin solapar",
+    "portionsOrFit": "2 a 4 pechugas enteras (600-800 g) en 1 capa",
+    "powerAndTemp": "190 °C - 200 °C · 12 a 18 min según grosor",
+    "keyAlert": "Retira la pechuga a 72-73 °C internos; sube a 74 °C durante el reposo sin resecarse."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1135,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer pechuga de pollo jugosa en freidora de aire, cocina a temperatura alta y tiempo corto (190 °C-200 °C durante 14 a 18 minutos en piezas enteras o 10-12 minutos en filetes gruesos) tras igualar su grosor y untar una fina capa de aceite con especias. El secreto clave es medir con termómetro y sacarla a 72-73 °C internos antes de dejarla reposar 5 minutos.",
+  "verdictBullets": [
+    "Igualar el grosor: golpea ligeramente la parte más gruesa de la pechuga (o ábrela en libro) para que toda la pieza mida 2-2.5 cm y se cocine a la vez.",
+    "Temperatura alta y breve: 190 °C-200 °C sella la superficie y evita que el agua interna se evapore como ocurre a 160 °C durante 25 minutos.",
+    "Punto exacto con termómetro: saca a 72-73 °C en el centro (alcanza 74 °C seguros por calor residual) y evita pasar de 78 °C.",
+    "Reposo de 5 minutos: no cortes la pechuga recién salida de la cesta o perderá todo su jugo sobre el plato."
+  ],
+  "comparisonTable": {
+    "caption": "Tiempos exactos para pechuga de pollo jugosa en freidora de aire según corte",
+    "headers": [
+      "Corte de pechuga",
+      "Temp. recomendada",
+      "Tiempo total (giro a mitad)",
+      "Capacidad en cesta 5.5 L"
+    ],
+    "rows": [
+      [
+        "Pechuga entera mediana (180-220 g)",
+        "190 °C (precalentada)",
+        "15-18 min (girar min 9)",
+        "3-4 piezas (1 capa)"
+      ],
+      [
+        "Filete grueso (1.5 - 2 cm)",
+        "195 °C",
+        "10-12 min (girar min 6)",
+        "4-5 filetes sin montar"
+      ],
+      [
+        "Dados de pechuga (2.5 cm)",
+        "200 °C",
+        "8-10 min (agitar min 5)",
+        "500-600 g holgados"
+      ],
+      [
+        "Pechuga empanada / crujiente",
+        "190 °C",
+        "12-14 min (girar min 7)",
+        "3 filetes con aceite spray"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Termómetro ThermoPro TP19H",
+      "badge": "Clave Contra Pechuga Seca",
+      "bestFor": "Clavar el punto de jugosidad (72-74 °C) en cortes magros como la pechuga de pollo",
+      "capacityOrFormat": "Sonda instantánea plegable de acero inoxidable",
+      "powerOrTemp": "Lectura en 2-3 segundos · Rango -50 °C a 300 °C",
+      "coatingOrMaterial": "Carcasa resistente al agua IP65 con imán y retroiluminación",
+      "priceRange": "18 € - 25 € / $16 - $22",
+      "keySpecs": [
+        "Punta ultrafina que apenas marca la carne",
+        "Pantalla giratoria de 180° para leer con cualquier mano",
+        "Botón Hold para bloquear la lectura al retirar la sonda",
+        "Autoencendido al desplegar la varilla"
+      ],
+      "pros": [
+        "Elimina para siempre la pechuga estropajosa por cocinar 4 minutos de más",
+        "Sirve también para filetes de cerdo, salmón, pollo entero y bizcochos",
+        "Muy rápido: con la cesta abierta pierdes menos calor al medir"
+      ],
+      "cons": [
+        "No puede dejarse dentro de la cesta cerrada durante la cocción",
+        "Necesita limpieza manual de la sonda tras cada uso"
+      ],
+      "analysis": "La pechuga de pollo es el corte más traicionero de la freidora de aire porque carece de grasa intramuscular: entre una pechuga jugosa a 73 °C y una seca a 82 °C apenas hay tres minutos de diferencia. Con el ThermoPro TP19H pinchas lateralmente el centro de la pieza en el minuto 13 y sabes al segundo si ya está lista o si le faltan dos minutos exactos, sin depender del tamaño variable de cada pechuga.",
+      "queryES": "ThermoPro TP19H termometro cocina",
+      "queryUS": "ThermoPro TP19H Digital Meat Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se seca la pechuga de pollo en freidora de aire y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "La pechuga de pollo tiene menos de un 3 % de grasa. Cuando la sometes a aire caliente circulando a gran velocidad durante demasiado tiempo, las fibras musculares se contraen y expulsan el agua interior. Esto ocurre por dos motivos habituales: cocinar a temperatura demasiado baja (160-170 °C) alargando los minutos, o meter una pechuga entera con una punta muy fina y una cabeza de 4 cm de grosor.",
+        "Cuando la cabeza gruesa alcanza los 74 °C necesarios por seguridad alimentaria, la punta estrecha lleva diez minutos por encima de 85 °C y queda dura como el cartón. La solución es tan sencilla como colocar la pechuga entre dos láminas de papel film y darle unos golpes suaves con un rodillo o el canto de la mano hasta dejarla uniforme de 2 a 2.5 cm de espesor."
+      ],
+      "bullets": [
+        "Salmuera rápida opcional: 15 minutos en agua tibia con sal antes de secar retiene hasta un 10 % más de humedad.",
+        "Precalienta siempre 3 minutos a 190 °C para sellar la superficie desde el primer segundo.",
+        "Usa una cucharadita de aceite mezclado con pimentón, ajo en polvo y orégano para crear una barrera protectora."
+      ],
+      "callout": {
+        "label": "El Secreto de los 72 °C",
+        "text": "Si sacas la pechuga cuando el termómetro marca 72-73 °C y la tapas ligeramente con papel de aluminio 5 minutos, la temperatura interna sube sola hasta los 74 °C por calor residual manteniendo toda su jugosidad."
+      }
+    },
+    {
+      "heading": "Paso a paso y capacidad en cesta sin apilar",
+      "level": 2,
+      "paragraphs": [
+        "Seca las pechugas con papel absorbente y úntalas por ambas caras con una mezcla de aceite de oliva suave, sal, pimienta negra, ajo granulado y pimentón dulce (la maicena opcional en capa finísima ayuda a fijar el condimento). Colócalas en la cesta precalentada a 190 °C dejando al menos un centímetro entre piezas.",
+        "En una freidora estándar de 5.5 a 6.5 litros (22 x 22 cm) caben 3 o 4 pechugas medianas sin montarse unas sobre otras. Cocina durante 8 o 9 minutos, dales la vuelta con pinzas (sin pincharlas con tenedor para no perder jugos) y programa 6 a 8 minutos más hasta que el centro marque 72-73 °C."
+      ]
+    },
+    {
+      "heading": "Cómo hacer pechuga en dados o filetes finos para ensalada y tuppers",
+      "level": 2,
+      "paragraphs": [
+        "Si preparas pechuga para ensaladas César, wraps o meal prep semanal, cortarla en dados de 2.5 cm acorta el tiempo a solo 8-10 minutos a 200 °C. Al tener mayor superficie caramelizada por fuera y un tiempo de exposición muy breve, los dados quedan sorprendentemente tiernos incluso al recalentarlos al día siguiente.",
+        "En el caso de filetes finos de carnicería (menos de 1 cm de grosor), evita bajar el tiempo a ojo con las mismas temperaturas largas: cocínalos a 200 °C solo 6 o 7 minutos en total, girando en el minuto 4, para que no se deshidraten."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede meter pechuga de pollo congelada directamente en la freidora?",
+      "answer": "Sí, aunque el resultado es algo menos jugoso que en fresco. Separa las pechugas si vienen pegadas, rocía un poco de aceite con especias tras los primeros 5 minutos y cocina a 185 °C entre 22 y 26 minutos dándoles la vuelta a mitad."
+    },
+    {
+      "question": "¿Es mejor usar papel vegetal debajo de la pechuga?",
+      "answer": "Para pechugas marinadas sin salsa es preferible colocarlas directamente sobre la rejilla perforada para que el aire circule por debajo y dore ambas caras. Si usas un adobo con miel o salsa espesa, utiliza papel perforado o un molde de silicona limpiando después."
+    },
+    {
+      "question": "¿Cómo recaliento pechuga cocinada en freidora de aire sin que se seque?",
+      "answer": "Pulveriza apenas unas gotas de agua o caldo sobre la pechuga, envuélvela holgadamente o ponla en la cesta a 160 °C durante 3 a 4 minutos máximo. Recalentar a 200 °C la dejará seca de inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-tiempos-temperaturas-freidora-de-aire-completa",
+    "como-convertir-recetas-de-horno-a-freidora-de-aire",
+    "hay-que-precalentar-la-freidora-de-aire-cuando-si-y-no",
+    "como-cocinar-alimentos-congelados-en-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

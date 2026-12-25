@@ -1,0 +1,179 @@
+{
+  "id": 192,
+  "slug": "error-e1-e2-e3-cosori-cecotec-ninja-significado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-mantenimiento-fallos",
+  "title": "Códigos de Error E1, E2 y E3 en Cosori, Cecotec y Ninja: Qué Son",
+  "metaDescription": "Códigos de Error E1, E2 y E3 en Cosori, Cecotec y Ninja: Qué Son. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de.",
+  "primaryKeyword": "codigos error e1 e2 e3 freidora de aire",
+  "secondaryKeywords": [
+    "codigos error e1 e2 e3 freidora de aire",
+    "codigos error e1 e2 e3 freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Cosori TurboBlaze 6L"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"codigos error e1 e2 e3 freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Cosori TurboBlaze 6L"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "Universal (3.5 L a 10 L)",
+    "basketDimensionsCm": "Cesta / canasta 18x18 cm a 25x25 cm",
+    "portionsOrFit": "Diagnóstico válido para cestas simples y dobles",
+    "powerAndTemp": "Sensores NTC de 0 °C a 240 °C (1.400–2.400 W)",
+    "keyAlert": "Desenchufar 15-30 minutos antes de revisar sensores o reiniciar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1503,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos E1, E2 y E3 en freidoras de aire Cosori, Cecotec y Ninja indican fallos en el sensor de temperatura (termistor NTC) o sobrecalentamiento interno. E1 suele señalar circuito abierto del sensor, E2 cortocircuito en la sonda y E3 exceso de temperatura o fallo de ventilación. Antes de tramitar garantía, desenchufa el equipo 30 minutos y verifica que la salida de aire trasera tenga 15 cm libres.",
+  "verdictBullets": [
+    "E1 (circuito abierto): el cable del sensor NTC está desconectado o roto; requiere revisión técnica si persiste tras reiniciar.",
+    "E2 (cortocircuito): humedad en la sonda o fallo de placa; seca la cámara 24 horas y prueba en otro enchufe de pared.",
+    "E3 (sobrecalentamiento): la cámara supera los 230–245 °C por bloquear rejillas o apilar comida hasta tocar la resistencia.",
+    "Tiempo de enfriamiento seguro: espera mínimo 20 a 30 minutos con la cesta fuera antes de volver a encender."
+  ],
+  "comparisonTable": {
+    "caption": "Significado de códigos E1, E2 y E3 por fabricante y acción inmediata",
+    "headers": [
+      "Código",
+      "Cosori",
+      "Cecotec Cecofry",
+      "Ninja Air Fryer"
+    ],
+    "rows": [
+      [
+        "E1",
+        "Circuito abierto en sonda de temperatura",
+        "Sensor NTC desconectado o dañado",
+        "Error de lectura térmica inferior (sensor)"
+      ],
+      [
+        "E2",
+        "Cortocircuito en el monitor de temperatura",
+        "Cortocircuito en sonda o exceso de humedad",
+        "Fallo en sensor superior o cableado interno"
+      ],
+      [
+        "E3",
+        "Sobrecalentamiento (>230 °C) / fallo ventilador",
+        "Protección térmica activa por obstrucción",
+        "Cámara sobrecalentada o flujo de aire bloqueado"
+      ],
+      [
+        "Acción rápida",
+        "Desenchufar 30 min; revisar 15 cm traseros",
+        "Enfriar 25 min; comprobar enchufe directo",
+        "Sacar cesta 20 min; limpiar rejilla superior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cosori TurboBlaze 6L",
+      "badge": "Reemplazo fiable",
+      "bestFor": "Usuarios cuya freidora antigua ha superado la garantía y buscan control térmico preciso con motor DC",
+      "capacityOrFormat": "6 litros útiles (cesta cuadrada de 23,5 x 23,5 x 11,5 cm)",
+      "powerOrTemp": "1.725 W, rango exacto de 30 °C a 230 °C",
+      "coatingOrMaterial": "Antiadherente libre de PFOA y BPA con placa crisper reforzada",
+      "priceRange": "139 € – 169 € / $139 – $169",
+      "keySpecs": [
+        "Motor DC de 5 velocidades con ventilación estable",
+        "Sonda NTC de respuesta rápida y 9 funciones",
+        "Caben 4 muslos completos o 600 g de papas sin apilar",
+        "Garantía oficial de 2 a 3 años según región"
+      ],
+      "pros": [
+        "Control térmico muy estable que evita picos de error E3",
+        "Flujo de aire silencioso y uniforme sin puntos calientes",
+        "Repuestos y soporte postventa ágiles en Amazon"
+      ],
+      "cons": [
+        "No incluye ventana transparente para vigilar el dorado",
+        "Precio superior a modelos básicos con motor AC"
+      ],
+      "analysis": "Cuando una freidora económica entra en bucle de errores E1 o E2 fuera de garantía, reparar la placa base suele costar casi lo mismo que un equipo nuevo. La Cosori TurboBlaze de 6 litros destaca precisamente por su estabilidad electrónica y su motor de corriente continua (DC), que regula las revoluciones del ventilador entre 1.500 y 3.600 RPM según el programa. Al mantener un flujo constante sobre una cesta de 23,5 cm de lado, reduce drásticamente el riesgo de sobrecalentamiento (E3) incluso al cocinar tandas seguidas de 600 gramos de patatas o cuatro pechugas sin apilar. Además, su termistor NTC calibra la temperatura cada pocos segundos, evitando oscilaciones bruscas que acaban fatigando las soldaduras internas.",
+      "queryES": "Cosori TurboBlaze 6L freidora de aire",
+      "queryUS": "Cosori TurboBlaze 6Qt air fryer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significa cada código de error (E1, E2 y E3) en tu freidora",
+      "level": 2,
+      "paragraphs": [
+        "Las freidoras de aire modernas incorporan un termistor NTC (Negative Temperature Coefficient) conectado a la placa electrónica. Su función es medir en tiempo real la temperatura de la cámara de cocción para cortar la resistencia al alcanzar los 180 °C o 200 °C programados. Cuando la placa recibe una lectura imposible —por ejemplo, -40 °C o +300 °C—, bloquea el calentamiento por seguridad y muestra un código alfanumérico en la pantalla LED.",
+        "El código E1 casi siempre equivale a un circuito abierto: la señal del sensor no llega al microcontrolador porque el cable se ha soltado por vibración o la sonda se ha quemado. Por el contrario, el error E2 indica un cortocircuito en ese mismo sensor, provocado a menudo por condensación de vapor tras lavar el equipo en caliente o por un fallo en la resistencia de la placa. Finalmente, el código E3 salta cuando el termostato de seguridad detecta un sobrecalentamiento real en la cámara."
+      ],
+      "bullets": [
+        "E1: resistencia eléctrica infinita en la sonda (cable partido o conector flojo).",
+        "E2: resistencia eléctrica cercana a cero (cortocircuito o humedad interna).",
+        "E3: temperatura superior al umbral de corte (habitualmente 235–250 °C) o ventilador atascado."
+      ]
+    },
+    {
+      "heading": "Cómo diagnosticar y solucionar el error paso a paso sin perder la garantía",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir la carcasa —lo que anularía cualquier garantía vigente—, realiza un reinicio eléctrico completo. Desenchufa la freidora de la toma de corriente y extrae la cesta o canasta por completo para acelerar la disipación térmica. Deja reposar el aparato entre 20 y 30 minutos en una zona seca y ventilada. Nunca intentes forzar el encendido inmediato, ya que el bimetal de seguridad necesita bajar por debajo de los 50 °C para rearmarse.",
+        "Transcurrido ese tiempo, conecta la freidora directamente a un enchufe de pared, evitando regletas compartidas con microondas o cafeteras que puedan provocar caídas de tensión. Enciende un ciclo corto de precalentamiento a 160 °C durante 3 minutos con la cesta vacía. Si el ventilador gira con normalidad y no aparece ningún código, el fallo se debía a un pico térmico puntual (E3) o a vapor acumulado tras una limpieza reciente."
+      ],
+      "callout": {
+        "label": "Alerta de Seguridad Eléctrica",
+        "text": "Si tu freidora está en periodo de garantía (2 o 3 años en España y 1 año habitual en Latinoamérica/EE. UU.), no desatornilles la tapa superior ni manipules el cableado. Graba un vídeo corto de 10 segundos mostrando el código en pantalla y contacta con el soporte del fabricante."
+      }
+    },
+    {
+      "heading": "Por qué salta el error E3 al cocinar y cómo evitarlo según la capacidad",
+      "level": 2,
+      "paragraphs": [
+        "El error E3 es el más frecuente en cocinas pequeñas y suele tener una causa mecánica muy clara: obstrucción del flujo de aire. Si colocas la parte trasera de la freidora pegada a la pared o debajo de un mueble bajo, el aire caliente que expulsa a 120–150 °C rebota y vuelve a entrar por la rejilla de admisión superior, disparando la temperatura de la placa base.",
+        "También ocurre cuando se llena en exceso la canasta. En una cesta estándar de 5,5 litros (unos 22 x 22 cm), superar los 700 gramos de alimentos apilados o usar un molde de silicona demasiado alto bloquea la convección. Asimismo, el papel vegetal o pergamino sin peso encima puede salir volando hacia la resistencia superior, quemarse e impedir que el calor circule, activando el corte térmico E3 en menos de 4 minutos."
+      ],
+      "bullets": [
+        "Deja al menos 15 cm libres por detrás y 10 cm por los laterales y la parte superior.",
+        "No llenes la cesta más de dos tercios de su altura útil (deja mínimo 3 cm libres hasta la resistencia).",
+        "Limpia la grasa carbonizada de la rejilla superior cada 10 o 15 usos para no frenar el caudal de aire."
+      ]
+    },
+    {
+      "heading": "Cuándo conviene tramitar garantía o cambiar de freidora",
+      "level": 2,
+      "paragraphs": [
+        "Si tras enfriar el equipo durante 30 minutos y probar en un enchufe distinto el código E1 o E2 reaparece a los dos segundos de pulsar el botón de encendido, el daño es físico en el termistor NTC o en la placa de potencia. En modelos de marcas como Cosori, Ninja o Cecotec dentro del periodo legal de cobertura, el servicio técnico suele sustituir la unidad completa sin coste tras comprobar el número de serie.",
+        "En cambio, si el equipo tiene más de tres años y está fuera de garantía, el recambio del sensor NTC cuesta entre 8 y 15 euros, pero exige desmontar la carcasa superior, cortar fundas termorretráctiles y soldar o crimpar terminales resistentes a alta temperatura. Para usuarios sin experiencia en electrónica doméstica, sustituir el aparato por un modelo actual con mejor disipación térmica resulta más seguro y rentable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo seguir usando la freidora si el error E3 desaparece al enfriarse?",
+      "answer": "Sí, siempre que no vuelva a repetirse de forma continua. El código E3 es una protección preventiva contra sobrecalentamiento. Si ocurrió por pegar la trasera a la pared o bloquear la ventilación con papel vegetal, bastará con respetar los 15 cm de espacio libre y reducir la carga de alimentos en la cesta."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el error E1 y E2 en Cosori y Cecotec?",
+      "answer": "En ambos fabricantes el código E1 significa circuito abierto en el sensor de temperatura (cable suelto o termistor roto), mientras que el E2 indica cortocircuito en esa misma sonda o presencia de humedad en la placa. En los dos casos la freidora corta la corriente de la resistencia por seguridad."
+    },
+    {
+      "question": "¿El error E2 puede salir por lavar la freidora con demasiada agua?",
+      "answer": "Sí. Si limpias la resistencia superior o la zona del ventilador con un paño muy húmedo o aplicas agua directamente dentro de la cámara, el vapor o las gotas pueden filtrarse hasta el conector del termistor NTC y provocar un cortocircuito temporal (E2). Deja secar el aparato boca abajo o abierto durante 24 horas antes de probarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-freidoras-de-aire-faciles-de-limpiar",
+    "mejores-productos-limpieza-desengrasantes-airfryer",
+    "cestas-rejillas-repuesto-cosori-ninja-cecotec",
+    "como-limpiar-resistencia-superior-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

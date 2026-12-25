@@ -1,0 +1,166 @@
+{
+  "id": 149,
+  "slug": "bizcocho-esponjoso-en-freidora-de-aire-molde",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiempos-temperaturas-recetas",
+  "title": "Bizcocho Esponjoso en Freidora de Aire sin Quemarse por Arriba",
+  "metaDescription": "Bizcocho Esponjoso en Freidora de Aire sin Quemarse por Arriba. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia.",
+  "primaryKeyword": "bizcocho en freidora de aire",
+  "secondaryKeywords": [
+    "bizcocho en freidora de aire",
+    "bizcocho en freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Molde Desmontable 18 cm Antiadherente"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"bizcocho en freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Molde Desmontable 18 cm Antiadherente"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "Desde 4,5-5 L para molde de 18 cm (3,5-4 L para molde de 15 cm)",
+    "basketDimensionsCm": "Mínimo 21 x 21 cm de base y 10 cm de altura libre",
+    "portionsOrFit": "1 bizcocho de 18 cm (6-8 porciones) por horneado",
+    "powerAndTemp": "155 °C - 160 °C durante 28 a 35 minutos sin abrir al principio",
+    "keyAlert": "No llenes el molde más de 2/3 o la masa tocará la resistencia al subir"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1141,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hornear un bizcocho esponjoso en freidora de aire sin que se queme por arriba ni quede crudo por dentro, usa un molde metálico de 18 cm llenado como máximo hasta dos tercios y cocina a 155-160 °C durante 30 a 35 minutos. Si tu freidora dora muy rápido arriba, cubre el molde con papel de aluminio los primeros 15 minutos.",
+  "verdictBullets": [
+    "Baja la temperatura respecto al horno tradicional: hornea a 155-160 °C en lugar de 180 °C.",
+    "Respeta el margen de llenado de 2/3 del molde para evitar que la cúpula toque la resistencia superior.",
+    "Usa papel de aluminio bien ajustado al borde durante los primeros 15 minutos si tu cesta es poco profunda.",
+    "Pincha el centro con un palillo en el minuto 28 antes de dar por terminado el horneado."
+  ],
+  "comparisonTable": {
+    "caption": "Tiempos, temperaturas y tamaño de molde según capacidad de la freidora de aire",
+    "headers": [
+      "Capacidad de la freidora",
+      "Diámetro de molde ideal",
+      "Cantidad de huevos (base yogur)",
+      "Temperatura y tiempo"
+    ],
+    "rows": [
+      [
+        "3,5 - 4,2 L (19x19 cm)",
+        "15 o 16 cm (4-5 raciones)",
+        "2 huevos M",
+        "155 °C | 25-28 min"
+      ],
+      [
+        "5 - 6,5 L (21x21 a 23x23 cm)",
+        "18 cm (6-8 raciones)",
+        "3 huevos M",
+        "160 °C | 30-35 min"
+      ],
+      [
+        "8 L+ panorámica o XXL",
+        "20 cm o corona 20 cm",
+        "4 huevos M",
+        "160 °C | 32-38 min"
+      ],
+      [
+        "Cápsulas de magdalenas / muffins",
+        "6-8 cm individuales",
+        "Masa repartida a 2/3",
+        "160 °C | 12-15 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Molde Desmontable 18 cm Antiadherente (Acero al Carbono)",
+      "badge": "Molde recomendado",
+      "bestFor": "Bizcochos caseros de yogur, limón o chocolate en freidoras de aire de 5 a 6,5 litros",
+      "capacityOrFormat": "18 cm de diámetro x 7 cm de alto",
+      "powerOrTemp": "Resiste hasta 230 °C en freidoras de aire y hornos",
+      "coatingOrMaterial": "Acero al carbono con recubrimiento antiadherente sin PFOA",
+      "priceRange": "11 € - 16 € / $12 - $17",
+      "keySpecs": [
+        "Paredes finas metálicas que permiten una cocción pareja hasta el centro",
+        "Base desmontable para extraer el bizcocho entero sin volcarlo",
+        "Altura de 7 cm adecuada para evitar desbordamientos",
+        "Compatible con cestas desde 21 x 21 cm"
+      ],
+      "pros": [
+        "Evita que el fondo quede húmedo como ocurre con moldes de silicona gruesos",
+        "Desmoldado limpio sin romper la miga tierna",
+        "Fácil de forrar la base con un disco de papel vegetal"
+      ],
+      "cons": [
+        "Demasiado ancho para freidoras compactas de 3,5 L",
+        "Requiere engrasado ligero con mantequilla y harina en las paredes"
+      ],
+      "analysis": "El fallo más frecuente al hacer un bizcocho en air fryer no está en la receta, sino en usar un molde de silicona grueso que aísla la base del calor. Al cambiar a un molde metálico desmontable de 18 cm en acero al carbono, el calor que circula por debajo de la rejilla atraviesa la base en segundos y empuja el levado desde abajo de forma uniforme. Su diámetro de 18 cm es el estándar ideal para cestas de 5 a 6,5 litros porque deja espacio perimetral para que el aire envuelva toda la pieza.",
+      "queryES": "molde desmontable 18 cm bizcocho freidora de aire",
+      "queryUS": "7 inch round cake pan springform air fryer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se quema el bizcocho por arriba en la freidora de aire y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un horno eléctrico convencional, donde la resistencia está lejos de la bandeja y el aire se mueve con suavidad, en una freidora de aire la masa queda a apenas unos centímetros del elemento calefactor superior y bajo un ventilador potente. Si aplicas los clásicos 180 °C del horno, la superficie carameliza y se quema en 12 minutos mientras el interior sigue líquido.",
+        "La solución técnica tiene tres pilares: bajar la temperatura a 155-160 °C, precalentar solo 3 minutos para no dar un golpe térmico excesivo y no llenar el molde más allá de dos tercios de su altura. Si tu freidora tiene una cesta baja (menos de 9,5 cm útiles), tapa el molde con papel de aluminio bien ceñido al borde durante los primeros 15 minutos; luego retíralo para que dore los últimos 15 minutos."
+      ],
+      "bullets": [
+        "No abras la cesta durante los primeros 15 minutos o el bizcocho se hundirá por el centro.",
+        "Si ves que la masa sube muy rápido en un lado, gira el molde 180 grados en el minuto 20.",
+        "Usa un molde con agujero central (tipo Savarin o corona) si quieres que el centro cuaje todavía más rápido."
+      ],
+      "callout": {
+        "label": "Truco del Aluminio",
+        "text": "Si tapas el molde con papel de aluminio, dóblalo firmemente alrededor del borde metálico del molde; nunca lo dejes suelto o el ventilador lo aspirará hacia arriba."
+      }
+    },
+    {
+      "heading": "Receta base infalible para molde de 18 cm (freidoras de 5 a 6,5 L)",
+      "level": 2,
+      "paragraphs": [
+        "Esta proporción clásica está ajustada al volumen real de un molde de 18 cm para que suba esponjoso sin desbordar. Bate 3 huevos tamaño M con 130 gramos de azúcar durante 3 minutos hasta que blanqueen y doblen su volumen. Incorpora 1 yogur natural (125 g), 70 ml de aceite de oliva suave o girasol y ralladura de medio limón.",
+        "Tamiza 170 gramos de harina de trigo común junto con 8 gramos (medio sobre) de levadura química tipo polvo de hornear y una pizca de sal. Integra con espátula con movimientos envolventes sin sobrebatir. Vierte en el molde engrasado, hornea a 160 °C durante 30-35 minutos y comprueba con un palillo en el centro antes de sacar."
+      ]
+    },
+    {
+      "heading": "Cómo adaptar el tiempo si tu freidora es pequeña (3,5-4 L) o gigante (8 L+)",
+      "level": 2,
+      "paragraphs": [
+        "En freidoras pequeñas de 3,5 a 4,2 litros, un molde de 18 cm bloquea el flujo de aire lateral. Utiliza un molde de 15 o 16 cm con 2 huevos, 90 g de azúcar, 100 g de yogur, 50 ml de aceite, 115 g de harina y 6 g de levadura; estará listo en unos 25-28 minutos a 155 °C.",
+        "En cubetas panorámicas de 8 litros o más con doble resistencia (arriba y abajo), puedes usar un molde de 20 cm con 4 huevos y 220 g de harina, pero vigila desde el minuto 25 porque el calor inferior acelera el horneado de la base."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer bizcocho directamente en papel vegetal sin molde?",
+      "answer": "No es recomendable para masas líquidas de bizcocho porque el peso de la mezcla abrirá el papel y se escurrirá por los agujeros de la rejilla. Usa siempre un molde rígido metálico o de cristal apto para horno."
+    },
+    {
+      "question": "¿Por qué mi bizcocho ha quedado apelmazado o crudo por debajo?",
+      "answer": "Suele ocurrir por usar moldes de silicona gruesos que aíslan la base, por no dejar al menos 1,5 cm de espacio alrededor del molde para que circule el aire o por abrir el cajón varias veces antes de que cuaje la estructura."
+    },
+    {
+      "question": "¿Conviene usar la función Bake / Hornear o Air Fry normal?",
+      "answer": "Si tu freidora tiene modo Bake o Repostería, utilízalo porque suele reducir ligeramente la velocidad del ventilador y evitar que la superficie se reseque; si no lo tiene, el modo manual a 155-160 °C funciona exactamente igual."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-tiempos-temperaturas-freidora-de-aire-completa",
+    "como-convertir-recetas-de-horno-a-freidora-de-aire",
+    "hay-que-precalentar-la-freidora-de-aire-cuando-si-y-no",
+    "como-cocinar-alimentos-congelados-en-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

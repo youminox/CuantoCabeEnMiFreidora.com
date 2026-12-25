@@ -1,0 +1,171 @@
+{
+  "id": 214,
+  "slug": "se-puede-enchufar-freidora-de-aire-a-una-regleta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "consumo-salud-materiales",
+  "title": "¿Se Puede Enchufar una Freidora de Aire a una Regleta? Seguridad",
+  "metaDescription": "¿Se Puede Enchufar una Freidora de Aire a una Regleta? Seguridad. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de.",
+  "primaryKeyword": "enchufar freidora de aire a regleta alargador",
+  "secondaryKeywords": [
+    "enchufar freidora de aire a regleta alargador",
+    "enchufar freidora de aire a regleta alargador paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Alfombrilla Silicona Ignífuga 40x30 cm"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"enchufar freidora de aire a regleta alargador\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Alfombrilla Silicona Ignífuga 40x30 cm"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "Aplicable a modelos de 3.5 L a 11 L",
+    "basketDimensionsCm": "Consumo: 1400 W – 2800 W (6 A – 12 A en 230 V)",
+    "portionsOrFit": "Toma de pared directa con toma de tierra",
+    "powerAndTemp": "Cable mínimo 3 × 1,5 mm² (16 A / 3680 W)",
+    "keyAlert": "Nunca compartas regleta con microondas, horno o cafetera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No es recomendable enchufar una freidora de aire a una regleta o alargador convencional. La mayoría consume entre 1500 W y 2800 W de forma continua, lo que puede sobrecalentar contactos baratos, derretir el plástico o disparar el térmico. Si no tienes otra opción puntual, exige una regleta certificada de 3680 W (16 A, cable de 1,5 mm²) y déjala como único aparato conectado.",
+  "verdictBullets": [
+    "Enchufe directo a pared: es siempre la opción recomendada por todos los fabricantes (Cosori, Philips, Ninja, Cecotec) para evitar caídas de tensión.",
+    "Peligro en 110-120 V (EE. UU. y parte de Latam): una airfryer de 1700 W exige más de 14 amperios; una regleta estándar de 10-15 A trabaja al límite térmico.",
+    "Modelos doble cesta (2400-2800 W): prohibido usar alargadores finos o enrollacables sin desenrollar por riesgo real de incendio.",
+    "Protección extra de encimera: coloca el aparato sobre una base estable y aislante, lejos de salpicaduras y con 15 cm de aire trasero."
+  ],
+  "comparisonTable": {
+    "caption": "Carga eléctrica real según potencia de la freidora de aire y tipo de conexión",
+    "headers": [
+      "Tipo de freidora",
+      "Potencia habitual",
+      "Amperaje en 230 V (España/Latam sur)",
+      "Amperaje en 120 V (USA/México)",
+      "¿Apta para regleta?"
+    ],
+    "rows": [
+      [
+        "Compacta (2 – 4 L)",
+        "1200 – 1450 W",
+        "5,2 – 6,3 A",
+        "10 – 12,1 A",
+        "Solo regleta 16 A en uso exclusivo"
+      ],
+      [
+        "Estándar (5 – 6,5 L)",
+        "1500 – 1800 W",
+        "6,5 – 7,8 A",
+        "12,5 – 15 A",
+        "No recomendado en 120 V; riesgo en 230 V si compartes"
+      ],
+      [
+        "Familiar / Horno (8 – 12 L)",
+        "1800 – 2200 W",
+        "7,8 – 9,6 A",
+        "15 – 18,3 A",
+        "Enchufe directo obligatorio a pared"
+      ],
+      [
+        "Doble cesta (9 – 11 L)",
+        "2400 – 2800 W",
+        "10,4 – 12,2 A",
+        "No aplica (1800 W máx. en USA)",
+        "Prohibido en regletas; toma mural dedicada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Alfombrilla Silicona Ignífuga 40x30 cm",
+      "badge": "Seguridad en Encimera",
+      "bestFor": "Cocinas con encimeras delicadas que buscan aislar calor y deslizamiento",
+      "capacityOrFormat": "40 × 30 cm (grosor 2-3 mm) | Cabe cualquier airfryer de 4 a 9 L",
+      "powerOrTemp": "Resistencia térmica hasta 260 °C – 300 °C",
+      "coatingOrMaterial": "Silicona alimentaria ignífuga + fibra de vidrio interior",
+      "priceRange": "12 € – 18 € / $13 – $19",
+      "keySpecs": [
+        "Superficie antideslizante para que la freidora no se mueva al tirar del cajón",
+        "Aislamiento térmico inferior para Silestone, cuarzo y madera",
+        "Borde elevado de seguridad que retiene pequeñas gotas de grasa",
+        "Lavable bajo el grifo en segundos"
+      ],
+      "pros": [
+        "Evita que el calor residual de la base dañe resinas o barnices",
+        "Permite desplazar la freidora ligeramente hacia el enchufe de pared sin rayar",
+        "Precio muy bajo frente a una reparación de encimera"
+      ],
+      "cons": [
+        "No sustituye la distancia trasera obligatoria de 15 cm para la salida de aire",
+        "Las versiones muy finas de menos de 2 mm aíslan menos que las de fibra de vidrio"
+      ],
+      "analysis": "Muchas personas recurren a una regleta porque no quieren mover su freidora de aire hacia el enchufe de pared por miedo a rayar la encimera o a que el cable quede tirante cerca de una zona caliente. Una alfombrilla térmica de 40 × 30 cm con núcleo de fibra de vidrio y silicona ignífuga resuelve ambos problemas de forma segura: aporta una base antideslizante que soporta hasta 260 °C y te permite ubicar el aparato justo debajo de la toma mural sin riesgo de marcas térmicas ni arañazos al sacar y meter la cesta cada día.",
+      "queryES": "Alfombrilla Silicona Ignífuga 40x30 cm encimera",
+      "queryUS": "Heat Resistant Mat for Air Fryer 40x30 cm"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los fabricantes prohíben usar regletas y alargadores con la airfryer",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un televisor o un cargador de móvil que apenas consumen 50 o 100 vatios, una freidora de aire funciona mediante una resistencia eléctrica de alta potencia acompañada de un motor ventilador. Durante una cocción de 20 minutos a 200 °C, la resistencia pide entre 1500 W y 2800 W de forma sostenida. Si la corriente pasa por una regleta económica con pletinas de latón delgadas o interruptores luminosos de baja calidad, la resistencia de contacto genera calor acumulado en la propia base múltiple.",
+        "Ese calentamiento progresivo acaba deformando las carcasas de plástico, afloja las pinzas internas y puede provocar un cortocircuito o un pequeño incendio eléctrico detrás de los muebles de cocina. Por ese motivo, los manuales de Cosori, Philips, Ninja y Cecotec indican explícitamente conectar el cable directamente a una toma de pared con toma de tierra."
+      ],
+      "bullets": [
+        "Nunca conectes la freidora de aire junto a un microondas (1200 W), cafetera espresso (1400 W) o tostadora (1000 W).",
+        "Los ladrones o triples sin cable (adaptadores cúbicos) son aún más peligrosos porque soportan peor la temperatura en la clavija.",
+        "Los enrollacables de jardín deben estar desenrollados al 100 % si se usan en emergencias; enrollados actúan como bobina térmica y se funden."
+      ]
+    },
+    {
+      "heading": "Qué requisitos debe cumplir una regleta si no tienes enchufe cerca",
+      "level": 2,
+      "paragraphs": [
+        "Si en tu cocina es físicamente imposible llegar a un enchufe de pared sin extender la línea, no compres una regleta genérica de supermercado. Necesitas verificar tres datos grabados en el cuerpo de la regleta y en la funda del cable: potencia máxima de 3680 W, intensidad nominal de 16 A (en redes de 230 V) y sección de cobre interna mínima de 3 × 1,5 mm² (H05VV-F).",
+        "En países con red eléctrica de 110-120 V como Estados Unidos, México, Colombia o parte de Centroamérica, el margen es todavía más estrecho: la misma freidora de 1700 W exige más de 14 amperios, por lo que requiere un alargador grueso calibre 12 AWG o 14 AWG de uso industrial ligero y jamás debe compartir circuito con otro electrodoméstico de calor."
+      ],
+      "callout": {
+        "label": "Prueba de Seguridad",
+        "text": "Después de cocinar 15 minutos a 200 °C, toca con cuidado la clavija del enchufe. Si está templada es normal; si quema al tacto o huele a baquelita, desconecta de inmediato."
+      }
+    },
+    {
+      "heading": "Cómo colocar la freidora para aprovechar el enchufe de pared sin riesgos",
+      "level": 2,
+      "paragraphs": [
+        "El cable de la mayoría de freidoras de aire mide entre 80 cm y 1 metro por normativa de seguridad: así se evita que cuelgue por el borde de la encimera y alguien pueda tropezar y volcar el cajón caliente. Para llegar a la toma mural sin usar regleta, sitúa la freidora en el tramo de encimera contiguo al enchufe, dejando al menos 15 cm libres detrás para que el chorro de aire caliente no choque contra la clavija ni derrita el plástico del propio enchufe.",
+        "Si el enchufe queda justo detrás del aparato, desplázala ligeramente en diagonal o usa una alfombrilla ignífuga que facilite girarla cuando la utilices y guardarla al terminar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un enchufe inteligente WiFi con la freidora de aire?",
+      "answer": "Solo si el enchufe inteligente está certificado para 16 A / 3680 W reales y lo mantienes vigilado. Aun así, casi todas las freidoras actuales vuelven a estado de espera (standby) al recibir corriente y no arrancan solas por seguridad, así que el enchufe inteligente solo sirve para medir consumo en kWh o cortar la corriente."
+    },
+    {
+      "question": "¿Por qué saltan los plomos o el diferencial al encender la freidora?",
+      "answer": "Si salta el magnetotérmico de la cocina, suele deberse a sobrecarga por tener lavavajillas, horno o termo eléctrico en la misma línea de 16 A. Si salta el diferencial general, puede haber humedad en la resistencia de la freidora o derivación a tierra en la regleta."
+    },
+    {
+      "question": "¿Puedo enchufar una freidora doble cesta de 2700 W a una regleta de 3680 W?",
+      "answer": "Aunque la suma teórica lo permita, no es aconsejable someter una regleta a 12 amperios constantes durante 30 minutos. Los modelos doble cesta de 2400-2800 W deben ir siempre directos a la toma de pared."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-freidoras-de-aire-sin-teflon-pfas-cristal-ceramica",
+    "ninja-crispi-freidora-aire-cristal-analisis",
+    "freidoras-de-aire-de-cristal-vidrio-borosilicato",
+    "cuanto-consume-una-freidora-de-aire-kwh-euros",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

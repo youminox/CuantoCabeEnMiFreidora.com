@@ -1,0 +1,166 @@
+{
+  "id": 154,
+  "slug": "torrijas-tostadas-francesas-en-freidora-de-aire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiempos-temperaturas-recetas",
+  "title": "Torrijas y Tostadas Francesas en Freidora de Aire sin Aceite",
+  "metaDescription": "Torrijas y Tostadas Francesas en Freidora de Aire sin Aceite. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia y.",
+  "primaryKeyword": "torrijas en freidora de aire",
+  "secondaryKeywords": [
+    "torrijas en freidora de aire",
+    "torrijas en freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Láminas Papel Perforado Redondo 18 cm"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"torrijas en freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Láminas Papel Perforado Redondo 18 cm"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "4 a 6,5 litros (cesta de 20 a 24 cm)",
+    "basketDimensionsCm": "20 x 20 cm mínimo para 3-4 rebanadas",
+    "portionsOrFit": "3 a 4 torrijas de 2,5 cm de grosor por tanda",
+    "powerAndTemp": "190 °C durante 8-10 minutos (volteando a mitad)",
+    "keyAlert": "Escurrir bien el exceso de leche evita que se peguen a la rejilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1155,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer torrijas o tostadas francesas en freidora de aire sin sumergirlas en aceite, empapa rebanadas de 2,5 cm de pan asentado o brioche en leche aromatizada y huevo batido, escurre 30 segundos y cocina a 190 °C durante 9 a 10 minutos, dándoles la vuelta al minuto 5. En una cesta de 5 litros (21 x 21 cm) caben 3 o 4 unidades en una sola capa sobre papel perforado.",
+  "verdictBullets": [
+    "Grosor ideal de la rebanada: entre 2 y 2,5 cm; más finas se secan por el aire caliente y más gruesas quedan crudas en el centro.",
+    "Temperatura y giro: 190 °C durante 5 minutos por la primera cara y 4-5 minutos tras voltear con espátula plana.",
+    "Capacidad real sin apilar: 2 torrijas en cestas de 3,5 L (18 cm), 4 en cestas de 5-6 L (21-22 cm) y 6 en modelos XXL de 8 L.",
+    "Truco de jugosidad: un ligero toque de mantequilla derretida o spray de aceite suave sobre el huevo sella la miga y dora el exterior."
+  ],
+  "comparisonTable": {
+    "caption": "Tiempos y temperaturas para torrijas y tostadas francesas en freidora de aire según tipo de pan",
+    "headers": [
+      "Tipo de pan y grosor",
+      "Tiempo de remojo",
+      "Temperatura",
+      "Tiempo total (con vuelta)"
+    ],
+    "rows": [
+      [
+        "Pan especial de torrijas (2,5 cm)",
+        "15-20 seg por cara",
+        "190 °C",
+        "9-10 minutos (5 + 4/5)"
+      ],
+      [
+        "Pan brioche tierno (2,5 cm)",
+        "8-10 seg por cara",
+        "185 °C",
+        "8-9 minutos (4 + 4/5)"
+      ],
+      [
+        "Pan de barra del día anterior (2 cm)",
+        "30 seg por cara",
+        "190 °C",
+        "9-10 minutos (5 + 4/5)"
+      ],
+      [
+        "Tostadas francesas de pan de molde grueso",
+        "5-8 seg por cara",
+        "185 °C",
+        "7-8 minutos (4 + 3/4)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Láminas Papel Perforado Redondo 18 cm",
+      "badge": "Accesorio Recomendado",
+      "bestFor": "Evitar que las torrijas recién bañadas en huevo se desgarren al despegarlas de la rejilla",
+      "capacityOrFormat": "18 cm de diámetro (o 20 cm en cestas de 5-6 L), pack de 100 hojas",
+      "powerOrTemp": "Resiste hasta 220 °C sin quemarse siempre que haya peso encima",
+      "coatingOrMaterial": "Papel vegetal siliconado sin blanquear con microperforaciones",
+      "priceRange": "7 € - 12 € / $8 - $13",
+      "keySpecs": [
+        "Orificios distribuidos para mantener la circulación de aire inferior",
+        "Superficie antiadherente pensada para masas húmedas y huevo",
+        "Compatible con cestas redondas y cuadradas de 3,5 a 6 litros",
+        "Desechable tras cada tanda para no mezclar sabores"
+      ],
+      "pros": [
+        "Impide que el huevo cuajado quede adherido a la rejilla metálica",
+        "Facilita el volteo limpio con espátula sin romper la torrija",
+        "Mantiene la cubeta casi limpia al retener las gotas de azúcar y canela"
+      ],
+      "cons": [
+        "Nunca debe colocarse durante el precalentado sin peso encima",
+        "No recoge grandes cantidades de almíbar líquido como un molde cerrado"
+      ],
+      "analysis": "El mayor enemigo de las torrijas y tostadas francesas en freidora de aire es el huevo batido colándose por las ranuras de la rejilla. Al cuajar a 190 °C, actúa como pegamento y rompe la rebanada cuando intentas darle la vuelta. Usar láminas de papel vegetal perforado de 18 cm (o 20 cm según tu cesta) elimina ese problema por completo: la superficie siliconada suelta el huevo al instante y las perforaciones permiten que la base de la torrija reciba aire caliente para no quedar húmeda y blanda.",
+      "queryES": "laminas papel perforado freidora de aire 18 cm",
+      "queryUS": "perforated parchment paper air fryer 7 inch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia entre torrijas y tostadas francesas en freidora de aire",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten la técnica básica de empapar pan en lácteo y huevo, la torrija tradicional busca una miga muy cremosa tipo natilla en el interior gracias a una infusión previa de leche entera con rama de canela y piel de limón. La tostada francesa (French toast), en cambio, suele usar pan brioche o de molde grueso pasado rápidamente por una mezcla batida de huevo, leche, extracto de vainilla y una pizca de mantequilla.",
+        "En freidora de aire ambas recetas funcionan con un ahorro calórico superior al 65 % respecto a la fritura en sartén, pero exigen controlar el grado de humedad. Un pan demasiado empapado que gotea al levantarlo soltará charcos de leche sobre la cesta y tardará demasiado en dorar, resecando los bordes antes de cuajar el centro."
+      ],
+      "bullets": [
+        "Para torrijas: infusiona 500 ml de leche con canela y limón, deja templar y empapa el pan sin que se deshaga.",
+        "Para tostadas francesas: bate 2 huevos con 120 ml de leche, 1 cucharadita de vainilla y 1 pizca de sal.",
+        "Reboza en azúcar y canela justo al salir de la freidora, en caliente, para que el grano se adhiera con el vapor residual."
+      ],
+      "callout": {
+        "label": "Consejo de Capacidad",
+        "text": "Coloca las rebanadas dejando al menos 1 cm de separación entre ellas; si se tocan, los laterales quedarán pálidos y húmedos en lugar de tostarse."
+      }
+    },
+    {
+      "heading": "Paso a paso para conseguir textura cremosa por dentro y dorada por fuera",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta la freidora de aire 3 minutos a 190 °C sin el papel dentro. Mientras tanto, pasa las rebanadas por la leche tibia (o la mezcla de huevo y leche si haces tostadas francesas) y déjalas reposar 30 segundos sobre una rejilla para que escurran el exceso líquido. Pásalas por huevo batido justo antes de llevarlas a la cesta.",
+        "Coloca la lámina de papel perforado sobre la rejilla, acomoda 3 o 4 piezas según el ancho de tu cubeta y pulveriza ligeramente con aceite suave o pincela con mantequilla fundida. Cocina 5 minutos a 190 °C, abre la cesta, da la vuelta con una espátula ancha, pulveriza la otra cara y cocina 4 minutos más (5 si te gustan más tostadas). Al sacarlas, pásalas por un plato con azúcar y canela."
+      ]
+    },
+    {
+      "heading": "Cómo caramelizar la superficie o bañarlas en almíbar ligero",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres una costra caramelizada estilo torrija de restaurante, espolvorea una cucharadita rasa de azúcar moreno sobre cada cara durante los últimos 2 minutos de cocción a 200 °C. El ventilador fundirá el azúcar creando una capa fina y crujiente sin necesidad de soplete de cocina.",
+        "En caso de que te guste la torrija muy jugosa con almíbar de miel o vino dulce, espera a que baje ligeramente la temperatura de la pieza tras sacarla de la freidora y viértelo por encima con una cuchara directamente en la fuente de servir, nunca dentro de la cesta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis torrijas en freidora de aire quedan secas por dentro?",
+      "answer": "Suele ocurrir por cortar rebanadas demasiado finas (menos de 1,5 cm) o por usar pan recién hecho que no absorbe bien la leche. Usa pan del día anterior de 2,5 cm de grosor y no superes los 10 minutos totales de cocción."
+    },
+    {
+      "question": "¿Puedo hacer tostadas francesas sin huevo en la air fryer?",
+      "answer": "Sí. Sustituye el huevo por una mezcla de 200 ml de bebida vegetal o leche, 1 cucharada de maicena (fécula de maíz) y 1 cucharadita de canela. Cocina a 185 °C durante 9 minutos volteando a mitad de tiempo."
+    },
+    {
+      "question": "¿Cómo se conservan y recalientan si sobran?",
+      "answer": "Guárdalas tapadas en la nevera hasta 48 horas. Para devolverles el toque tierno, caliéntalas en la freidora de aire a 160 °C durante 3 minutos antes de servir."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-tiempos-temperaturas-freidora-de-aire-completa",
+    "como-convertir-recetas-de-horno-a-freidora-de-aire",
+    "hay-que-precalentar-la-freidora-de-aire-cuando-si-y-no",
+    "como-cocinar-alimentos-congelados-en-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

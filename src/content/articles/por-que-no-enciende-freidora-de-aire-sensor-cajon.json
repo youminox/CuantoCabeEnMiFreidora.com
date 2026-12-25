@@ -1,0 +1,178 @@
+{
+  "id": 184,
+  "slug": "por-que-no-enciende-freidora-de-aire-sensor-cajon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-mantenimiento-fallos",
+  "title": "Por Qué No Enciende tu Freidora de Aire: Sensor de Cajón y Fusible",
+  "metaDescription": "Por Qué No Enciende tu Freidora de Aire: Sensor de Cajón y Fusible. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de.",
+  "primaryKeyword": "por que no enciende freidora de aire",
+  "secondaryKeywords": [
+    "por que no enciende freidora de aire",
+    "por que no enciende freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Cosori TurboBlaze 6L"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"por que no enciende freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Cosori TurboBlaze 6L"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "Aplicable a cestas de 3.5 a 10 L",
+    "basketDimensionsCm": "Microinterruptor frontal o inferior de 1-2 cm",
+    "portionsOrFit": "Diagnóstico doméstico en 5-10 minutos",
+    "powerAndTemp": "Fusible térmico típico de 165 °C - 192 °C (10A/15A)",
+    "keyAlert": "Desenchufa siempre antes de revisar el alojamiento del cajón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1273,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu freidora de aire no enciende, el 70 % de los casos se debe a que el microinterruptor de seguridad del cajón no hace buen contacto por suciedad, un molde mal encajado o un golpe en la pestaña plástica. Si el panel no da ninguna señal ni pitido al enchufar en otra toma, la causa probable es el fusible térmico quemado por sobrecalentamiento.",
+  "verdictBullets": [
+    "Prueba rápida de enchufe: conecta otro aparato de alto consumo (como un hervidor) en la misma toma para descartar fallo eléctrico.",
+    "Revisión del sensor de cajón: retira la cesta y comprueba con una linterna que la pestaña del microinterruptor no esté atascada con grasa.",
+    "Causa por sobrecarga de papel o moldes: un molde que sobresale 5 mm impide el cierre completo y bloquea el arranque por seguridad.",
+    "Fusible térmico abierto: si la pantalla está totalmente muerta tras revisar toma y cajón, suele haberse fundido la protección térmica interna."
+  ],
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según los síntomas al intentar encender la freidora de aire",
+    "headers": [
+      "Síntoma observado",
+      "Causa más probable",
+      "Comprobación en casa",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Pita o ilumina el botón Power, pero no arranca",
+        "Sensor de cajón no presionado",
+        "Empujar la cesta firme sin molde dentro",
+        "Limpiar pestaña y recolocar rejilla"
+      ],
+      [
+        "Enciende el ventilador pero no calienta",
+        "Relé o resistencia abierta",
+        "Esperar 3 min a 200 °C en vacío",
+        "Tramitar garantía o servicio técnico"
+      ],
+      [
+        "Pantalla totalmente apagada y sin pitidos",
+        "Fusible térmico fundido o cable",
+        "Probar en otro enchufe de pared",
+        "Reemplazo de fusible térmico (165-192 °C)"
+      ],
+      [
+        "Se apaga sola a los 3 minutos de uso",
+        "Obstrucción de ventilación trasera",
+        "Medir distancia a la pared (< 10 cm)",
+        "Separar mínimo 15 cm y limpiar rejilla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cosori TurboBlaze 6L",
+      "badge": "Motor DC Fiable",
+      "bestFor": "Usuarios que buscan sustituir una airfryer averiada por un modelo duradero y silencioso",
+      "capacityOrFormat": "6 litros cuadrados (23,8 x 23,8 cm útiles y 12 cm de alto)",
+      "powerOrTemp": "1725 W | motor DC de 5 velocidades | 30 °C a 230 °C",
+      "coatingOrMaterial": "Cesta con antiadherente reforzado sin PFOA y carril metálico sólido",
+      "priceRange": "129 € - 169 € / $119 - $149 USD",
+      "keySpecs": [
+        "Motor DC sin escobillas que reduce calor residual y desgaste",
+        "Carriles de inserción reforzados que evitan desajustes del sensor",
+        "Rango amplio desde 30 °C (fermentar) hasta 230 °C (dorar)",
+        "Apagado térmico inteligente y ventilación optimizada"
+      ],
+      "pros": [
+        "Cierre de cajón firme y preciso que no sufre holguras con el uso diario",
+        "Hasta un 46 % más rápida que modelos convencionales de 1700 W",
+        "Nivel sonoro muy contenido (53 dB) incluso a máxima potencia"
+      ],
+      "cons": [
+        "Precio superior a modelos básicos de marcas blancas",
+        "Cesta única si necesitas cocinar dos platos a distinta temperatura a la vez"
+      ],
+      "analysis": "Cuando una freidora de aire económica deja de encender tras un año de uso, casi siempre falla por holguras en el rail del cajón que impiden pulsar el microinterruptor o por un fusible térmico que salta al acumularse calor en la placa superior. La Cosori TurboBlaze 6L destaca precisamente por resolver ambos puntos débiles de diseño: incorpora guías metálicas bien ajustadas para que el cajón encaje siempre en el mismo punto y un motor DC de 5 velocidades que evacua el aire caliente de manera más estable, protegiendo la electrónica. Con 23,8 x 23,8 cm de base real, admite 4 a 5 raciones cómodas sin apilar alimentos y alcanza los 230 °C sin recalentar la carcasa exterior.",
+      "queryES": "Cosori TurboBlaze 6L freidora aire",
+      "queryUS": "Cosori TurboBlaze 6 Quart air fryer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El sensor del cajón: el culpable en 7 de cada 10 fallos de encendido",
+      "level": 2,
+      "paragraphs": [
+        "Todas las freidoras de aire modernas incorporan un microinterruptor mecánico (o sensor magnético en gamas altas) que detecta si la cesta está cerrada por completo. Sin esa señal, el aparato bloquea el paso de corriente hacia la resistencia y el ventilador para evitar quemaduras accidentales.",
+        "Con el uso diario, pequeñas migas, restos de grasa endurecida o un molde de silicona ligeramente deformado impiden que la cesta entre los últimos 3 milímetros necesarios para pulsar el interruptor. En muchos modelos, basta con presionar con firmeza el asa hacia dentro para comprobar si la pantalla reacciona."
+      ],
+      "bullets": [
+        "Extrae la cesta por completo y revisa el fondo del hueco con una linterna",
+        "Limpia el gatillo plástico del interruptor con un bastoncillo y alcohol isopropílico",
+        "Comprueba que la rejilla interior esté bien asentada y no choque arriba"
+      ]
+    },
+    {
+      "heading": "Qué ocurre cuando se funde el fusible térmico interno",
+      "level": 2,
+      "paragraphs": [
+        "Si el enchufe de pared tiene corriente y el microinterruptor del cajón hace clic con normalidad pero la pantalla permanece totalmente muerta, el problema suele estar en el fusible térmico. Se trata de un componente de seguridad de un solo uso ubicado junto a la cámara superior, calibrado normalmente entre 165 °C y 192 °C.",
+        "Cuando la freidora se usa pegada a la pared sin espacio de ventilación, o cuando la rejilla trasera de salida de aire queda tapada por un paño o salpicadero, la temperatura interna supera el umbral seguro y el fusible corta la corriente de forma irreversible para evitar un incendio."
+      ],
+      "callout": {
+        "label": "Aviso Técnico",
+        "text": "Si tu freidora tiene menos de 2 o 3 años según tu país, NO abras la carcasa: anularás la garantía legal. Tramita la sustitución directamente con el vendedor o el servicio oficial."
+      }
+    },
+    {
+      "heading": "Comprobaciones paso a paso antes de darla por perdida",
+      "level": 2,
+      "paragraphs": [
+        "Antes de asumir una avería grave, realiza estas cuatro verificaciones en orden estricto. Primero, desconecta la freidora de cualquier regleta o ladrón y enchúfala directamente a la toma de pared de la cocina.",
+        "Segundo, retira cualquier papel de horno, rejilla extra o molde de silicona de la cesta y vuelve a introducirla vacía hasta oír el clic firme del cierre. Tercero, espera 30 minutos si acababas de usarla a 200 °C, ya que algunos modelos integran un termostato bimetálico auto-rearmable que bloquea el encendido hasta que el motor baja de 60 °C."
+      ]
+    },
+    {
+      "heading": "Cómo evitar que vuelva a fallar el sensor o el fusible",
+      "level": 2,
+      "paragraphs": [
+        "La prevención alarga la vida útil de cualquier airfryer varios años. Deja siempre al menos 15 centímetros libres detrás y encima del aparato durante todo el cocinado para que el aire caliente salga sin rebotar hacia la placa electrónica.",
+        "Además, evita golpear el cajón al cerrarlo con el pie o con fuerza excesiva, ya que ese impacto termina partiendo el soporte plástico del microinterruptor. Si usas moldes de silicona o cestas de papel, asegúrate de que queden al menos 2 cm por debajo del borde superior del cajón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi freidora de aire enciende la luz pero no calienta ni gira el ventilador?",
+      "answer": "Ese comportamiento indica casi siempre que el microinterruptor del cajón no está cerrando el circuito, o bien que se ha quemado el fusible térmico que alimenta la resistencia y el motor mientras la placa de control sigue recibiendo baja tensión."
+    },
+    {
+      "question": "¿Es peligroso puentear el sensor del cajón para que encienda?",
+      "answer": "Sí, es peligroso y nunca debe hacerse. El sensor del cajón impide que la resistencia incandescente y el ventilador sigan funcionando cuando sacas la cesta para remover la comida, protegiéndote de quemaduras y fallos eléctricos."
+    },
+    {
+      "question": "¿Cuánto cuesta reparar un fusible térmico de freidora de aire?",
+      "answer": "El repuesto en sí cuesta entre 2 € y 6 €, pero en un servicio técnico la mano de obra de desmontaje suele oscilar entre 30 € y 50 €. En freidoras económicas de menos de 70 € rara vez compensa repararlo fuera de garantía."
+    },
+    {
+      "question": "¿Puede dejar de encender por usar una regleta?",
+      "answer": "Sí. Las freidoras de aire consumen entre 1400 W y 2800 W; si la regleta tiene protector de sobrecarga o cables finos, puede saltar el fusible de la propia regleta o provocar caídas de tensión que impidan arrancar la placa digital."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-freidoras-de-aire-faciles-de-limpiar",
+    "mejores-productos-limpieza-desengrasantes-airfryer",
+    "cestas-rejillas-repuesto-cosori-ninja-cecotec",
+    "como-limpiar-resistencia-superior-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

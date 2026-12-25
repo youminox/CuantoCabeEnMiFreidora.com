@@ -1,0 +1,172 @@
+{
+  "id": 160,
+  "slug": "pizza-casera-y-congelada-en-freidora-de-aire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiempos-temperaturas-recetas",
+  "title": "Pizza Casera y Refrigerada en Freidora de Aire con Base Crujiente",
+  "metaDescription": "Pizza Casera y Refrigerada en Freidora de Aire con Base Crujiente. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de.",
+  "primaryKeyword": "hacer pizza en freidora de aire",
+  "secondaryKeywords": [
+    "hacer pizza en freidora de aire",
+    "hacer pizza en freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Moulinex Easy Fry XL Surface 4L"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"hacer pizza en freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Moulinex Easy Fry XL Surface 4L"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "5 a 7,5 L (cesta de 21-25 cm) o formato Surface de 28 cm",
+    "basketDimensionsCm": "21 x 21 cm (pizza 19 cm) | 28 x 28 cm (pizza 27 cm)",
+    "portionsOrFit": "1 pizza individual/mediana entera según el ancho de tu cesta",
+    "powerAndTemp": "195-205 °C durante 7-11 minutos (precocido de base en casera)",
+    "keyAlert": "Precocer la masa casera 3 minutos sola evita que quede cruda bajo el tomate"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1163,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer pizza casera en freidora de aire con base crujiente y queso fundido sin quemarse, precalienta a 200 °C, precocina el disco de masa solo durante 3 minutos, añade salsa de tomate espesa y mozzarella, y hornea 5 a 7 minutos más a 195 °C. En una cesta de 5-6 litros cabe una pizza de 19 a 21 cm; para pizzas enteras de 26-27 cm necesitas un modelo panorámico o XXL.",
+  "verdictBullets": [
+    "Precocido obligatorio en masa fresca: 3 minutos a 200 °C sin ingredientes sella la base para que no se empape con el tomate.",
+    "Diámetro real según tu freidora: 17-18 cm en cestas de 4 L, 20-21 cm en 6 L, 23-24 cm en XXL de 8 L y hasta 27 cm en modelos Surface.",
+    "Congeladas de supermercado: entran directas sin descongelar a 190 °C durante 8-11 minutos (córtalas si exceden tu cesta).",
+    "Cuidado con ingredientes ligeros: el ventilador puede lanzar hojas de albahaca o lonchas finas de pepperoni hacia la resistencia."
+  ],
+  "comparisonTable": {
+    "caption": "Tiempos, temperaturas y diámetro máximo de pizza según tipo y tamaño de freidora",
+    "headers": [
+      "Tipo de pizza",
+      "Diámetro / Formato",
+      "Temperatura",
+      "Tiempo total"
+    ],
+    "rows": [
+      [
+        "Masa casera o refrigerada fresca",
+        "19-22 cm (3-4 mm grosor)",
+        "200 °C -> 195 °C",
+        "3 min sola + 6 min con toppings"
+      ],
+      [
+        "Pizza congelada masa fina",
+        "20-26 cm (o media pizza)",
+        "190 °C",
+        "8-10 minutos"
+      ],
+      [
+        "Pizza congelada masa pan / gruesa",
+        "18-24 cm",
+        "180 °C",
+        "11-13 minutos"
+      ],
+      [
+        "Minipizzas de pan pita o tortilla",
+        "16-20 cm",
+        "195 °C",
+        "5-6 minutos"
+      ],
+      [
+        "Recalentar porciones del día anterior",
+        "2 a 3 triángulos",
+        "180 °C",
+        "3-4 minutos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Moulinex Easy Fry XL Surface 4L",
+      "badge": "Freidora Recomendada para Pizza",
+      "bestFor": "Hornear pizzas enteras de 26-27 cm con base crujiente real gracias a su doble resistencia",
+      "capacityOrFormat": "4 L panorámicos | Superficie útil plana de ~28 x 28 x 6,5 cm",
+      "powerOrTemp": "2.200 W | 40 °C a 230 °C con calor superior e inferior",
+      "coatingOrMaterial": "Revestimiento antiadherente sin PFOA y placa grill perforada",
+      "priceRange": "139 € - 169 € / $155 - $185",
+      "keySpecs": [
+        "Doble resistencia arriba y abajo que hornea la base sin voltear",
+        "Cabida para pizza entera estándar de 27 cm sin recortar",
+        "Ventana frontal con luz para vigilar el punto del queso",
+        "Alcanza 230 °C para sellado rápido de masas"
+      ],
+      "pros": [
+        "Evita tener que cortar las pizzas refrigeradas o congeladas por la mitad",
+        "La resistencia inferior elimina el problema de la masa cruda bajo el tomate",
+        "Resultados muy cercanos a un horno eléctrico con piedra pizzera"
+      ],
+      "cons": [
+        "Poca altura interior (6,5 cm): no sirve para piezas voluminosas como pollo entero",
+        "Ocupa más ancho en encimera que una freidora vertical clásica"
+      ],
+      "analysis": "Si haces pizza con frecuencia en freidora de aire, el mayor obstáculo de los modelos convencionales es doble: el diámetro reducido (20-22 cm) que obliga a partir las pizzas comerciales por la mitad, y la falta de calor directo bajo la rejilla. La Moulinex Easy Fry XL Surface 4L está diseñada precisamente para resolver ambos puntos. Su bandeja plana de 28 x 28 cm admite una pizza entera de 27 cm, y sus 2.200 W repartidos entre resistencia superior e inferior (hasta 230 °C) dejan la base firme mientras funden el queso a través de su ventana iluminada.",
+      "queryES": "Moulinex Easy Fry XL Surface 4L",
+      "queryUS": "T-fal Easy Fry XL Surface air fryer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El método de los dos tiempos para masa casera o refrigerada",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al intentar hacer pizza en freidora de aire es montar la masa cruda con salsa de tomate, queso y toppings desde el minuto cero. En una máquina con resistencia superior, la mozzarella empieza a burbujear y tostarse a los 5 minutos, pero la masa húmeda debajo del tomate tarda casi 9 minutos en perder el agua. El resultado suele ser queso quemado sobre una base pálida y gomosa.",
+        "Para evitarlo, estira la masa a un grosor uniforme de 3 a 4 mm (si es masa refrigerada rectangular, recorta círculos o rectángulos de 20 x 20 cm). Precalienta la freidora a 200 °C, coloca la masa sola directamente sobre la rejilla perforada (sin papel vegetal si quieres máximo crujiente) y hornea 3 minutos. Sácala, dale la vuelta si quieres, añade poca salsa de tomate concentrada, queso bien escurrido y hornea otros 5 a 7 minutos a 195 °C."
+      ],
+      "bullets": [
+        "Usa mozzarella rallada o en bloques secos en lugar de bola fresca muy aguada (suelta demasiado suero).",
+        "No cubras toda la rejilla con papel pergamino cerrado: bloquea el aire que debe secar la base.",
+        "Sujeta los ingredientes ligeros (jamón york, champiñón laminado fino, albahaca) debajo o parcialmente cubiertos de queso para que el ventilador no los levante."
+      ],
+      "callout": {
+        "label": "Consejo de Capacidad",
+        "text": "Mide el interior de tu rejilla de borde a borde antes de comprar pizzas refrigeradas: la mayoría miden 26-28 cm de diámetro, por lo que en cestas de 5-6 litros (21 cm) deberás partirlas en dos mitades o hacer calzones."
+      }
+    },
+    {
+      "heading": "Cómo hacer pizzas congeladas sin que se quemen los bordes",
+      "level": 2,
+      "paragraphs": [
+        "Las pizzas congeladas ya traen la masa precocida de fábrica, así que no necesitan el paso previo de 3 minutos. Sin embargo, al entrar a -18 °C conviene bajar un poco la temperatura respecto a la masa fresca: 190 °C para masa fina (8-10 minutos) y 180 °C para masa gruesa estilo pan (11-13 minutos).",
+        "Si tu freidora es de 5 o 6 litros y la pizza no cabe entera, córtala congelada en cuatro cuartos con un cuchillo de sierra y hornea dos cuartos a la vez en una sola capa. En 9 minutos tendrás porciones listas sin esperar los 15 minutos de precalentado de un horno grande."
+      ]
+    },
+    {
+      "heading": "Recalentar pizza del día anterior mejor que recién llegada",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de hornear desde cero, la freidora de aire es imbatible para recuperar porciones sobrantes de pizzería. Olvida el microondas, que deja el borde correoso: coloca 2 o 3 porciones sobre la rejilla sin amontonarlas y programa 180 °C durante 3 a 4 minutos.",
+        "El aire caliente reactiva la grasa del queso en segundos y devuelve la textura crujiente a la base sin resecar el tomate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner papel de aluminio o papel vegetal debajo de la pizza en la freidora?",
+      "answer": "Puedes usar una lámina perforada de papel vegetal recortada exactamente al tamaño de la pizza si te preocupa limpiar el queso derretido, pero evita el papel cerrado o el aluminio cubriendo toda la rejilla porque impide que la base quede crujiente."
+    },
+    {
+      "question": "¿Por qué el pepperoni o los champiñones salen volando dentro de la freidora?",
+      "answer": "El ventilador superior genera una corriente de aire muy fuerte. Si colocas lonchas ligeras encima del queso sin fundir, el flujo las aspira hacia la resistencia. Ponlas debajo de una fina capa de queso o prénsalas ligeramente tras los primeros 2 minutos."
+    },
+    {
+      "question": "¿Cabe una pizza entera en una freidora de aire de 6 litros?",
+      "answer": "Solo caben enteras pizzas individuales de 19 a 21 cm de diámetro. Las pizzas familiares estándar de supermercado miden 26 a 30 cm, por lo que requieren una freidora panorámica como la Moulinex XL Surface o cortarlas en porciones."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-tiempos-temperaturas-freidora-de-aire-completa",
+    "como-convertir-recetas-de-horno-a-freidora-de-aire",
+    "hay-que-precalentar-la-freidora-de-aire-cuando-si-y-no",
+    "como-cocinar-alimentos-congelados-en-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

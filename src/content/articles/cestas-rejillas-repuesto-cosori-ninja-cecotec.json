@@ -1,0 +1,274 @@
+{
+  "id": 28,
+  "slug": "cestas-rejillas-repuesto-cosori-ninja-cecotec",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "limpieza-mantenimiento-fallos",
+  "title": "Cestas y Rejillas de Repuesto para Cosori, Ninja, Philips y Cecotec",
+  "metaDescription": "Cestas y Rejillas de Repuesto para Cosori, Ninja, Philips y Cecotec. Capacidad real en litros y cm, porciones sin apilar, tabla comparativa, pros/contras.",
+  "primaryKeyword": "repuesto cesta rejilla freidora de aire",
+  "secondaryKeywords": [
+    "repuesto cesta rejilla freidora de aire",
+    "repuesto cesta rejilla freidora de aire amazon",
+    "Rejilla Crisper Repuesto Cosori 5.5–6L",
+    "Tacos Silicona Repuesto Rejilla Airfryer",
+    "freidora de aire litros reales"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español orientada a \"repuesto cesta rejilla freidora de aire\" analizando modelos y medidas reales en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Rejilla Crisper Repuesto Cosori 5.5–6L",
+    "Tacos Silicona Repuesto Rejilla Airfryer",
+    "Cesta Repuesto Compatible Ninja Dual"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "3.5 L a 6.4 L (y cubetas Dual de 3.8 L / 4.75 L)",
+    "basketDimensionsCm": "21 x 21 cm a 24 x 24 cm (cuadradas) | Ø 20–23 cm (redondas)",
+    "portionsOrFit": "1 rejilla crisper o cubeta completa según modelo exacto",
+    "powerAndTemp": "Compatibles hasta 230 °C – 240 °C sin deformación",
+    "keyAlert": "Mide ancho, fondo y ubicación de las muescas de los tacos antes de comprar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "11 min de lectura",
+  "wordCount": 2279,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acertar con un repuesto de cesta o rejilla crisper en tu freidora de aire, no basta con mirar los litros anunciados: debes medir el ancho y fondo interior en centímetros y verificar la forma de las esquinas. Las rejillas de 21 x 21 cm encajan en la mayoría de Cosori y Cecotec de 5.5 L a 6 L, mientras que las Ninja Dual requieren piezas rectangulares específicas con pestañas laterales y topes de silicona alimentaria.",
+  "verdictBullets": [
+    "Mide siempre la diagonal y el lado útil en cm: una Cosori de 5.5 L usa rejilla de ~21.5 x 21.5 cm, distinta a la de 6.4 L (~23 x 23 cm).",
+    "Si solo se pelaron o perdieron las gomas laterales, un juego de tacos de silicona de 5–8 € salva el antiadherente de la cubeta sin cambiar toda la bandeja.",
+    "Para Ninja Foodi Dual AF300 / AF400, elige repuestos rectangulares dedicados (19.5 x 14 cm o 21.5 x 16 cm) con ranuras de ventilación inferiores.",
+    "Evita rejillas metálicas sin recubrimiento certificado libre de PFOA y comprueba que soporten al menos 230 °C continuos."
+  ],
+  "comparisonTable": {
+    "caption": "Comparativa de repuestos compatibles para freidoras de aire (medidas reales y compatibilidad)",
+    "headers": [
+      "Repuesto / Pieza",
+      "Medidas reales (cm)",
+      "Modelos compatibles",
+      "Material y resistencia"
+    ],
+    "rows": [
+      [
+        "Rejilla Crisper Repuesto Cosori 5.5–6L",
+        "21.5 x 21.5 cm (esquinas redondeadas)",
+        "Cosori CP158, CS158, Pro LE 4.7L (versión 21 cm), Cecotec 5.5L",
+        "Acero al carbono + antiadherente sin PFOA (hasta 240 °C)"
+      ],
+      [
+        "Cesta Repuesto Compatible Ninja Dual",
+        "19.5 x 14 cm (AF300) / 21.5 x 16 cm (AF400)",
+        "Ninja Foodi Dual Zone AF300EU, AF400EU, DZ201, DZ401",
+        "Aluminio fundido / acero con recubrimiento cerámico o PTFE"
+      ],
+      [
+        "Tacos Silicona Repuesto Rejilla Airfryer",
+        "2.7 x 1.2 x 0.9 cm (ranura estándar)",
+        "Cosori, Cecotec Cecofry, Ninja, Princess, Gourmia, Innsky",
+        "Silicona platino alimentaria BPA-free (hasta 260 °C)"
+      ],
+      [
+        "Cesta Interior Perforada Philips Serie 3000/5000",
+        "20.8 x 20.8 cm (altura 9.5 cm)",
+        "Philips Airfryer XL HD9270, HD9280, Serie 5000 6.2L",
+        "Acero inoxidable con revestimiento QuickClean desmontable"
+      ],
+      [
+        "Bandeja Rejilla Redonda Universal 20 cm",
+        "Ø 20.3 cm (8 pulgadas)",
+        "Cecotec 3.5–4L, Xiaomi Smart Air Fryer 4L, Cosori 3.8L",
+        "Acero perforado antiadherente con asa central abatible"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rejilla Crisper Repuesto Cosori 5.5–6L",
+      "badge": "Más buscada",
+      "bestFor": "Usuarios de Cosori 5.5 L (CP158/CS158) y Cecotec 5.5 L con el teflón rayado",
+      "capacityOrFormat": "Para cubetas de 5.5 L a 6 L (21.5 x 21.5 cm con esquinas curvas)",
+      "powerOrTemp": "Soporta hasta 240 °C en ciclos continuos de asado",
+      "coatingOrMaterial": "Acero al carbono con doble capa antiadherente libre de PFOA y BPA",
+      "priceRange": "16 € – 24 € / $18 – $26",
+      "keySpecs": [
+        "Incluye 4 topes de silicona preinstalados",
+        "Asa central integrada para extraer en caliente",
+        "Orificios circulares de flujo rápido",
+        "Apta para lavavajillas (recomendado lavado a mano)"
+      ],
+      "pros": [
+        "Encaje firme sin holgura en cubetas cuadradas de 22 cm",
+        "Recupera el dorado crujiente en patatas y alitas al instante",
+        "Incluye repuesto de gomas protectoras"
+      ],
+      "cons": [
+        "No sirve para la Cosori Dual Blaze 6.4 L (necesita 23 cm)",
+        "Si se usan estropajos metálicos se raya en pocos meses"
+      ],
+      "analysis": "Cuando la rejilla original pierde el recubrimiento antiadherente o empieza a oxidarse por el lavado frecuente en lavavajillas, sustituir únicamente la placa crisper es la solución más rentable. Este formato cuadrado de 21.5 x 21.5 cm encaja en la práctica totalidad de modelos Cosori de 5.5 L y en numerosas freidoras cuadradas de Cecotec, Innsky y Princess de capacidad equivalente. En superficie útil permite distribuir sin apilar hasta 500 g de papas en bastones, 6 muslos de pollo medianos o 4 filetes de salmón de 150 g dejando que el aire caliente circule por debajo. Su asa central facilita retirar la bandeja con pinzas sin dañar las paredes de la canasta, y sus perforaciones en espiral evitan que la grasa quede estancada bajo el alimento.",
+      "queryES": "rejilla crisper repuesto cosori 5.5 litros",
+      "queryUS": "cosori 5.8 qt replacement crisper plate"
+    },
+    {
+      "name": "Cesta Repuesto Compatible Ninja Dual",
+      "badge": "Doble cubeta",
+      "bestFor": "Propietarios de Ninja AF300 / AF400 que necesitan una cubeta extra o recambio",
+      "capacityOrFormat": "Formatos rectangulares de 3.8 L (19.5 x 14 cm) y 4.75 L (21.5 x 16 cm)",
+      "powerOrTemp": "Apta hasta 240 °C en modo Max Crisp y Roast",
+      "coatingOrMaterial": "Antiadherente cerámico gris o PTFE reforzado sin PFOA",
+      "priceRange": "28 € – 45 € / $30 – $48",
+      "keySpecs": [
+        "Disponible en juego de rejilla o cubeta completa con tirador",
+        "Diseño rectangular optimizado para flujo dual",
+        "Patas de silicona laterales de alta fricción",
+        "Compatible con series AF300, AF400, DZ201 y DZ401"
+      ],
+      "pros": [
+        "Permite tener una cubeta de reserva mientras la otra se enfría",
+        "Acabado cerámico muy resistente a salsas azucaradas",
+        "Ajuste exacto en los raíles frontales de la carcasa"
+      ],
+      "cons": [
+        "Debes verificar si tu máquina es de 7.6 L (AF300) o 9.5 L (AF400)",
+        "Las cubetas completas originales suelen agotarse con frecuencia"
+      ],
+      "analysis": "Las freidoras de doble cesta como la Ninja Foodi Dual Zone tienen un diseño rectangular estrecho que imposibilita usar rejillas universales cuadradas o redondas. Si necesitas reponer la placa crisper o adquirir una cubeta adicional para encadenar tandas sin esperar a lavar, la medida exacta marca toda la diferencia. En la versión de 3.8 L por zona caben unos 400 g de patatas fritas o 2 pechugas de pollo abiertas sin solaparse; en la versión de 4.75 L por zona alcanzas los 600 g de patatas o 4 contramuslos holgados. Al comprar el repuesto, fíjate en que el tirador frontal coincida con el panel de tu generación y en que la placa incluya sus cuatro gomas laterales para no rayar el esmalte interior.",
+      "queryES": "repuesto cesta rejilla ninja foodi dual af400 af300",
+      "queryUS": "ninja dual zone replacement crisper basket dz201 dz401"
+    },
+    {
+      "name": "Tacos Silicona Repuesto Rejilla Airfryer",
+      "badge": "Compra inteligente",
+      "bestFor": "Evitar que la rejilla suelta raye la cubeta cuando se pierden o cuartean las gomas",
+      "capacityOrFormat": "Packs de 8 a 12 unidades (grosor estándar de 0.8 a 1.1 cm)",
+      "powerOrTemp": "Resisten hasta 250 °C – 260 °C sin derretirse ni oler",
+      "coatingOrMaterial": "Silicona de grado alimentario libre de BPA y ftalatos",
+      "priceRange": "6 € – 10 € / $7 – $11",
+      "keySpecs": [
+        "Instalación a presión en pestañas metálicas de 1–2 mm",
+        "Color negro discreto resistente a manchas de grasa",
+        "Amortiguan vibraciones del ventilador",
+        "Compatibles con Cosori, Cecotec, Ninja y Philips"
+      ],
+      "pros": [
+        "Alargan años la vida útil del antiadherente de la cesta",
+        "Precio mínimo frente a cambiar toda la cubeta",
+        "Fáciles de retirar para limpiar debajo sin acumular restos"
+      ],
+      "cons": [
+        "Si la pestaña de tu rejilla es muy gruesa puede costar encajarlos",
+        "No reparan una rejilla cuyo recubrimiento ya esté levantado"
+      ],
+      "analysis": "Uno de los fallos más habituales tras seis meses de uso es que uno de los cuatro topes de goma de la rejilla se suelte al sacudir la cesta o se endurezca por el calor. Cocinar sin esos tacos provoca que el borde metálico de la bandeja raspe directamente el recubrimiento interior de la cubeta, levantando el teflón en cuestión de días. Este kit de tacos de silicona platino se desliza sobre las cuatro pestañas laterales de la rejilla crisper, devolviendo el ajuste firme y silencioso. Antes de colocarlos, conviene desengrasar bien las esquinas metálicas para que no resbalen al volcar las raciones en el plato.",
+      "queryES": "tacos silicona repuesto rejilla freidora de aire",
+      "queryUS": "air fryer rubber bumpers replacement silicone tabs"
+    },
+    {
+      "name": "Bandeja Rejilla Redonda Universal 20 cm",
+      "badge": "Formato redondo",
+      "bestFor": "Freidoras cilíndricas de 3.5 L a 4.5 L como Xiaomi, Cecotec Compact o Cosori 3.8L",
+      "capacityOrFormat": "Diámetro de 20.3 cm (8 pulgadas) con bordes curvos",
+      "powerOrTemp": "Apta hasta 230 °C en programas de aire caliente y grill",
+      "coatingOrMaterial": "Acero al carbono antiadherente sin PFOA con topes de silicona",
+      "priceRange": "13 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "Diámetro exterior de 20.3 cm con tacos incluidos",
+        "Asa central rígida para extracción segura",
+        "Ranuras alargadas para drenaje rápido de aceite",
+        "Incluye paño o cepillo suave en varios kits"
+      ],
+      "pros": [
+        "Compatible con decenas de freidoras redondas de 3.5 a 4.5 L",
+        "Ligera y muy rápida de lavar a mano",
+        "Permite elevar el alimento 1.5 cm sobre la grasa decantada"
+      ],
+      "cons": [
+        "En cubetas cuadradas deja huecos en las esquinas",
+        "Mide bien el diámetro interno antes: 21 cm ya no entra en modelos de 3.5 L"
+      ],
+      "analysis": "Las freidoras de aire con cubeta redonda de 3.5 a 4 litros tienen un diámetro útil habitual entre 20.5 y 21.5 cm, por lo que una rejilla de 20.3 cm con topes flexibles ofrece el ajuste perfecto sin forzar las paredes. En esta superficie caben sin amontonarse unas 350 g de patatas cortadas, 4 muslos de pollo o 2 hamburguesas gruesas. Al contar con ranuras largas en lugar de agujeros diminutos, los jugos de carnes marinadas caen con mayor rapidez hacia el fondo de la cubeta, reduciendo el humo blanco durante la cocción.",
+      "queryES": "rejilla repuesto freidora de aire redonda 20 cm",
+      "queryUS": "8 inch round air fryer replacement grill pan"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo saber qué medida exacta de cesta o rejilla usa tu freidora",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al buscar un repuesto para freidora de aire es guiarse únicamente por la capacidad en litros que anuncia la caja. Dos modelos de 5.5 litros pueden tener geometrías completamente distintas: una freidora cuadrada aprovecha las esquinas y usa una rejilla de unos 21.5 x 21.5 cm, mientras que una cilíndrica de los mismos litros puede necesitar un disco redondo de 22.5 cm de diámetro.",
+        "Para no fallar, saca tu rejilla actual o mide directamente el interior de la cubeta a media altura con una cinta métrica. Toma el ancho de pared a pared, el fondo y la distancia entre las esquinas opuestas. Si vas a comprar una cesta completa con tirador frontal, comprueba además la altura total y la posición exacta de las guías laterales donde encaja la cubeta dentro de la máquina."
+      ],
+      "bullets": [
+        "Modelos 3.5 L – 4 L redondos: suelen usar rejillas de Ø 19.5 a 20.5 cm.",
+        "Modelos 4.7 L – 5.5 L cuadrados (Cosori, Cecotec): suelen pedir 21 x 21 cm a 21.8 x 21.8 cm.",
+        "Modelos 6 L – 6.5 L XL: suben a 22.5 x 22.5 cm o 23.5 x 23.5 cm.",
+        "Doble cesta 7.6 L – 9.5 L (Ninja Dual): formatos rectangulares de 19.5 x 14 cm o 21.5 x 16 cm."
+      ],
+      "callout": {
+        "label": "Consejo de Capacidad",
+        "text": "Si tu rejilla mide 21.2 cm con los tacos puestos, una de 21.5 cm con gomas comprimibles suele encajar bien, pero nunca compres una pieza más de 5 mm mayor que el ancho rígido de tu cubeta."
+      }
+    },
+    {
+      "heading": "Cuándo cambiar solo los tacos de silicona y cuándo sustituir la rejilla o cubeta",
+      "level": 2,
+      "paragraphs": [
+        "No siempre hace falta gastar 35 euros en una cesta nueva. Si el recubrimiento antiadherente está intacto pero la rejilla baila, chirría o araña las paredes al sacarla, el problema son únicamente los topes de silicona desgastados o extraviados. Reponer esos cuatro tacos cuesta menos de diez euros y devuelve la estabilidad original.",
+        "En cambio, debes sustituir la rejilla crisper o la cubeta completa si notas burbujas en el teflón, zonas descascarilladas donde asoma el metal gris o puntos de óxido alrededor de las perforaciones. Cocinar sobre un antiadherente levantado hace que los alimentos se peguen, dificulta la limpieza y deteriora la higiene de la preparación."
+      ],
+      "bullets": [
+        "Tacos nuevos: cuando la rejilla raspa la pared o se inclina al sacar las patatas.",
+        "Rejilla nueva: cuando el recubrimiento de la placa perforada está rayado pero la cubeta exterior está sana.",
+        "Cubeta completa nueva: cuando el fondo donde cae la grasa tiene el esmalte saltado o el asa frontal tiene holgura."
+      ]
+    },
+    {
+      "heading": "Original vs. repuesto compatible en Amazon: diferencias reales",
+      "level": 2,
+      "paragraphs": [
+        "Los repuestos oficiales de marcas como Cosori, Ninja o Philips garantizan un encaje milimétrico y exactamente el mismo tono de recubrimiento que venía de fábrica, aunque sufren roturas de stock frecuentes en España y Latinoamérica. Los repuestos compatibles bien valorados en Amazon suelen igualar el grosor del acero e incluso mejorar el sistema de ventilación con asas centrales más cómodas.",
+        "La clave para elegir un buen compatible está en revisar tres detalles en la ficha técnica: certificación libre de PFOA y BPA, temperatura máxima declarada de al menos 230 °C y presencia de cuatro topes de silicona incluidos. Evita las piezas sin marca que no especifican medidas en centímetros o milímetros."
+      ]
+    },
+    {
+      "heading": "Cuidados para que el nuevo repuesto dure el doble",
+      "level": 2,
+      "paragraphs": [
+        "Incluso el mejor recubrimiento cerámico o PTFE se degrada rápido si sufre choques térmicos o abrasión. Nunca sumerjas la rejilla ni la cubeta recién salidas a 200 °C bajo el chorro de agua fría del grifo; deja que bajen de temperatura durante 10 o 15 minutos sobre la encimera para evitar microfisuras en el antiadherente.",
+        "Sustituye los sprays de aceite comerciales con propulsores químicos por un pulverizador recargable de aceite puro, ya que los aditivos de los aerosoles industriales crean una película pegajosa imposible de quitar sin frotar fuerte. Para el lavado diario, agua tibia, jabón neutro y esponja suave bastan."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una rejilla de Cosori 5.5 L para una Cecotec Cecofry 5.5 L?",
+      "answer": "En la mayoría de modelos cuadrados de 5.5 litros de Cecotec, como la Cecofry Full Inox 5500, la medida interior ronda los 21.5 x 21.5 cm, por lo que una rejilla de Cosori de 5.5 L suele encajar correctamente. Aun así, mide el interior de tu cubeta antes de pedirla porque algunas series compactas varían unos milímetros en la curvatura de las esquinas."
+    },
+    {
+      "question": "¿Se puede usar la freidora de aire sin la rejilla crisper puesta?",
+      "answer": "No es recomendable para la mayoría de recetas. La rejilla eleva los alimentos entre 1.5 y 2 cm sobre el fondo de la cubeta para que el aire caliente circule por debajo y la grasa sobrante escurra. Si cocinas directamente sobre el fondo liso, las patatas o carnes quedarán más húmedas por abajo y se cocerán en su propio jugo."
+    },
+    {
+      "question": "¿Los tacos de silicona de repuesto resisten el lavado en lavavajillas?",
+      "answer": "Sí, la silicona platino alimentaria soporta perfectamente el calor del lavavajillas y temperaturas de cocción de hasta 250 °C. Sin embargo, es conveniente retirarlos cada pocas semanas para limpiar la grasa que pueda acumularse entre la goma y la pestaña metálica de la rejilla."
+    },
+    {
+      "question": "¿Dónde comprobar el código exacto de mi modelo antes de comprar?",
+      "answer": "Encontrarás el código exacto de tu freidora en la etiqueta adhesiva pegada en la base inferior del aparato o en la parte trasera junto al cable de corriente (por ejemplo, CP158-AF, CAF-L501, AF400EU o HD9270). Con ese código puedes confirmar tanto la capacidad real como la compatibilidad del repuesto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-freidoras-de-aire-faciles-de-limpiar",
+    "mejores-productos-limpieza-desengrasantes-airfryer",
+    "como-limpiar-resistencia-superior-freidora-de-aire",
+    "como-quitar-grasa-requemada-pegajosa-cesta-airfryer",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

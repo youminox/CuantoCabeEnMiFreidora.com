@@ -1,0 +1,226 @@
+{
+  "id": 36,
+  "slug": "tabla-tiempos-temperaturas-freidora-de-aire-completa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiempos-temperaturas-recetas",
+  "title": "Tabla Completa de Tiempos y Temperaturas para Freidora de Aire",
+  "metaDescription": "Tabla Completa de Tiempos y Temperaturas para Freidora de Aire. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia.",
+  "primaryKeyword": "tabla tiempos temperaturas freidora de aire",
+  "secondaryKeywords": [
+    "tabla tiempos temperaturas freidora de aire",
+    "tabla tiempos temperaturas freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Imán Guía Tiempos Airfryer en Español"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"tabla tiempos temperaturas freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Imán Guía Tiempos Airfryer en Español"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "Referencia para cestas de 5 a 6,5 L",
+    "basketDimensionsCm": "Cargas de 350 a 700 g en una capa",
+    "portionsOrFit": "2 a 4 raciones por tanda sin amontonar",
+    "powerAndTemp": "1700 W | Rango habitual 160 °C – 205 °C",
+    "keyAlert": "Los tiempos asumen cesta llena al 50-65 % máximo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1533,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de alimentos en freidora de aire se cocinan entre 180 °C y 200 °C en 8 a 22 minutos: verduras en 10-14 min a 190 °C, pescados en 8-12 min a 185 °C, pechuga de pollo en 14-16 min a 190 °C y patatas naturales en 20-24 min a 195 °C agitando a mitad de ciclo. Si llenas la cesta por encima del 70 %, suma entre 3 y 5 minutos.",
+  "verdictBullets": [
+    "Regla general: 180 °C para carnes jugosas y rebozados delicados; 195-200 °C para patatas, alitas y congelados.",
+    "Agitar o voltear exactamente a mitad de tiempo garantiza un dorado uniforme en ambas caras.",
+    "En freidoras pequeñas (3,5 L) resta 1-2 minutos; en cestas XXL o doble cesta llena añade 2-3 minutos.",
+    "Usa termómetro o pincha la pieza más gruesa antes de servir carnes y aves."
+  ],
+  "comparisonTable": {
+    "caption": "Tabla maestra de tiempos y temperaturas en freidora de aire (cesta 5-6 L, sin apilar)",
+    "headers": [
+      "Alimento (carga recomendada)",
+      "Temperatura",
+      "Tiempo total",
+      "Acción a mitad de ciclo"
+    ],
+    "rows": [
+      [
+        "Patatas naturales en bastón (500 g)",
+        "195 °C",
+        "20 – 24 min",
+        "Agitar 2 veces (min 8 y 16)"
+      ],
+      [
+        "Patatas congeladas prefritas (500 g)",
+        "200 °C",
+        "14 – 17 min",
+        "Agitar bien a los 8 min"
+      ],
+      [
+        "Pechuga de pollo entera o en filetes gruesos (400 g)",
+        "190 °C",
+        "13 – 16 min",
+        "Voltear a los 7 min"
+      ],
+      [
+        "Alitas de pollo partidas (600 g)",
+        "200 °C",
+        "20 – 22 min",
+        "Agitar o girar a los 11 min"
+      ],
+      [
+        "Lomos de salmón (2 x 175 g)",
+        "185 °C",
+        "9 – 11 min",
+        "No hace falta voltear"
+      ],
+      [
+        "Filetes de merluza o bacalao (350 g)",
+        "180 °C",
+        "10 – 12 min",
+        "Pulverizar aceite, no voltear"
+      ],
+      [
+        "Brócoli o coliflor en ramilletes (350 g)",
+        "190 °C",
+        "10 – 12 min",
+        "Agitar a los 6 min"
+      ],
+      [
+        "Croquetas o empanadillas congeladas (10-12 uds)",
+        "195 °C",
+        "10 – 13 min",
+        "Girar suavemente a los 6 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Imán Guía Tiempos Airfryer en Español",
+      "badge": "Referencia rápida",
+      "bestFor": "Quienes consultan tiempos a diario sin querer ensuciar el móvil con las manos de cocina",
+      "capacityOrFormat": "Set de 2 láminas imantadas (17 x 26 cm y 12 x 16 cm) con 100+ alimentos",
+      "powerOrTemp": "Conversión en °C y °F y tiempos para freidoras estándar de 1500-1800 W",
+      "coatingOrMaterial": "Vinilo plastificado impermeable resistente a salpicaduras de aceite",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "Escrito íntegramente en español con categorías por color",
+        "Incluye carnes, pescados, verduras, congelados y repostería",
+        "Imán completo en la parte trasera para nevera o campana",
+        "Superficie lavable con paño húmedo"
+      ],
+      "pros": [
+        "Evita desbloquear el teléfono con las manos manchadas de harina o aceite",
+        "Clasificación visual rápida en segundos",
+        "No ocupa espacio en encimera ni cajones"
+      ],
+      "cons": [
+        "Los tiempos son orientativos y dependen del grosor real de la pieza",
+        "En neveras de acero inoxidable no magnético requiere cinta de doble cara"
+      ],
+      "analysis": "Tener una guía magnética pegada en la nevera o en el lateral de la campana extractora agiliza muchísimo las cenas diarias. Este imán en español agrupa más de cien alimentos habituales divididos por familias —carnes, aves, pescados, verduras y congelados— con grados centígrados reales y tiempos ajustados a cestas de 5 a 6 litros. Aunque conviene ajustar un par de minutos arriba o abajo según el grosor del corte o la potencia de tu freidora, elimina el ensayo y error constante de las primeras semanas.",
+      "queryES": "Imán Guía Tiempos Airfryer en Español",
+      "queryUS": "Air Fryer Magnetic Cheat Sheet Spanish"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo leer los tiempos según la capacidad real de tu cesta",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier tabla de tiempos funciona como punto de partida fiable siempre que respetes una condición básica: la comida no debe quedar apilada formando un bloque compacto. Los valores estándar están calculados para una freidora de 5 a 6 litros (entre 1500 W y 1750 W) con la rejilla cubierta en una sola capa o, en el caso de patatas y verduras, hasta la mitad de la altura útil.",
+        "Si utilizas un modelo compacto de 3,5 litros, el volumen de aire caliente es menor y la resistencia está más cerca del alimento; por eso suele dorar 1 o 2 minutos antes. En cambio, en hornos airfryer de 12 litros o cestas dobles funcionando al máximo, la cocción puede requerir 2 o 3 minutos extra."
+      ],
+      "bullets": [
+        "3,5 – 4 L (1300-1500 W): resta 1-2 minutos o baja 5 °C en piezas delicadas.",
+        "5 – 6,5 L (1600-1800 W): usa exactamente los tiempos de la tabla.",
+        "8 – 10 L doble cesta (2400 W+): añade 2 minutos si cocinas en ambos cajones a la vez."
+      ],
+      "callout": {
+        "label": "Factor grosor",
+        "text": "Pesa más el grosor del alimento que el peso total: dos pechugas finas de 150 g tardan 10 minutos, mientras que una sola pechuga gruesa de 300 g necesita 17 minutos para quedar hecha por dentro."
+      }
+    },
+    {
+      "heading": "Rangos de temperatura según el tipo de alimento",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta memorizar cien números distintos si entiendes los cuatro tramos térmicos de la freidora de aire. Entre 160 °C y 170 °C trabajan la repostería, los bizcochos, el pan y las piezas gruesas con hueso que necesitan cocinarse por dentro sin quemar la corteza exterior.",
+        "El tramo de 180 °C a 185 °C es el terreno ideal para pescados, huevos, verduras tiernas y filetes jugosos. A 190 °C – 195 °C se logran los mejores resultados en pollo, verduras crujientes y patatas naturales. Por último, 200 °C o más se reserva para alimentos congelados, alitas y empanados que requieren golpe de calor inmediato."
+      ],
+      "bullets": [
+        "160 °C – 170 °C: bizcochos, tartas de queso, pan y recalentar pizza sin resecar.",
+        "180 °C – 185 °C: salmón, merluza, lubina, hamburguesas y verduras blandas.",
+        "190 °C – 195 °C: pechuga de pollo, muslos, brócoli, coliflor y patatas caseras.",
+        "200 °C – 210 °C: patatas congeladas, croquetas, alitas crujientes y snacks."
+      ],
+      "callout": {
+        "label": "Recalentar sin resecar",
+        "text": "Para recalentar sobras de pollo asado, pasta o pizza, usa 160 °C durante 3 a 5 minutos; a 200 °C solo conseguirás secar la comida."
+      }
+    },
+    {
+      "heading": "Por qué las patatas y los congelados cambian tanto de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Las patatas naturales contienen un 80 % de agua y almidón superficial. Si las metes directamente tras cortarlas sin secarlas, el calor inicial se gasta evaporando esa humedad y el resultado queda cocido por dentro y blando por fuera. Remoja los bastones 15 minutos en agua fría, sécalos a conciencia con un paño limpio y pulveriza una cucharadita de aceite antes de cocinarlos a 195 °C.",
+        "Con los alimentos congelados ocurre justo lo contrario: vienen prefritos o precocidos de fábrica con una fina capa de aceite ya adherida. No los descongeles antes ni añadas aceite extra; mételos directos del congelador a 200 °C y agita la cesta a mitad del programa."
+      ],
+      "bullets": [
+        "Seca siempre las patatas caseras con papel o paño antes de pulverizar aceite.",
+        "En croquetas congeladas, evita superar los 195 °C para que no reviente el relleno.",
+        "Las verduras congeladas (judías, brócoli) quedan mejor a 195 °C durante 11-13 min."
+      ],
+      "callout": {
+        "label": "No satures la cesta",
+        "text": "Más de 650 g de patatas en una cesta de 5,5 L impide que el vapor escape rápido; es preferible hacer dos tandas de 16 minutos que una sola tanda apilada de 32 minutos."
+      }
+    },
+    {
+      "heading": "Cuándo comprobar el punto y cómo ajustar sin pasarse",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja enorme de la freidora de aire frente al horno tradicional es que puedes abrir el cajón en cualquier instante para comprobar visualmente el dorado. Hacerlo a los dos tercios del tiempo programado —por ejemplo, en el minuto 10 de una receta de 15 minutos— te permite detectar si la resistencia de tu modelo calienta más rápido de lo normal.",
+        "Si ves que la superficie ya está tostada pero el interior sigue frío, baja la temperatura 15 °C y añade 3 minutos. Si por el contrario falta color al terminar el temporizador, da un golpe final de 2 minutos a 200 °C."
+      ],
+      "bullets": [
+        "Revisa siempre la comida 2-3 minutos antes de que acabe el tiempo teórico la primera vez.",
+        "En carnes de más de 2,5 cm de grosor, un termómetro de lectura instantánea evita cortes secos (74 °C en pollo, 63 °C en cerdo).",
+        "Anota los tiempos exactos de tus platos favoritos en una nota o en tu guía de nevera."
+      ],
+      "callout": {
+        "label": "Calor residual",
+        "text": "El salmón y los filetes finos siguen cocinándose 1 minuto más dentro de la cesta caliente incluso cuando la máquina ya ha pitado; sácalos enseguida."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los tiempos de la tabla incluyen precalentado previo?",
+      "answer": "La tabla está calculada partiendo de la freidora a temperatura ambiente, salvo que vayas a cocinar carnes a la plancha o repostería. Si precalientas la cesta 3 minutos antes de meter la comida, resta entre 1 y 2 minutos al tiempo total indicado para evitar que se tueste en exceso."
+    },
+    {
+      "question": "¿Qué temperatura es mejor para evitar que el pollo quede seco?",
+      "answer": "Para pechugas de pollo enteras o en dados, 190 °C durante 12 a 15 minutos (según grosor) da el mejor equilibrio entre exterior dorado e interior jugoso. Bajar a 160 °C alarga demasiado la cocción y acaba deshidratando la carne."
+    },
+    {
+      "question": "¿Puedo cocinar a 200 °C todos los alimentos para acabar antes?",
+      "answer": "No es recomendable. A 200 °C los rebozados finos, el salmón o los bizcochos se queman por fuera antes de que el calor llegue al centro. Reserva los 200 °C para patatas, alitas, verduras firmes y congelados."
+    }
+  ],
+  "relatedSlugs": [
+    "como-convertir-recetas-de-horno-a-freidora-de-aire",
+    "hay-que-precalentar-la-freidora-de-aire-cuando-si-y-no",
+    "como-cocinar-alimentos-congelados-en-freidora-de-aire",
+    "por-que-queda-seca-la-comida-en-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

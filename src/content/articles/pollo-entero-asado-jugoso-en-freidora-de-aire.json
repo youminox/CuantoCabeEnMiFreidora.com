@@ -1,0 +1,194 @@
+{
+  "id": 94,
+  "slug": "pollo-entero-asado-jugoso-en-freidora-de-aire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiempos-temperaturas-recetas",
+  "title": "Pollo Entero Asado en Freidora de Aire: Tiempos por Peso y Giro",
+  "metaDescription": "Pollo Entero Asado en Freidora de Aire: Tiempos por Peso y Giro. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia.",
+  "primaryKeyword": "pollo entero asado freidora de aire tiempo",
+  "secondaryKeywords": [
+    "pollo entero asado freidora de aire tiempo",
+    "pollo entero asado freidora de aire tiempo paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Termómetro ThermoPro TP19H"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"pollo entero asado freidora de aire tiempo\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Termómetro ThermoPro TP19H",
+    "Cosori TurboBlaze 6L"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "Mínimo 5.5 L (ideal 6 L a 10 L)",
+    "basketDimensionsCm": "22 x 22 x 11 cm útiles mínimos",
+    "portionsOrFit": "Pollo de 1.2 a 1.8 kg según altura de la cubeta",
+    "powerAndTemp": "180 °C · 45 a 65 min + giro a mitad de cocción",
+    "keyAlert": "Deja al menos 2.5 cm entre la pechuga y la resistencia superior para evitar quemaduras."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1449,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para asar un pollo entero jugoso en freidora de aire, calcula unos 35 minutos por kilo a 180 °C: un pollo de 1.5 kg tarda entre 50 y 55 minutos totales. Empieza con la pechuga hacia abajo durante los primeros 30 minutos para protegerla y dale la vuelta los últimos 20-25 minutos para que la piel quede dorada y crujiente, verificando 74 °C internos.",
+  "verdictBullets": [
+    "Regla de giro inverso: cocina primero con la pechuga hacia abajo (60 % del tiempo) para que los jugos bajen hacia ella y no se reseque.",
+    "Cálculo por peso exacto: 1.2 kg (45 min), 1.5 kg (52-55 min), 1.8 kg (60-65 min) siempre a 180 °C.",
+    "Seguridad de altura: comprueba que el lomo del pollo quede al menos a 2.5 cm de la resistencia superior antes de encender.",
+    "Reposo obligatorio: deja el pollo 10 minutos sobre una tabla tras sacarlo para que los jugos se redistribuyan antes de trinchar."
+  ],
+  "comparisonTable": {
+    "caption": "Tabla de tiempos, giros y capacidad mínima para asar pollo entero en freidora de aire",
+    "headers": [
+      "Peso del pollo",
+      "Capacidad mínima cesta",
+      "Fase 1 (pechuga abajo)",
+      "Fase 2 (pechuga arriba)"
+    ],
+    "rows": [
+      [
+        "1.1 kg - 1.2 kg (picantón grande)",
+        "4.7 L - 5.5 L (21 x 21 cm)",
+        "180 °C · 25-28 min",
+        "180 °C · 18-20 min"
+      ],
+      [
+        "1.4 kg - 1.5 kg (estándar)",
+        "5.5 L - 6.5 L (22 x 22 cm)",
+        "180 °C · 30-32 min",
+        "180 °C · 20-23 min"
+      ],
+      [
+        "1.7 kg - 1.8 kg (familiar)",
+        "6.5 L - 10 L (24 x 22 cm)",
+        "180 °C · 35-38 min",
+        "180 °C · 22-25 min"
+      ],
+      [
+        "2.0 kg - 2.2 kg (XL)",
+        "10 L+ o cubeta XXL 6.5 L+",
+        "175 °C · 40 min",
+        "180 °C · 25-28 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Termómetro ThermoPro TP19H",
+      "badge": "Control Térmico Preciso",
+      "bestFor": "Comprobar el punto exacto de cocción (74 °C) sin pinchar y secar el pollo a ojo",
+      "capacityOrFormat": "Sonda plegable de acero inoxidable ultrarrápida (2-3 segundos)",
+      "powerOrTemp": "Rango -50 °C a 300 °C · Precisión ±0.5 °C",
+      "coatingOrMaterial": "Cuerpo impermeable IP65 con imán trasero y pantalla retroiluminada",
+      "priceRange": "18 € - 25 € / $16 - $22",
+      "keySpecs": [
+        "Lectura digital en 2-3 segundos con pantalla autorrotativa",
+        "Sonda fina de punta reducida que no deja agujeros grandes",
+        "Bloqueo de lectura para ver la temperatura fuera de la cesta",
+        "Imán integrado para guardarlo en la campana o nevera"
+      ],
+      "pros": [
+        "Evita servir pollo crudo junto al hueso o pechuga seca por exceso de minutos",
+        "Pantalla legible incluso con poca luz sobre la encimera",
+        "Resistente a salpicaduras al lavarlo bajo el grifo"
+      ],
+      "cons": [
+        "Requiere abrir la cesta para medir; no es una sonda fija con cable",
+        "Usa pila AAA incluida que conviene revisar cada año"
+      ],
+      "analysis": "En un pollo entero, fiarse solo del color de la piel es el error más frecuente: la piel puede estar dorada a los 40 minutos mientras la articulación del muslo sigue rosada. El ThermoPro TP19H mide en menos de tres segundos el centro de la pechuga (objetivo 74 °C) y la parte interna del muslo sin tocar el hueso (77-80 °C). Con ese dato exacto retiras el pollo en su punto óptimo de jugosidad.",
+      "queryES": "ThermoPro TP19H termometro cocina",
+      "queryUS": "ThermoPro TP19H Digital Meat Thermometer"
+    },
+    {
+      "name": "Cosori TurboBlaze 6L",
+      "badge": "Freidora Recomendada 6 L",
+      "bestFor": "Asar pollos de hasta 1.6 kg con ventilador DC de velocidad variable y bajo ruido",
+      "capacityOrFormat": "6 litros cuadrados (~23 x 23 x 11.5 cm útiles)",
+      "powerOrTemp": "1725 W · Rango 30 °C a 230 °C",
+      "coatingOrMaterial": "Cesta antiadherente libre de PFOA apta para lavavajillas",
+      "priceRange": "139 € - 169 € / $119 - $139",
+      "keySpecs": [
+        "Motor DC con 5 velocidades de ventilador según el modo elegido",
+        "Modo Roast específico para asados profundos sin quemar la piel",
+        "Cesta cuadrada amplia de 23 x 23 cm para piezas enteras",
+        "Precalentamiento rápido y funcionamiento silencioso"
+      ],
+      "pros": [
+        "Su modo Roast reduce ligeramente la agresividad del aire para dorar de forma pareja",
+        "Tamaño exterior compacto para ofrecer 6 litros reales",
+        "Muy fácil de limpiar tras asar piezas con grasa natural"
+      ],
+      "cons": [
+        "Pollo de más de 1.7 kg queda demasiado cerca de la resistencia superior",
+        "Un único cajón: no permite asar guarnición separada al mismo tiempo"
+      ],
+      "analysis": "La Cosori TurboBlaze 6L encaja muy bien para asar pollos enteros de 1.3 a 1.6 kg gracias a su base cuadrada de 23 x 23 cm y a su motor DC de cinco velocidades. Al seleccionar el modo Roast a 180 °C, el flujo de aire penetra hacia el interior sin arrebatar ni carbonizar las puntas de las alas antes de que el centro alcance los 74 °C.",
+      "queryES": "Cosori TurboBlaze 6L freidora de aire",
+      "queryUS": "Cosori TurboBlaze 6 Qt Air Fryer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué tamaño de pollo cabe según los litros de tu freidora",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar el pollo en la carnicería, mide la altura útil entre la rejilla inferior y el borde superior de la cesta. El volumen en litros engaña si la cubeta es ancha pero muy plana. Si la pechuga roza o queda a menos de dos centímetros de la resistencia metálica, la piel se quemará en quince minutos y generará humo abundante.",
+        "Como regla general, en una freidora de 4.5 a 5 litros solo entra un picantón o pollo pequeño de 1 a 1.2 kg. En modelos de 5.5 a 6.5 litros (como Cosori 6L o Ninja Max) acomodas con holgura un pollo estándar de 1.4 a 1.6 kg. Para aves de 1.8 a 2.2 kg necesitas una cubeta XXL de 6.5 L ancha o una cesta divisible de 10 litros."
+      ],
+      "bullets": [
+        "Ata los muslos con hilo de cocina (brida) y dobla las puntas de las alas bajo el lomo para compactar el volumen.",
+        "Nunca forzar el cierre del cajón: si toca arriba, parte el pollo en mariposa (abierto por el espinazo).",
+        "Deja al menos 2 cm libres alrededor de los laterales para que el aire caliente rodee toda la pieza."
+      ]
+    },
+    {
+      "heading": "El truco de empezar con la pechuga hacia abajo",
+      "level": 2,
+      "paragraphs": [
+        "En el horno tradicional el calor sube desde abajo y rodea lentamente el ave, pero en una freidora de aire el foco térmico incide de lleno desde la parte superior. Si colocas el pollo boca arriba desde el minuto uno, la pechuga recibe toda la radiación directa durante casi una hora y termina fibrosa.",
+        "Invierte el orden: unta el pollo con una cucharada de aceite de oliva, sal, pimienta, ajo en polvo y pimentón, y mételo con la pechuga mirando hacia la rejilla inferior durante los primeros 30 minutos a 180 °C. Los jugos del dorso y la grasa de la espalda descienden por gravedad hacia la pechuga. A mitad de tiempo, dale la vuelta con dos espátulas o pinzas fuertes y hornea otros 20-25 minutos para crujir la piel superior."
+      ],
+      "callout": {
+        "label": "Evita el Humo Blanco",
+        "text": "Si el pollo suelta mucha grasa al fondo de la cubeta y notas humo ligero en la segunda fase, añade dos cucharadas de agua en la base bajo la rejilla (sin mojar el pollo) para enfriar el aceite goteado."
+      }
+    },
+    {
+      "heading": "Cómo comprobar el punto exacto y aprovechar los jugos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el temporizador marque los últimos cinco minutos, abre la cesta e inserta un termómetro digital en la zona más gruesa de la pechuga y en la unión del contramuslo sin tocar el hueso. El pollo es seguro y jugoso cuando la pechuga marca 74 °C y el muslo ronda los 78-80 °C. Si aún le falta temperatura pero la piel ya está muy tostada, cubre el lomo con un trozo pequeño de papel de aluminio bien sujeto bajo las patas durante 5 minutos.",
+        "Al terminar, traslada el pollo a una tabla de cortar y espera 10 minutos antes de trincharlo. Ese reposo permite que las fibras musculares se relajen y retengan el jugo dentro de la carne en lugar de derramarlo sobre la tabla al primer corte. Además, puedes colar el jugo dorado del fondo de la cubeta para servirlo por encima."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hay que precalentar la freidora para asar un pollo entero?",
+      "answer": "Es recomendable precalentar 3 minutos a 180 °C para sellar ligeramente la piel desde el primer instante, aunque al tratarse de una cocción larga de 50-60 minutos, la diferencia final es pequeña si empiezas en frío. Lo que sí es clave es no superar los 180 °C para no quemar el exterior."
+    },
+    {
+      "question": "¿Puedo poner patatas debajo del pollo mientras se asa?",
+      "answer": "Puedes colocar gajos de patata alrededor o debajo en los últimos 25 minutos, cuando ya has dado la vuelta al pollo. Si las pones desde el inicio, quedarán demasiado blandas por el exceso de grasa y vapor que suelta el ave durante la primera media hora."
+    },
+    {
+      "question": "¿Qué hago si mi pollo de 1.8 kg no cabe por altura en mi freidora de 5.5 L?",
+      "answer": "Ábrelo en corte mariposa (retirando la columna vertebral con tijeras de cocina y presionando el esternón para aplanarlo). Así reduces la altura a la mitad, cabe sin tocar la resistencia superior y se asa en unos 38-42 minutos totales a 185 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-tiempos-temperaturas-freidora-de-aire-completa",
+    "como-convertir-recetas-de-horno-a-freidora-de-aire",
+    "hay-que-precalentar-la-freidora-de-aire-cuando-si-y-no",
+    "como-cocinar-alimentos-congelados-en-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

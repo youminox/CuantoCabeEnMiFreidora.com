@@ -1,0 +1,171 @@
+{
+  "id": 107,
+  "slug": "solomillo-de-cerdo-en-freidora-de-aire-tiempo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiempos-temperaturas-recetas",
+  "title": "Solomillo de Cerdo Entero o en Medallones en Freidora de Aire",
+  "metaDescription": "Solomillo de Cerdo Entero o en Medallones en Freidora de Aire. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia y.",
+  "primaryKeyword": "solomillo de cerdo freidora de aire",
+  "secondaryKeywords": [
+    "solomillo de cerdo freidora de aire",
+    "solomillo de cerdo freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "ThermoPro TempSpike Bluetooth"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"solomillo de cerdo freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "ThermoPro TempSpike Bluetooth"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "4.5L – 8L recomendados",
+    "basketDimensionsCm": "Mín. 21 x 21 cm (o diagonal 27 cm)",
+    "portionsOrFit": "1 solomillo entero (~500 g) o 8-10 medallones",
+    "powerAndTemp": "190 °C entero · 200 °C medallones",
+    "keyAlert": "Retirar a 62-63 °C internos; reposar 5 min en aluminio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1213,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un solomillo de cerdo entero de unos 500 g necesita entre 18 y 22 minutos a 190 °C en freidora de aire (volteándolo a los 10 minutos), mientras que cortado en medallones de 2.5 cm tarda solo 9 a 11 minutos a 200 °C. Para que quede tierno y rosado en el centro sin secarse, retíralo cuando alcance 62-63 °C internos y déjalo reposar 5 minutos antes de cortar.",
+  "verdictBullets": [
+    "Un solomillo entero mide unos 26-30 cm: colócalo en diagonal en cestas de 21 x 21 cm o dóblale la punta fina hacia dentro.",
+    "Si atas o doblas la cola estrecha con hilo de cocina, toda la pieza tendrá grosor uniforme y no se secará el extremo.",
+    "En medallones de 2.5 cm caben 8 a 10 piezas sin apilar en cestas de 5.5L y se doran por ambas caras en 10 min.",
+    "Un termómetro de sonda inalámbrico evita pasarse de 65 °C, el punto exacto donde el solomillo empieza a perder jugosidad."
+  ],
+  "comparisonTable": {
+    "caption": "Tiempos y capacidad para solomillo de cerdo en freidora de aire según formato",
+    "headers": [
+      "Formato de corte",
+      "Peso y capacidad por tanda",
+      "Temperatura y tiempo",
+      "Punto interno ideal"
+    ],
+    "rows": [
+      [
+        "Solomillo entero (450-550 g)",
+        "1 pieza en diagonal (cesta ≥ 5.5L)",
+        "190 °C · 18-22 min (girar al min 10)",
+        "62 °C – 63 °C (reposo 5 min)"
+      ],
+      [
+        "Solomillo entero XL (650-750 g)",
+        "1 pieza grande o partida en 2 mitades",
+        "185 °C · 23-26 min (girar al min 12)",
+        "63 °C (reposo 5 min)"
+      ],
+      [
+        "Medallones gruesos (2.5 - 3 cm)",
+        "8 - 10 piezas en una sola capa (5.5L)",
+        "200 °C · 9-11 min (girar al min 5)",
+        "62 °C – 64 °C"
+      ],
+      [
+        "Solomillo en hojaldre (Wellington)",
+        "1 rollo de 22 cm máximo",
+        "180 °C · 24-28 min (sellado previo)",
+        "60 °C – 62 °C antes del reposo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TempSpike Bluetooth",
+      "badge": "Precisión sin abrir la cesta",
+      "bestFor": "Controlar la temperatura exacta del centro del solomillo sin perder calor abriendo el cajón",
+      "capacityOrFormat": "Sonda inalámbrica de acero 10.5 cm · alcance Bluetooth 150 m",
+      "powerOrTemp": "Mide hasta 100 °C internos y 300 °C ambientales",
+      "coatingOrMaterial": "Acero inoxidable grado alimentario con punta cerámica",
+      "priceRange": "59 € – 79 € / $59 – $79",
+      "keySpecs": [
+        "100% sin cables: la cesta cierra por completo sin pellizcar ningún cordón",
+        "Doble sensor simultáneo (centro de la carne + temperatura real dentro de la cubeta)",
+        "Alertas en el móvil al llegar a 62 °C para retirar justo a tiempo",
+        "Impermeable IP67 para lavar bajo el grifo"
+      ],
+      "pros": [
+        "Elimina por completo el miedo a que el solomillo quede crudo o seco",
+        "Sin cables que estorben al sacar o agitar el cajón de la freidora",
+        "Sirve igual para pollo entero, rosbif, salmón u horno convencional"
+      ],
+      "cons": [
+        "Precio elevado si solo cocinas filetes muy finos",
+        "La sonda tiene cierto grosor (~5 mm), mejor para piezas enteras o medallones de >2.5 cm"
+      ],
+      "analysis": "El solomillo de cerdo es el corte más noble y tierno del cerdo, pero también uno de los más sensibles a 2 minutos de exceso. Como cada freidora calienta de forma distinta y el peso del solomillo varía entre 400 g y 700 g, cocinar a ciegas por reloj suele fallar. La sonda inalámbrica ThermoPro TempSpike Bluetooth entra completamente dentro de la cubeta cerrada sin cables que dañen la junta del cajón. Basta con programarla a 62 °C en el teléfono: en cuanto pita, sacas el solomillo, lo envuelves 5 minutos en papel aluminio y obtienes un centro rosado, jugoso y seguro.",
+      "queryES": "ThermoPro TempSpike termometro inalambrico",
+      "queryUS": "ThermoPro TempSpike Wireless Meat Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Entero o en medallones: cuál queda mejor según tu cesta",
+      "level": 2,
+      "paragraphs": [
+        "Cocinar el solomillo de cerdo entero ofrece una presentación de asado festivo con exterior caramelizado y centro muy tierno, pero exige espacio: una pieza estándar mide entre 26 y 30 cm de largo. En una cesta cuadrada de 21 x 21 cm (5.5L) cabe en diagonal (que da unos 29 cm), o bien doblando los últimos 5 cm de la cola hacia abajo.",
+        "Si tu freidora es compacta (3.5L a 4.5L) o tiene cajón estrecho, cortar el solomillo en medallones de 2.5 a 3 cm es la estrategia más inteligente. Permite repartir las piezas dejando 1 cm entre ellas, multiplica la superficie tostada por las especias y reduce el tiempo total a solo 10 minutos."
+      ],
+      "bullets": [
+        "Para entero: retira el cordón plateado (telilla brillante) con un cuchillo fino antes de adobar.",
+        "Para medallones: corta en rodajas gruesas de al menos 2.5 cm para que no se sequen por dentro.",
+        "En freidoras doble cesta de 9.5L cabe un solomillo entero en cada cajón sin doblarlo."
+      ],
+      "callout": {
+        "label": "Consejo de Capacidad",
+        "text": "Si la punta fina del solomillo es mucho más delgada que el centro, dóblala hacia dentro y sujétala con un palillo de madera o hilo de cocina. Así toda la pieza tendrá el mismo grosor y se cocinará a la par."
+      }
+    },
+    {
+      "heading": "Receta base paso a paso: costra aromática sin resecar",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta la freidora 3 minutos a 195 °C mientras preparas la carne. Seca el solomillo con papel absorbente y úntalo con una cucharada de aceite de oliva virgen extra, una cucharadita de mostaza de Dijon (actúa como pegamento de especias y ablanda ligeramente), ajo en polvo, tomillo, pimienta negra y sal.",
+        "Introduce el solomillo entero a 190 °C durante 10 minutos; dale la vuelta con pinzas y cocina otros 8 a 12 minutos hasta que el termómetro marque 62-63 °C en la parte más gruesa. Si lo haces en medallones a 200 °C, cocina 5 minutos por una cara y 4-5 minutos por la otra."
+      ],
+      "bullets": [
+        "No pinches el solomillo con tenedor al voltear o perderá jugos valiosos en la bandeja.",
+        "Al sacarlo, envuélvelo holgadamente en papel aluminio durante 5 minutos antes de trinchar.",
+        "Aprovecha los jugos del fondo de la cubeta con una cucharada de vino blanco o caldo caliente para napar al servir."
+      ]
+    },
+    {
+      "heading": "Glaseados de miel, mostaza o salsa al Pedro Ximénez",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres darle un acabado brillante con miel, soja o reducción de Pedro Ximénez, aplica la misma regla que con las costillas: nunca pongas el glaseado dulce desde el minuto cero. A 190 °C, la miel o el azúcar se queman en menos de 6 minutos y dejan sabor amargo.",
+        "Pincela el solomillo solo cuando falten 3 o 4 minutos para terminar la cocción. En medallones, puedes bañar cada pieza justo al dar la vuelta en el minuto 5 para que caramelice sin carbonizarse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es seguro comer el solomillo de cerdo ligeramente rosado a 63 °C?",
+      "answer": "Sí. Los estándares actuales de seguridad alimentaria fijan los 63 °C (145 °F) seguidos de 3 a 5 minutos de reposo como punto seguro y óptimo para cortes enteros de cerdo, garantizando jugosidad sin riesgo."
+    },
+    {
+      "question": "¿Cuánto tiempo necesita si relleno el solomillo con queso y jamón?",
+      "answer": "Un solomillo abierto en libro, relleno y atado con cuerda aumenta su grosor y densidad térmica. Cocínalo a 180 °C durante 24 a 28 minutos, girándolo a mitad de tiempo y comprobando que el centro supere los 63 °C."
+    },
+    {
+      "question": "¿Se puede cocinar solomillo de cerdo con patatas a la vez en la misma cesta?",
+      "answer": "Solo en cestas muy amplias (desde 7L u 8L) o en modelos de doble cesta. En una cubeta única de 5.5L, el solomillo ocupa casi todo el centro; es mejor hacer primero las patatas o cocinarlas en paralelo en otra zona."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-tiempos-temperaturas-freidora-de-aire-completa",
+    "como-convertir-recetas-de-horno-a-freidora-de-aire",
+    "hay-que-precalentar-la-freidora-de-aire-cuando-si-y-no",
+    "como-cocinar-alimentos-congelados-en-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

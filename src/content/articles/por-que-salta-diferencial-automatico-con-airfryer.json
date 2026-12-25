@@ -1,0 +1,178 @@
+{
+  "id": 187,
+  "slug": "por-que-salta-diferencial-automatico-con-airfryer",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "limpieza-mantenimiento-fallos",
+  "title": "Por Qué Salta el Diferencial con la Freidora de Aire (Solución)",
+  "metaDescription": "Por Qué Salta el Diferencial con la Freidora de Aire (Solución). Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de referencia.",
+  "primaryKeyword": "salta el diferencial al enchufar freidora de aire",
+  "secondaryKeywords": [
+    "salta el diferencial al enchufar freidora de aire",
+    "salta el diferencial al enchufar freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Cosori Pro LE 4.7L"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"salta el diferencial al enchufar freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Cosori Pro LE 4.7L"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "Aplicable a modelos de 1400 W a 2800 W",
+    "basketDimensionsCm": "Resistencia tubular blindada superior",
+    "portionsOrFit": "Diagnóstico eléctrico seguro en 5 minutos",
+    "powerAndTemp": "Consumo típico 6,5 A - 12 A a 230 V (o 14 A a 120 V)",
+    "keyAlert": "Diferencial (fuga a tierra) ≠ Magnetotérmico (exceso de potencia)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1314,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si salta el diferencial al enchufar o encender la freidora de aire, existe una derivación de corriente a tierra provocada casi siempre por humedad acumulada en la resistencia tubular, grasa carbonizada en los conectores o un cable deteriorado. En cambio, si salta el interruptor magnetotérmico (automático) tras unos minutos, el motivo es exceso de potencia simultánea en ese circuito.",
+  "verdictBullets": [
+    "Distingue el interruptor del cuadro: el diferencial lleva botón de test (T) y salta por fugas o humedad; el automático salta por sobrecarga.",
+    "Humedad tras limpiar el techo: si lavaste la resistencia con un paño húmedo y la enchufaste pronto, la condensación dispara el diferencial.",
+    "Secado térmico controlado: en modelos con resistencia húmeda almacenada, dejar 24 horas en lugar seco suele resolver falsas derivaciones.",
+    "Sobrecarga en cocina: evita compartir toma de 16A con horno, lavavajillas o microondas si tu airfryer supera los 1800 W."
+  ],
+  "comparisonTable": {
+    "caption": "Cómo identificar si el fallo es del diferencial (fuga) o del automático (sobrecarga)",
+    "headers": [
+      "Interruptor que salta",
+      "Momento exacto del corte",
+      "Causa técnica habitual",
+      "Acción segura inmediata"
+    ],
+    "rows": [
+      [
+        "Diferencial (con botón Test)",
+        "Al instante de enchufar o pulsar Start",
+        "Humedad o grasa conductora en resistencia",
+        "Desenchufar y secar 24-48 h en lugar ventilado"
+      ],
+      [
+        "Diferencial (con botón Test)",
+        "A los 3-5 minutos de calentar",
+        "Aislante cerámico de la resistencia agrietado",
+        "No usar; tramitar garantía o cambio de resistencia"
+      ],
+      [
+        "Magnetotérmico / Breaker",
+        "Al usar airfryer + otro aparato",
+        "Superar los 3680 W (16A a 230V) del circuito",
+        "Cambiar de toma o apagar otro electrodoméstico"
+      ],
+      [
+        "Regleta con protector",
+        "Al arrancar la resistencia a 200 °C",
+        "Regleta de baja calidad o cable fino (<1,5 mm²)",
+        "Conectar directo a enchufe de pared con tierra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cosori Pro LE 4.7L",
+      "badge": "Consumo Moderado 1500W",
+      "bestFor": "Cocinas con instalación eléctrica antigua o potencia contratada ajustada (3,45 kW)",
+      "capacityOrFormat": "4,7 litros cuadrados (21,5 x 21,5 cm útiles y 10,5 cm de alto)",
+      "powerOrTemp": "1500 W (6,5 A a 230 V) | rango de 75 °C a 230 °C",
+      "coatingOrMaterial": "Cesta con antiadherente libre de PFOA y cristal templado superior",
+      "priceRange": "99 € - 129 € / $99 - $119 USD",
+      "keySpecs": [
+        "1500 W optimizados con tecnología Air Whisper de flujo rápido",
+        "Aislamiento eléctrico sellado en la cámara superior",
+        "Alcanza 230 °C con menor pico de amperaje que modelos de 2000-2800 W",
+        "Panel de cristal templado fácil de limpiar sin juntas abiertas"
+      ],
+      "pros": [
+        "Consume solo 6,5 amperios a 230 V, dejando margen para otros aparatos en la cocina",
+        "Silenciosa (55 dB) y con cierre de cajón muy firme",
+        "Capacidad ideal para 2 a 3 personas (hasta 500 g de patatas sin apilar)"
+      ],
+      "cons": [
+        "Para familias de 5 o más personas se queda justa frente a modelos de 6,4 L o más",
+        "No incluye función de deshidratar por debajo de 75 °C"
+      ],
+      "analysis": "Si en tu vivienda salta el interruptor automático cuando enciendes la freidora de aire junto a la cafetera o el microondas, pasar a un modelo de 1500 W bien aprovechados como la Cosori Pro LE 4.7L soluciona el problema de raíz sin renunciar a temperaturas altas. Mientras una freidora doble de 2600-2800 W consume cerca de 12 amperios por sí sola, la Pro LE se queda en unos 6,5 amperios a 230 V y aun así logra 230 °C reales gracias a su cámara compacta de 4,7 litros. Además, su sellado superior protege los terminales de la resistencia frente al vapor de cocción.",
+      "queryES": "Cosori Pro LE 4.7L freidora aire",
+      "queryUS": "Cosori Pro LE 5 Quart air fryer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencial vs magnetotérmico: por qué es vital distinguirlos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando se corta la luz en casa al usar la freidora de aire, mucha gente dice que «saltan los plomos», pero en el cuadro eléctrico hay dos protecciones muy distintas. El interruptor diferencial (normalmente de 30 mA y equipado con un botón de prueba marcado con una T) protege a las personas contra descargas: solo salta si detecta que parte de la corriente se escapa hacia la toma de tierra.",
+        "Por su parte, el magnetotérmico o PIA (Pequeño Interruptor Automático) protege los cables de la pared frente a sobrecargas o cortocircuitos. Si salta el diferencial, el problema está dentro de la freidora o en un enchufe húmedo; si salta el PIA, estás pidiendo más vatios de los que soporta ese circuito."
+      ],
+      "bullets": [
+        "Diferencial: corte instantáneo incluso con el resto de la cocina apagada",
+        "Magnetotérmico: corte tras 1 o 3 minutos cuando coinciden varios aparatos",
+        "Enchufe sin toma de tierra: oculta la fuga hasta que tocas una parte metálica (muy peligroso)"
+      ]
+    },
+    {
+      "heading": "Humedad en la resistencia: la causa número uno tras limpiar la airfryer",
+      "level": 2,
+      "paragraphs": [
+        "Las resistencias tubulares de las freidoras de aire llevan en su interior un filamento calefactor rodeado de óxido de magnesio compactado. Este material es un gran aislante eléctrico cuando está seco, pero absorbe humedad ambiental con mucha facilidad si se limpia la cámara con agua abundante o si la freidora pasa meses guardada en un trastero húmedo.",
+        "Al enchufarla, esa mínima humedad crea un camino conductor hacia la carcasa metálica de la resistencia y hace saltar el diferencial al instante. Lo mismo ocurre si pusiste la cesta todavía mojada justo tras sacarla del lavavajillas."
+      ],
+      "callout": {
+        "label": "Regla de Seguridad Eléctrica",
+        "text": "Nunca anules ni tapes el contacto de toma de tierra del enchufe con adaptadores para evitar que salte el diferencial. Si la freidora dispara el diferencial de 30 mA, te está avisando de una fuga real."
+      }
+    },
+    {
+      "heading": "Cómo descartar si es sobrecarga eléctrica en tu cocina",
+      "level": 2,
+      "paragraphs": [
+        "Una freidora de aire estándar de 1700 W a 2000 W consume entre 7,4 y 8,7 amperios en redes de 230 V, y hasta 15 amperios en redes de 120 V. En muchas viviendas antiguas, todos los enchufes de la encimera comparten un único circuito de 16 A (3680 W máximo en Europa) o 15-20 A en América.",
+        "Si en ese mismo momento tienes funcionando el horno, la placa de inducción o el hervidor de agua, la suma supera el límite del magnetotérmico y salta la luz. Haz la prueba desconectando los demás equipos de la cocina y conectando la freidora sola directamente en la pared, sin regletas."
+      ]
+    },
+    {
+      "heading": "Qué hacer paso a paso si tu freidora sigue disparando el diferencial",
+      "level": 2,
+      "paragraphs": [
+        "Primero, desenchufa la freidora y déjala 48 horas en un lugar seco y cálido con el cajón extraído para disipar cualquier resto de condensación interna. Segundo, pruébala en otra habitación distinta (por ejemplo, el salón) para descartar humedad en el enchufe de la cocina.",
+        "Si tras secarla vuelve a disparar el diferencial nada más empezar a calentar, la resistencia tubular tiene una fisura interna en su aislamiento o hay grasa carbonizada haciendo puente en los faston traseros. En ese caso, deja de usarla y tramita la garantía o llévala a un técnico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué salta el diferencial solo cuando la freidora de aire lleva 5 minutos encendida?",
+      "answer": "Cuando la resistencia tubular se dilata por el calor a 180-200 °C, una microfisura en su vaina metálica o en el aislante cerámico puede abrirse y provocar una derivación a tierra. Es un fallo físico de la resistencia que requiere sustitución."
+    },
+    {
+      "question": "¿Es normal que salte el diferencial después de lavar la freidora de aire?",
+      "answer": "Ocurre con frecuencia si ha entrado vapor o gotas de agua en la zona superior del ventilador y la resistencia. Deja la freidora desenchufada y con la cesta fuera durante 24 a 48 horas antes de volver a probarla."
+    },
+    {
+      "question": "¿Cuánta potencia necesita una casa para usar una freidora de aire sin que salte la luz?",
+      "answer": "Una freidora de una cesta (1500-1800 W) funciona sin problema con 3,45 kW o 4,6 kW contratados, siempre que no coincida en el mismo instante con horno, vitrocerámica y lavavajillas. Los modelos dobles de 2800 W requieren circuitos dedicados de 16A."
+    },
+    {
+      "question": "¿Puedo conectar la freidora de aire en un alargador o regleta?",
+      "answer": "No es aconsejable. Muchas regletas económicas tienen interruptores térmicos que saltan a 10 A o se recalientan con cargas continuas de 1700-2800 W. Enchúfala siempre directamente a una toma de pared con toma de tierra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-freidoras-de-aire-faciles-de-limpiar",
+    "mejores-productos-limpieza-desengrasantes-airfryer",
+    "cestas-rejillas-repuesto-cosori-ninja-cecotec",
+    "como-limpiar-resistencia-superior-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": 167,
+  "slug": "arepas-en-freidora-de-aire-tiempo-temperatura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiempos-temperaturas-recetas",
+  "title": "Arepas en Freidora de Aire: Crujientes por Fuera y Tiernas Dentro",
+  "metaDescription": "Arepas en Freidora de Aire: Crujientes por Fuera y Tiernas Dentro. Guía práctica paso a paso con tiempos exactos, capacidad sin apilar, tabla de.",
+  "primaryKeyword": "arepas en freidora de aire",
+  "secondaryKeywords": [
+    "arepas en freidora de aire",
+    "arepas en freidora de aire paso a paso",
+    "freidora de aire tiempos y capacidad",
+    "Evo Oil Sprayer Sin Gas"
+  ],
+  "searchIntentSummary": "Intención informativa en español orientada a \"arepas en freidora de aire\" con respuesta directa, tabla útil, medidas reales y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Evo Oil Sprayer Sin Gas"
+  ],
+  "airFryerSpecBadge": {
+    "capacityLiters": "4,5L a 6,5L recomendados",
+    "basketDimensionsCm": "21 x 21 cm a 24 x 24 cm",
+    "portionsOrFit": "3 a 6 arepas medianas (9-10 cm) por tanda",
+    "powerAndTemp": "190°C a 200°C (14 a 18 min)",
+    "keyAlert": "Hidrata bien la masa y rocía aceite fino para que no se agrieten"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1185,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer arepas en freidora de aire crujientes por fuera y suaves por dentro, forma discos de 1,5 cm de grosor con masa bien hidratada, pulveriza una fina capa de aceite por ambas caras y cocina a 195°C durante 15 a 17 minutos, dándoles la vuelta a los 8 minutos. Suenan huecas al golpearlas cuando están listas.",
+  "verdictBullets": [
+    "Proporción de masa ideal: 1 taza de harina de maíz precocida por 1,25 tazas de agua tibia (un poco más húmeda que para budare o sartén).",
+    "Temperatura y tiempo exactos: 195°C durante 15-17 minutos para arepas frescas de 1,5 cm; 180°C durante 10-12 min para arepas con queso.",
+    "Capacidad real sin apilar: 4 arepas de 10 cm en cesta de 5L (21 x 21 cm) y hasta 6 en cesta XXL de 6,5L.",
+    "Truco de corteza: pulveriza una bruma mínima de aceite antes de empezar para evitar bordes resecos o cuarteados."
+  ],
+  "comparisonTable": {
+    "caption": "Tiempos, temperaturas y capacidad para arepas en freidora de aire según estilo",
+    "headers": [
+      "Tipo de arepa",
+      "Temperatura y tiempo",
+      "Capacidad cesta 5,5L (22x22 cm)",
+      "Punto clave de cocción"
+    ],
+    "rows": [
+      [
+        "Arepa tradicional venezolana (10 cm x 1,5 cm)",
+        "195°C · 15-17 min",
+        "4 unidades sin tocarse",
+        "Precalentar 3 min; voltear al minuto 8"
+      ],
+      [
+        "Arepa colombiana delgada (11 cm x 0,8 cm)",
+        "195°C · 10-12 min",
+        "4 unidades",
+        "Vigilar desde el min 9 para que no quede dura como galleta"
+      ],
+      [
+        "Arepa rellena de queso (estilo choclo o tela)",
+        "180°C · 12-14 min",
+        "3 a 4 unidades",
+        "Temperatura media para fundir sin reventar la masa"
+      ],
+      [
+        "Arepa asada en sartén y terminada en air fryer",
+        "200°C · 7-8 min",
+        "4 unidades",
+        "Sellar 2 min por lado en plancha e inflar en cesta"
+      ],
+      [
+        "Arepas congeladas precocidas",
+        "190°C · 11-13 min",
+        "4 unidades",
+        "No descongelar; rociar aceite ligero al minuto 0"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Evo Oil Sprayer Sin Gas",
+      "badge": "Pulverizador de precisión",
+      "bestFor": "Conseguir una corteza dorada y uniforme en arepas de maíz sin empaparlas en aceite",
+      "capacityOrFormat": "Botella ergonómica de 530 ml con gatillo dosificador en abanico",
+      "powerOrTemp": "Cada pulsación libera exactamente 1,25 ml de aceite en neblina",
+      "coatingOrMaterial": "Plástico PET libre de BPA y látex resistente a impactos",
+      "priceRange": "18€ – 24€ / $19 – $25",
+      "keySpecs": [
+        "Sistema mecánico sin propelentes ni aerosoles químicos",
+        "Boquilla giratoria para chorro en abanico horizontal o vertical",
+        "Dosificación medida de 1,25 ml por disparo",
+        "Compatible con aceite de oliva, girasol o aguacate"
+      ],
+      "pros": [
+        "Protege el antiadherente de la cesta al evitar lecitina comercial",
+        "Cubre toda la superficie de cuatro arepas en dos segundos",
+        "No gotea ni se obstruye con aceites densos"
+      ],
+      "cons": [
+        "Envase opaco plástico en lugar de cristal",
+        "Precio ligeramente superior a pulverizadores genéricos"
+      ],
+      "analysis": "La harina de maíz precocida tiende a perder humedad superficial muy rápido bajo el flujo de aire caliente de una freidora. Si metes las arepas completamente secas, forman una costra grisácea y agrietada en lugar de la piel dorada y crujiente característica del budare o la fritura. El pulverizador Evo Oil Sprayer Sin Gas permite aplicar exactamente 1,25 ml de aceite en neblina fina sobre cada cara antes de iniciar la cocción. Al funcionar por presión mecánica y no usar gases propelentes, mantiene intacto el recubrimiento antiadherente de la cubeta y evita sabores artificiales. Con dos pulsaciones por tanda logras el equilibrio perfecto entre arepa ligera y corteza tostada.",
+      "queryES": "Evo Oil Sprayer pulverizador aceite sin gas",
+      "queryUS": "Evo Oil Sprayer Non-Aerosol 18 oz"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El error de la masa seca y cómo ajustar el agua para freidora de aire",
+      "level": 2,
+      "paragraphs": [
+        "Quienes preparan arepas por primera vez en freidora de aire suelen usar exactamente la misma proporción de agua que emplean en sartén o plancha. Sin embargo, el ventilador de convección forzada extrae humedad de la superficie durante los primeros cinco minutos mucho más rápido que un budare.",
+        "Para compensarlo, añade un 10% más de agua tibia al amasar (aproximadamente 1,25 tazas de agua por cada taza de harina de maíz precocida) y deja reposar la bola de masa tapada durante 5 minutos antes de formar los discos. Así el grano se hidrata por completo y el interior queda tierno y esponjoso al abrirlas para rellenar."
+      ],
+      "bullets": [
+        "Grosor óptimo para rellenar: 1,5 cm; si las haces muy finas se endurecen como tostada.",
+        "Alisa los bordes con los dedos húmedos para evitar grietas por donde escape el vapor.",
+        "Una pizca de sal y una cucharadita de aceite dentro de la propia masa mejoran la elasticidad."
+      ],
+      "callout": {
+        "label": "Consejo de Capacidad",
+        "text": "En una cesta estándar de 5 litros (21 x 21 cm) caben 4 arepas de unos 9 a 10 cm de diámetro sin tocarse. Si intentas meter 5 apoyándolas en las esquinas, las zonas en contacto quedarán crudas y pegajosas."
+      }
+    },
+    {
+      "heading": "Paso a paso para arepas abombadas y crujientes en 16 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta la freidora de aire a 195°C durante 3 minutos. Mientras tanto, forma cuatro discos de unos 10 cm de diámetro y 1,5 cm de grosor. Pulveriza una bruma ligera de aceite por ambas caras y colócalos sobre la rejilla caliente dejando al menos 1 cm libre entre ellos.",
+        "Cocina durante 8 minutos a 195°C. Abre la cesta, dales la vuelta con unas pinzas de silicona y cocina otros 7 a 9 minutos más. Sabrás que están en su punto cuando la superficie tenga manchas doradas y, al dar un toque suave con los nudillos en el centro, suene ligeramente hueco."
+      ],
+      "bullets": [
+        "Si quieres acelerar el abombado, séllalas 90 segundos por lado en sartén caliente antes de meterlas 7 minutos a 200°C.",
+        "Para arepas rellenas de queso mozzarella o blanco antes de cocinar, baja a 180°C durante 12-14 minutos.",
+        "Ábrelas en caliente con un cuchillo de sierra y envuelve un segundo en paño limpio si no las vas a servir al instante."
+      ]
+    },
+    {
+      "heading": "Cómo recalentar arepas sobrantes o congeladas sin que se pongan duras",
+      "level": 2,
+      "paragraphs": [
+        "La freidora de aire también es la mejor herramienta para devolver la vida a arepas ya cocidas de la nevera. En lugar de usar el microondas —que las vuelve gomosas al enfriarse—, rocía unas gotas de agua sobre la superficie, pulveriza un toque mínimo de aceite y caliéntalas 4 minutos a 180°C.",
+        "Si las guardaste congeladas ya asadas, llévalas directamente a 190°C durante 7 a 9 minutos sin descongelar previamente. Recuperarán el crujiente exterior manteniendo la miga suave para rellenar con reina pepiada, carne mechada o queso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hace falta precalentar la freidora de aire para hacer arepas?",
+      "answer": "Sí, precalentar 3 minutos a 195°C ayuda mucho a sellar la superficie de la masa desde el primer instante, evitando que se pegue a la rejilla y favoreciendo que la arepa infle mejor por dentro."
+    },
+    {
+      "question": "¿Por qué mis arepas quedan agrietadas y duras en la freidora de aire?",
+      "answer": "Ocurre por dos motivos: masa con poca agua o falta total de grasa superficial. Añade un par de cucharadas extra de agua tibia al amasar, deja reposar 5 minutos y pulveriza una bruma fina de aceite antes de cocinar."
+    },
+    {
+      "question": "¿Se puede usar papel de hornear debajo de las arepas en la freidora?",
+      "answer": "Es mejor colocarlas directamente sobre la rejilla antiadherente engrasada o sobre papel perforado. El papel liso impide que el aire circule por debajo y obliga a darles la vuelta más veces para que no queden blandas en la base."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-tiempos-temperaturas-freidora-de-aire-completa",
+    "como-convertir-recetas-de-horno-a-freidora-de-aire",
+    "hay-que-precalentar-la-freidora-de-aire-cuando-si-y-no",
+    "como-cocinar-alimentos-congelados-en-freidora-de-aire",
+    "mejores-freidoras-de-aire-calidad-precio",
+    "mejores-freidoras-de-aire-doble-cesta"
+  ]
+}
