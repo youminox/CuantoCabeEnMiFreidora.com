@@ -3,6 +3,12 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import AmazonButton from "@/components/AmazonButton";
+import { detectUserAmazonRegion, type AmazonStoreRegion } from "@/lib/amazon";
+import {
+  fetchAmazonLiveBundle,
+  formatFetchedAtEs,
+  type AmazonBundleResult,
+} from "@/lib/amazon-creators-client";
 import { FOOD_TIMES_DB, type CapacityRecommendation } from "@/lib/calculator-data";
 import type { CalculatorTabId } from "@/lib/chat-constants";
 
@@ -200,6 +206,8 @@ export default function AirFryerCalculatorSuite({
   const [foodFocus, setFoodFocus] = useState<FoodFocus>("daily");
   const [space, setSpace] = useState<SpaceType>("standard");
   const [coating, setCoating] = useState<CoatingPref>("any");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [liveBundle, setLiveBundle] = useState<AmazonBundleResult | null>(null);
 
   // Tab 2: Times & Oven Converter State
   const [foodSearch, setFoodSearch] = useState("");
@@ -215,18 +223,49 @@ export default function AirFryerCalculatorSuite({
   const [kwhRate, setKwhRate] = useState<number>(0.18);
 
   useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onRegion = (e: Event) => {
+      const detail = (e as CustomEvent<AmazonStoreRegion>).detail;
+      if (detail === "ES" || detail === "US") setRegion(detail);
+    };
     const onSelect = (ev: Event) => {
       const custom = ev as CustomEvent<{ tab?: CalculatorTabId }>;
       if (custom?.detail?.tab) setActiveTab(custom.detail.tab);
     };
+    window.addEventListener("ccemf-region-change", onRegion);
     window.addEventListener("ccemf-select-calculator", onSelect);
-    return () => window.removeEventListener("ccemf-select-calculator", onSelect);
+    return () => {
+      window.removeEventListener("ccemf-region-change", onRegion);
+      window.removeEventListener("ccemf-select-calculator", onSelect);
+    };
   }, []);
 
   const rec = useMemo(
     () => computeCapacityRecommendation(people, foodFocus, space, coating),
     [people, foodFocus, space, coating]
   );
+
+  const recQueriesKey = useMemo(
+    () => rec.models.map((m) => m.queryES).join("||"),
+    [rec]
+  );
+
+  useEffect(() => {
+    let cancelled = false;
+    if (region !== "ES") {
+      setLiveBundle(null);
+      return;
+    }
+    fetchAmazonLiveBundle({
+      country: "ES",
+      searchQueries: rec.models.map((m) => m.queryES),
+    }).then((res) => {
+      if (!cancelled) setLiveBundle(res);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [region, recQueriesKey, rec]);
 
   const publishedSet = useMemo(() => new Set(publishedSlugs), [publishedSlugs]);
 
@@ -482,18 +521,89 @@ export default function AirFryerCalculatorSuite({
                     <p className="font-mono text-[11px] font-extrabold uppercase tracking-wider text-[#593e31]">
                       Modelos reales que cumplen esta capacidad en Amazon:
                     </p>
-                    {rec.models.map((m) => (
-                      <div
-                        key={m.name}
-                        className="flex flex-col gap-2 rounded-2xl border border-[#e6d3c1] bg-white p-3.5 sm:flex-row sm:items-center sm:justify-between"
-                      >
-                        <div>
-                          <p className="font-display text-sm font-black text-[#261811]">{m.name}</p>
-                          <p className="text-xs text-[#593e31]">{m.note}</p>
+                    {rec.models.map((m) => {
+                      const isLiveES = region === "ES" && Boolean(liveBundle?.live);
+                      const liveItem = isLiveES
+                        ? liveBundle?.searches[m.queryES]?.[0] || null
+                        : null;
+                      const thumb = liveItem?.image_medium_url || liveItem?.image_large_url || null;
+                      const showLivePrice = Boolean(
+                        isLiveES && liveItem?.price_display && !liveItem.is_out_of_stock
+                      );
+
+                      return (
+                        <div
+                          key={m.name}
+                          className="flex flex-col gap-3 rounded-2xl border border-[#e6d3c1] bg-white p-3.5 sm:flex-row sm:items-center sm:justify-between"
+                        >
+                          <div className="flex items-center gap-3 min-w-0">
+                            {thumb && (
+                              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#e6d3c1] bg-white p-1">
+                                <img
+                                  src={thumb}
+                                  alt={m.name}
+                                  loading="lazy"
+                                  className="max-h-full max-w-full object-contain"
+                                />
+                              </span>
+                            )}
+                            <div className="min-w-0">
+                              <p className="font-display text-sm font-black text-[#261811]">{m.name}</p>
+                              <p className="text-xs text-[#593e31]">{m.note}</p>
+                              {showLivePrice && liveItem && (
+                                <div className="mt-1 flex flex-wrap items-center gap-1.5">
+                                  <span className="font-mono text-xs font-extrabold text-[#261811]">
+                                    {liveItem.price_display}
+                                  </span>
+                                  {liveItem.list_price_display &&
+                                    liveItem.list_price_display !== liveItem.price_display && (
+                                      <span className="font-mono text-[10px] text-[#7b5d4d] line-through">
+                                        {liveItem.list_price_display}
+                                      </span>
+                                    )}
+                                  {typeof liveItem.savings_percentage === "number" &&
+                                    liveItem.savings_percentage > 0 && (
+                                      <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 font-mono text-[9px] font-extrabold text-white">
+                                        -{liveItem.savings_percentage}%
+                                      </span>
+                                    )}
+                                  {liveItem.in_stock && (
+                                    <span className="text-[10px] font-bold text-emerald-700">
+                                      ✓ En stock
+                                    </span>
+                                  )}
+                                </div>
+                              )}
+                              {isLiveES && liveItem?.is_out_of_stock && (
+                                <span className="mt-1 inline-block rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-900">
+                                  Temporalmente sin stock
+                                </span>
+                              )}
+                            </div>
+                          </div>
+                          <AmazonButton
+                            queryES={m.queryES}
+                            queryUS={m.queryUS}
+                            liveUrl={isLiveES ? liveItem?.detail_page_url || null : null}
+                            regionOverride={region}
+                            compact
+                          />
                         </div>
-                        <AmazonButton queryES={m.queryES} queryUS={m.queryUS} compact />
-                      </div>
-                    ))}
+                      );
+                    })}
+                    {region === "ES" &&
+                      liveBundle?.live &&
+                      (() => {
+                        const firstWithDate = rec.models
+                          .map((m) => liveBundle.searches[m.queryES]?.[0])
+                          .find((it) => it?.price_display && !it.is_out_of_stock && it.fetched_at);
+                        const label = formatFetchedAtEs(firstWithDate?.fetched_at);
+                        return label ? (
+                          <p className="text-[10px] text-[#7b5d4d]">
+                            * Precios Amazon.es actualizados el {label} (sujetos a cambios).
+                          </p>
+                        ) : null;
+                      })()}
                   </div>
 
                   {publishedSet.has(rec.guideSlug) && (

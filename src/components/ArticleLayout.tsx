@@ -1,8 +1,28 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
-import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
+import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData, type ArticleTable } from "@/lib/types";
+
+const STATIC_PRICE_HEADER_RE =
+  /^(rango\s+de\s+precio(\s+habitual)?|precio\s*(orientativo|habitual|aprox\.?|medio|estimado)?)$/i;
+
+function sanitizeStaticPriceColumns(table: ArticleTable): ArticleTable {
+  const keepIndices: number[] = [];
+  table.headers.forEach((h, idx) => {
+    if (!STATIC_PRICE_HEADER_RE.test(h.trim())) {
+      keepIndices.push(idx);
+    }
+  });
+  if (keepIndices.length === table.headers.length || keepIndices.length === 0) {
+    return table;
+  }
+  return {
+    ...table,
+    headers: keepIndices.map((i) => table.headers[i]),
+    rows: table.rows.map((row) => keepIndices.map((i) => row[i] ?? "")),
+  };
+}
 
 function slugifyId(text: string, idx: number): string {
   const base = text
@@ -279,51 +299,50 @@ export default function ArticleLayout({
               </details>
             )}
 
-            {article.comparisonTable && article.comparisonTable.rows.length > 0 && (
-              <section id="tabla-comparativa" className="scroll-mt-24">
-                <h2 className="font-display text-2xl font-black tracking-tight text-[#261811] sm:text-3xl">
-                  {article.comparisonTable.caption || "Tabla Comparativa Técnica"}
-                </h2>
-                <div className="mt-4 ccemf-table-wrap">
-                  <table className="ccemf-table">
-                    <thead>
-                      <tr>
-                        {article.comparisonTable.headers.map((h) => (
-                          <th key={h}>{h}</th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {article.comparisonTable.rows.map((row, rIdx) => (
-                        <tr key={rIdx}>
-                          {row.map((cell, cIdx) => (
-                            <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#261811]" : ""}>
-                              {cell}
-                            </td>
+            {article.comparisonTable && article.comparisonTable.rows.length > 0 && (() => {
+              const cleanTable = sanitizeStaticPriceColumns(article.comparisonTable);
+              return (
+                <section id="tabla-comparativa" className="scroll-mt-24">
+                  <h2 className="font-display text-2xl font-black tracking-tight text-[#261811] sm:text-3xl">
+                    {cleanTable.caption || "Tabla Comparativa Técnica"}
+                  </h2>
+                  <div className="mt-4 ccemf-table-wrap">
+                    <table className="ccemf-table">
+                      <thead>
+                        <tr>
+                          {cleanTable.headers.map((h) => (
+                            <th key={h}>{h}</th>
                           ))}
                         </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </section>
-            )}
+                      </thead>
+                      <tbody>
+                        {cleanTable.rows.map((row, rIdx) => (
+                          <tr key={rIdx}>
+                            {row.map((cell, cIdx) => (
+                              <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#261811]" : ""}>
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+              );
+            })()}
 
             {article.products && article.products.length > 0 && (
-              <section id="modelos-analizados" className="scroll-mt-24 space-y-5">
-                <h2 className="font-display text-2xl font-black tracking-tight text-[#261811] sm:text-3xl">
-                  {article.type === "transactional"
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                heading={
+                  article.type === "transactional"
                     ? article.transactionalSubtype === "single-product"
                       ? "Análisis Detallado del Modelo y Alternativas Reales"
                       : "Modelos Analizados y Recomendados en Amazon"
-                    : "Freidoras y Accesorios Verificados Recomendados"}
-                </h2>
-                <div className="space-y-5">
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                  ))}
-                </div>
-              </section>
+                    : "Freidoras y Accesorios Verificados Recomendados"
+                }
+              />
             )}
 
             {article.sections.map((sec, idx) => {
@@ -368,35 +387,38 @@ export default function ArticleLayout({
                     </div>
                   )}
 
-                  {sec.table && sec.table.rows.length > 0 && (
-                    <div className="ccemf-table-wrap">
-                      <table className="ccemf-table">
-                        {sec.table.caption && (
-                          <caption className="px-4 py-2 text-left text-xs font-bold text-[#593e31]">
-                            {sec.table.caption}
-                          </caption>
-                        )}
-                        <thead>
-                          <tr>
-                            {sec.table.headers.map((h) => (
-                              <th key={h}>{h}</th>
-                            ))}
-                          </tr>
-                        </thead>
-                        <tbody>
-                          {sec.table.rows.map((row, rIdx) => (
-                            <tr key={rIdx}>
-                              {row.map((cell, cIdx) => (
-                                <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#261811]" : ""}>
-                                  {cell}
-                                </td>
+                  {sec.table && sec.table.rows.length > 0 && (() => {
+                    const cleanSecTable = sanitizeStaticPriceColumns(sec.table);
+                    return (
+                      <div className="ccemf-table-wrap">
+                        <table className="ccemf-table">
+                          {cleanSecTable.caption && (
+                            <caption className="px-4 py-2 text-left text-xs font-bold text-[#593e31]">
+                              {cleanSecTable.caption}
+                            </caption>
+                          )}
+                          <thead>
+                            <tr>
+                              {cleanSecTable.headers.map((h) => (
+                                <th key={h}>{h}</th>
                               ))}
                             </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  )}
+                          </thead>
+                          <tbody>
+                            {cleanSecTable.rows.map((row, rIdx) => (
+                              <tr key={rIdx}>
+                                {row.map((cell, cIdx) => (
+                                  <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#261811]" : ""}>
+                                    {cell}
+                                  </td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    );
+                  })()}
                 </section>
               );
             })}

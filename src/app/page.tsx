@@ -12,6 +12,7 @@ import CurvedMarqueeDivider from "@/components/home/CurvedMarqueeDivider";
 import AirFryerCalculatorSuite from "@/components/AirFryerCalculatorSuite";
 import StickyAirFryerScrollSection from "@/components/home/StickyAirFryerScrollSection";
 import CapacityLineupShowcase from "@/components/home/CapacityLineupShowcase";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -110,6 +111,9 @@ export default function HomePage() {
 
       {/* 5. Juno 3-Format Capacity Lineup Showcase */}
       <CapacityLineupShowcase />
+
+      {/* 5b. Live Amazon ES Star Air Fryers & Accessories Showcase */}
+      <AmazonHomeShowcase />
 
       {/* 6. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
